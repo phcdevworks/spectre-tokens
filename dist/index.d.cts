@@ -2800,6 +2800,20 @@ interface SpectreGeneratedTokens {
                 underline: string;
                 underlineHover: string;
             };
+            buttons: {
+                secondary: {
+                    bg: string;
+                    bgHover: string;
+                    bgActive: string;
+                    bgDisabled: string;
+                    text: string;
+                    textDisabled: string;
+                    border: string;
+                    borderDisabled: string;
+                    focusRing: string;
+                    focusVisible: string;
+                };
+            };
         };
         highContrast: {
             action: {

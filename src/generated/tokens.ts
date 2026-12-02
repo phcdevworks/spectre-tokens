@@ -9921,6 +9921,50 @@ export interface SpectreSourceTokens {
           description: string;
         };
       };
+      buttons: {
+        secondary: {
+          bg: {
+            value: string;
+            description: string;
+          };
+          bgHover: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          bgActive: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          bgDisabled: {
+            value: string;
+          };
+          text: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          textDisabled: {
+            value: string;
+          };
+          border: {
+            value: string;
+          };
+          borderDisabled: {
+            value: string;
+          };
+          focusRing: {
+            value: string;
+          };
+          focusVisible: {
+            value: string;
+          };
+        };
+      };
     };
     highContrast: {
       action: {
@@ -18045,6 +18089,20 @@ export interface SpectreGeneratedTokens {
         underline: string;
         underlineHover: string;
       };
+      buttons: {
+        secondary: {
+          bg: string;
+          bgHover: string;
+          bgActive: string;
+          bgDisabled: string;
+          text: string;
+          textDisabled: string;
+          border: string;
+          borderDisabled: string;
+          focusRing: string;
+          focusVisible: string;
+        };
+      };
     };
     highContrast: {
       action: {
@@ -23184,6 +23242,20 @@ export const coreTokens: SpectreGeneratedTokens = {
         "visited": "{colors.accent.300}",
         "underline": "{colors.brand.400} / 0.4",
         "underlineHover": "{colors.brand.300}"
+      },
+      "buttons": {
+        "secondary": {
+          "bg": "transparent",
+          "bgHover": "{colors.neutral.800}",
+          "bgActive": "{colors.neutral.700}",
+          "bgDisabled": "transparent",
+          "text": "{colors.info.300}",
+          "textDisabled": "{colors.neutral.500}",
+          "border": "{colors.info.400}",
+          "borderDisabled": "{colors.neutral.700}",
+          "focusRing": "{colors.info.500} / 0.4",
+          "focusVisible": "{colors.info.500} / 0.4"
+        }
       }
     },
     "highContrast": {

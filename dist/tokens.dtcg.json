@@ -8207,6 +8207,51 @@
           "$type": "color",
           "$description": "underline colour for inline links on hover"
         }
+      },
+      "buttons": {
+        "secondary": {
+          "bg": {
+            "$value": "transparent",
+            "$type": "string",
+            "$description": "outlined on dark surfaces: the page or card shows through"
+          },
+          "bgHover": {
+            "$value": "{colors.neutral.800}",
+            "$type": "color"
+          },
+          "bgActive": {
+            "$value": "{colors.neutral.700}",
+            "$type": "color"
+          },
+          "bgDisabled": {
+            "$value": "transparent",
+            "$type": "string"
+          },
+          "text": {
+            "$value": "{colors.info.300}",
+            "$type": "color"
+          },
+          "textDisabled": {
+            "$value": "{colors.neutral.500}",
+            "$type": "color"
+          },
+          "border": {
+            "$value": "{colors.info.400}",
+            "$type": "color"
+          },
+          "borderDisabled": {
+            "$value": "{colors.neutral.700}",
+            "$type": "color"
+          },
+          "focusRing": {
+            "$value": "{colors.info.500} / 0.4",
+            "$type": "color"
+          },
+          "focusVisible": {
+            "$value": "{colors.info.500} / 0.4",
+            "$type": "color"
+          }
+        }
       }
     },
     "highContrast": {

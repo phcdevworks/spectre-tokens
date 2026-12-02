@@ -6,6 +6,23 @@ reflects package releases published to npm.
 
 ## [Unreleased]
 
+Contract change type: additive
+
+### Fixed
+
+- Secondary buttons no longer render as solid white blocks in dark mode.
+  `modes.dark` now overrides `buttons.secondary` so it is outlined on dark
+  surfaces, as it is in light: transparent `bg`, `text` `info.300`, `border`
+  `info.400`, `bgHover` `neutral.800`, `bgActive` `neutral.700`, and muted
+  disabled states. The dark and system-dark CSS blocks now redeclare the
+  `--sp-button-secondary-*` variables. The light and high-contrast values
+  are unchanged. Requested by two downstream web integrations.
+
+### Added
+
+- `modes.dark.buttons.secondary.{bg,bgHover,bgActive,bgDisabled,text,textDisabled,border,borderDisabled,focusRing,focusVisible}`
+  in the JS and DTCG outputs.
+
 ## [4.15.0] - 2026-10-23
 
 **Release Title:** Adaptive Typography and Themeable Actions

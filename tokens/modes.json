@@ -5898,6 +5898,50 @@
           "value": "{colors.brand.300}",
           "description": "underline colour for inline links on hover"
         }
+      },
+      "buttons": {
+        "secondary": {
+          "bg": {
+            "value": "transparent",
+            "description": "outlined on dark surfaces: the page or card shows through"
+          },
+          "bgHover": {
+            "value": "{colors.neutral.800}",
+            "metadata": {
+              "pair": "modes.dark.buttons.secondary.text"
+            }
+          },
+          "bgActive": {
+            "value": "{colors.neutral.700}",
+            "metadata": {
+              "pair": "modes.dark.buttons.secondary.text"
+            }
+          },
+          "bgDisabled": {
+            "value": "transparent"
+          },
+          "text": {
+            "value": "{colors.info.300}",
+            "metadata": {
+              "pair": "modes.dark.surface.page"
+            }
+          },
+          "textDisabled": {
+            "value": "{colors.neutral.500}"
+          },
+          "border": {
+            "value": "{colors.info.400}"
+          },
+          "borderDisabled": {
+            "value": "{colors.neutral.700}"
+          },
+          "focusRing": {
+            "value": "{colors.info.500} / 0.4"
+          },
+          "focusVisible": {
+            "value": "{colors.info.500} / 0.4"
+          }
+        }
       }
     },
     "highContrast": {

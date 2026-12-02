@@ -6,7 +6,7 @@ contract authority; `tokens/` and `contract.manifest.json` remain the source
 of truth (see `TOKEN_CONTRACT.md`).
 
 Every leaf token path across all 31 public namespaces
-(3399 total), with its resolved source value and a usage note.
+(3409 total), with its resolved source value and a usage note.
 Values shown here are pre-CSS-resolution source values — `{path.to.token}`
 references are shown as-written, not resolved (see `src/css.ts` for
 resolved CSS output).
@@ -2790,6 +2790,16 @@ resolved CSS output).
 | `modes.dark.link.visited` | `{colors.accent.300}` | link color after the destination has been visited |
 | `modes.dark.link.underline` | `{colors.brand.400} / 0.4` | underline colour for inline links; the link text keeps link.default |
 | `modes.dark.link.underlineHover` | `{colors.brand.300}` | underline colour for inline links on hover |
+| `modes.dark.buttons.secondary.bg` | `transparent` | outlined on dark surfaces: the page or card shows through |
+| `modes.dark.buttons.secondary.bgHover` | `{colors.neutral.800}` | Pairs with `modes.dark.buttons.secondary.text` for contrast. |
+| `modes.dark.buttons.secondary.bgActive` | `{colors.neutral.700}` | Pairs with `modes.dark.buttons.secondary.text` for contrast. |
+| `modes.dark.buttons.secondary.bgDisabled` | `transparent` | modes token. |
+| `modes.dark.buttons.secondary.text` | `{colors.info.300}` | Pairs with `modes.dark.surface.page` for contrast. |
+| `modes.dark.buttons.secondary.textDisabled` | `{colors.neutral.500}` | modes token. |
+| `modes.dark.buttons.secondary.border` | `{colors.info.400}` | modes token. |
+| `modes.dark.buttons.secondary.borderDisabled` | `{colors.neutral.700}` | modes token. |
+| `modes.dark.buttons.secondary.focusRing` | `{colors.info.500} / 0.4` | modes token. |
+| `modes.dark.buttons.secondary.focusVisible` | `{colors.info.500} / 0.4` | modes token. |
 | `modes.highContrast.action.bg` | `{colors.brand.800}` | action fill lifted one step so its text holds 7:1 |
 | `modes.highContrast.action.bgHover` | `{colors.brand.900}` | Pairs with `modes.highContrast.action.text` for contrast. |
 | `modes.highContrast.action.bgActive` | `{colors.brand.900}` | same as bgHover: 900 is the darkest step every action family shares |

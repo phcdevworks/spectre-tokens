@@ -1180,7 +1180,7 @@ copy.
 
 | Family | Variables | Count | Varies by mode | Source |
 | ------ | --------- | ----- | --------- | ------ |
-| `button` | `--sp-button-*` | 114 | 23 of 114 | `buttons`, `component.button`, `modes.*.component.button` |
+| `button` | `--sp-button-*` | 114 | 29 of 114 | `buttons`, `component.button`, `modes.*.component.button` |
 | `form` | `--sp-form-*` | 18 | 7 of 18 | `forms`, `modes.*.forms` |
 | `control` | `--sp-control-*` | 18 | no | `control` |
 
@@ -1197,14 +1197,14 @@ copy.
 - `--sp-button-primary-textdisabled`
 - `--sp-button-primary-focusring`
 - `--sp-button-primary-focusvisible`
-- `--sp-button-secondary-bg`
-- `--sp-button-secondary-bghover`
-- `--sp-button-secondary-bgactive`
-- `--sp-button-secondary-bgdisabled`
+- `--sp-button-secondary-bg` (varies by mode)
+- `--sp-button-secondary-bghover` (varies by mode)
+- `--sp-button-secondary-bgactive` (varies by mode)
+- `--sp-button-secondary-bgdisabled` (varies by mode)
 - `--sp-button-secondary-text` (varies by mode)
-- `--sp-button-secondary-textdisabled`
+- `--sp-button-secondary-textdisabled` (varies by mode)
 - `--sp-button-secondary-border` (varies by mode)
-- `--sp-button-secondary-borderdisabled`
+- `--sp-button-secondary-borderdisabled` (varies by mode)
 - `--sp-button-secondary-focusring`
 - `--sp-button-secondary-focusvisible`
 - `--sp-button-ghost-bg`

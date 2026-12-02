@@ -638,16 +638,20 @@ export const generateCssVariables = (tokens: SpectreTokens, options: CssVariable
     addHighContrast(varName, actionValue(getPath(highContrastAction, [key]) ?? value))
   })
 
-  // `buttons` stays cascade-only in :root and dark; high-contrast mode alone
-  // overrides it, to lift every button text pair to 7:1
-  const highContrastButtons = getPath(highContrastMode, ['buttons'])
-  if (isPlainObject(highContrastButtons)) {
-    Object.entries(highContrastButtons).forEach(([variant, states]) => {
+  // `buttons` is declared in :root; dark overrides only the variants whose
+  // light values break on dark surfaces, and high-contrast overrides every
+  // variant to lift each button text pair to 7:1
+  const addButtonOverrides = (mode: unknown, add: (name: string, value: string | undefined) => void): void => {
+    const buttons = getPath(mode, ['buttons'])
+    if (!isPlainObject(buttons)) return
+    Object.entries(buttons).forEach(([variant, states]) => {
       Object.entries(states as Record<string, unknown>).forEach(([state, value]) => {
-        addHighContrast(toVariableName(prefix, 'button', variant, state), pickSemantic(tokens, value))
+        add(toVariableName(prefix, 'button', variant, state), pickSemantic(tokens, value))
       })
     })
   }
+  addButtonOverrides(darkMode, addDark)
+  addButtonOverrides(highContrastMode, addHighContrast)
 
   const mapLines = Object.entries(declarations)
     .filter(([name]) => !modeScopedNames.has(name))

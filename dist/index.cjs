@@ -2828,6 +2828,20 @@ var coreTokens = {
         "visited": "{colors.accent.300}",
         "underline": "{colors.brand.400} / 0.4",
         "underlineHover": "{colors.brand.300}"
+      },
+      "buttons": {
+        "secondary": {
+          "bg": "transparent",
+          "bgHover": "{colors.neutral.800}",
+          "bgActive": "{colors.neutral.700}",
+          "bgDisabled": "transparent",
+          "text": "{colors.info.300}",
+          "textDisabled": "{colors.neutral.500}",
+          "border": "{colors.info.400}",
+          "borderDisabled": "{colors.neutral.700}",
+          "focusRing": "{colors.info.500} / 0.4",
+          "focusVisible": "{colors.info.500} / 0.4"
+        }
       }
     },
     "highContrast": {
@@ -5669,14 +5683,17 @@ var generateCssVariables = (tokens2, options = {}) => {
     addDark(varName, actionValue(getPath(darkAction, [key]) ?? value));
     addHighContrast(varName, actionValue(getPath(highContrastAction, [key]) ?? value));
   });
-  const highContrastButtons = getPath(highContrastMode, ["buttons"]);
-  if (isPlainObject(highContrastButtons)) {
-    Object.entries(highContrastButtons).forEach(([variant, states]) => {
+  const addButtonOverrides = (mode, add) => {
+    const buttons = getPath(mode, ["buttons"]);
+    if (!isPlainObject(buttons)) return;
+    Object.entries(buttons).forEach(([variant, states]) => {
       Object.entries(states).forEach(([state, value]) => {
-        addHighContrast(toVariableName(prefix, "button", variant, state), pickSemantic(tokens2, value));
+        add(toVariableName(prefix, "button", variant, state), pickSemantic(tokens2, value));
       });
     });
-  }
+  };
+  addButtonOverrides(darkMode, addDark);
+  addButtonOverrides(highContrastMode, addHighContrast);
   const mapLines = Object.entries(declarations).filter(([name]) => !modeScopedNames.has(name)).map(([name, value]) => `  ${name}: ${value};`);
   const rootBlock = `${selector} {
 ${[...baseLines, ...mapLines].join("\n")}
