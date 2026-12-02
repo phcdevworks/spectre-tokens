@@ -6,6 +6,10 @@ reflects package releases published to npm.
 
 ## [Unreleased]
 
+## [4.16.0] - 2026-12-02
+
+**Release Title:** Dark Mode Secondary Buttons
+
 Contract change type: additive
 
 ### Fixed
@@ -1977,6 +1981,8 @@ Contract change type: breaking
 
 [unreleased]:
   https://github.com/phcdevworks/spectre-tokens/compare/v4.15.0...HEAD
+[Unreleased]: https://github.com/phcdevworks/spectre-tokens/compare/v4.16.0...HEAD
+[4.16.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.15.0...v4.16.0
 [4.15.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.14.0...v4.15.0
 [4.14.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.13.0...v4.14.0
 [4.13.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.12.0...v4.13.0

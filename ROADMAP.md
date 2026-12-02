@@ -58,11 +58,10 @@ role. Every downstream repo consumes 4.15.0: `spectre-ui` 5.8.0,
 `spectre-components` 1.25.0, and `spectre-ui-astro` 4.14.0 are published, and
 `spectre-base` has it in `[Unreleased]`.
 
-`[Unreleased]` holds the dark-mode secondary button fix requested on
-2026-12-02 by two downstream web integrations. `modes.dark.buttons.secondary`
-makes `--sp-button-secondary-*` outlined on dark surfaces instead of a solid
-white block. It ships with the next release, and both integrations pick it up
-through their normal dependency updates.
+4.16.0 (2026-12-02) includes the dark-mode secondary button fix requested by
+two downstream web integrations. `modes.dark.buttons.secondary` gives
+secondary buttons an outlined appearance on dark surfaces. Both integrations
+can pick up the fix through their normal dependency updates after npm publication.
 
 There is no active delivery phase. Add the next phase here when new work is
 planned; do not use `Unreleased` for work already included in a versioned
