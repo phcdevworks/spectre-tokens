@@ -1,8 +1,8 @@
 name: Publish to npm
 
-# Manual by design: npm publishing stays with Bradley Potts. Run it from the
-# Actions tab once Codex has pushed the release commit and v<version> tag.
-# Auth is npm Trusted Publishing (OIDC): no npm login or token is stored.
+# Manual by design. Run it from the Actions tab after the release commit and
+# v<version> tag are pushed. Auth is npm Trusted Publishing (OIDC): no npm
+# token is stored.
 on:
   workflow_dispatch:
 
@@ -22,14 +22,16 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
+      # No dependency cache: a release build installs from the lockfile only.
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
           node-version: 24.x
           registry-url: https://registry.npmjs.org
-          cache: npm
-          cache-dependency-path: package-lock.json
+          package-manager-cache: false
 
       # Same pinned npm as CI; Trusted Publishing needs npm 11.5.1 or later.
       - name: Install pinned npm
