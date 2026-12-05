@@ -6,6 +6,10 @@ reflects package releases published to npm.
 
 ## [Unreleased]
 
+## [4.17.0] - 2026-12-05
+
+**Release Title:** Themeable Typography and Decorative Tokens
+
 Contract change type: additive
 
 ### Added
@@ -44,8 +48,8 @@ Contract change type: additive
   `decorative` family.
 - `colors.palette.bradpotts-teal` and `colors.palette.bradpotts-ink`, full
   `50`–`950` ramps for two downstream web integrations. Both were generated
-  in OKLCH and keep the
-  lightness of their template at every step. `bradpotts-teal` is `teal`
+  in OKLCH and keep the lightness of their template at every step.
+  `bradpotts-teal` is `teal`
   turned 12° toward blue with 88% of its chroma, so it is calmer and less
   neon. `bradpotts-ink` is the sites' dark `slate` (the social card's ink)
   tinted to a teal-blue hue, 225°. Both pass every `check:contrast` action
@@ -2025,9 +2029,8 @@ Contract change type: breaking
 - Semantic color scales, breakpoint definitions, and transition tokens.
 - Standardized documentation and contributing guidelines.
 
-[unreleased]:
-  https://github.com/phcdevworks/spectre-tokens/compare/v4.15.0...HEAD
-[Unreleased]: https://github.com/phcdevworks/spectre-tokens/compare/v4.16.0...HEAD
+[Unreleased]: https://github.com/phcdevworks/spectre-tokens/compare/v4.17.0...HEAD
+[4.17.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.16.0...v4.17.0
 [4.16.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.15.0...v4.16.0
 [4.15.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.14.0...v4.15.0
 [4.14.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.13.0...v4.14.0
