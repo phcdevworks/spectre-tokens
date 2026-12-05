@@ -413,6 +413,52 @@ and need no breakpoint of their own.
 Weights and families do not change. Each size keeps the line height of its
 scale step.
 
+### Font families
+
+Spectre ships system font stacks. Two role families sit on top of them:
+`typography.families.heading` (every heading and display role) and
+`typography.families.body` (body and lead). Both default to
+`typography.families.sans`. In CSS each role's `-family` variable is a
+`var()` reference to one of them, so a site picks its faces by setting two
+variables on `:root`. Sizes, weights, and spacing stay Spectre's.
+
+```css
+:root {
+  --sp-font-family-heading: 'Bricolage Grotesque Variable', var(--sp-font-family-sans);
+  --sp-font-family-body: 'Inter Variable', var(--sp-font-family-sans);
+}
+```
+
+These two are the only `--sp-*` variables a consumer sets. Set them on
+`:root`: the role variables resolve there, so setting them on a nested
+element has no effect. Loading the font files stays with the site. A
+wordmark or other non-heading element that wants the heading face reads
+`var(--sp-font-family-heading)`.
+
+### Decorative layer
+
+The `decorative` namespace holds values for textures, fades, and ambient
+effects such as hero dot grids and shimmering text. The `spectre-ui` pattern
+layer consumes it. Its CSS variables drop the namespace.
+
+| Token | CSS variable | Values |
+| --- | --- | --- |
+| `decorative.pattern.cell.{sm,md,lg,xl}` | `--sp-pattern-cell-*` | 12, 20, 32, 48px (`space` steps) |
+| `decorative.pattern.dotRadius.{sm,md,lg}` | `--sp-pattern-dot-radius-*` | 1, 2, 4px (`space` steps) |
+| `decorative.pattern.lineWeight.{sm,md,lg}` | `--sp-pattern-line-weight-*` | 1, 2, 4px (`space` steps) |
+| `decorative.pattern.opacity.{subtle,muted,strong}` | `--sp-pattern-opacity-*` | 0.25, 0.5, 0.75 |
+| `decorative.fade.{edge,corner,radial}.{solid,clear}` | `--sp-fade-*` | mask stops: edge 0–100%, corner 0–50%, radial 25–75% |
+| `decorative.shimmer.band.{start,peak,end}` | `--sp-shimmer-band-*` | 35%, 50%, 65% |
+| `decorative.shimmer.travel` | `--sp-shimmer-travel` | 60% of the cycle spent sweeping, then rest |
+| `decorative.gradient.action` | `--sp-gradient-action` | `action` ramp 500→700 at 135° |
+
+`--sp-gradient-action` reads the action ramp, so it follows
+`data-spectre-action`. It is mode-aware: dark mode lifts it to 300→500 and
+high-contrast mode drops it to 700→900. Ambient effects run on
+`--sp-duration-ambient` (7000ms), the one duration meant for decoration
+rather than UI feedback. Under `prefers-reduced-motion` they should stop,
+not just speed up.
+
 ### Action colour
 
 `action` is the theme's own action colour: the one a site uses for its main
@@ -501,7 +547,8 @@ light footer.
 
 `colors.palette` holds the full extended colour ramps (`red` through `stone`,
 `slate`, `zinc`, the `mauve`/`olive`/`mist`/`taupe` neutrals, and the named
-brand and integration colours), emitted as `--sp-color-palette-<name>-<step>`.
+brand and integration colours, including `phcdevworks-*` and
+`bradpotts-teal`/`bradpotts-ink`), emitted as `--sp-color-palette-<name>-<step>`.
 Like `colors`, it is raw palette: use it for data visualisation or a brand
 colour that has no semantic role, not for normal UI.
 
@@ -565,6 +612,7 @@ The generated token object includes these namespaces:
 - `control`
 - `elevation`
 - `action`
+- `decorative`
 
 The exported runtime token object is a flattened string-based tree generated
 from `tokens/`. Source-only wrapper fields such as `value` and `metadata` are

@@ -1926,6 +1926,11 @@ interface SpectreGeneratedTokens {
             };
         };
         dark: {
+            decorative: {
+                gradient: {
+                    action: string;
+                };
+            };
             action: {
                 onPage: string;
                 onSurface: string;
@@ -2816,6 +2821,11 @@ interface SpectreGeneratedTokens {
             };
         };
         highContrast: {
+            decorative: {
+                gradient: {
+                    action: string;
+                };
+            };
             action: {
                 bg: string;
                 bgHover: string;
@@ -4374,6 +4384,32 @@ interface SpectreGeneratedTokens {
                 '900': string;
                 '950': string;
             };
+            'bradpotts-teal': {
+                '50': string;
+                '100': string;
+                '200': string;
+                '300': string;
+                '400': string;
+                '500': string;
+                '600': string;
+                '700': string;
+                '800': string;
+                '900': string;
+                '950': string;
+            };
+            'bradpotts-ink': {
+                '50': string;
+                '100': string;
+                '200': string;
+                '300': string;
+                '400': string;
+                '500': string;
+                '600': string;
+                '700': string;
+                '800': string;
+                '900': string;
+                '950': string;
+            };
         };
     };
     space: {
@@ -4459,6 +4495,7 @@ interface SpectreGeneratedTokens {
             slower: string;
             long: string;
             slowest: string;
+            ambient: string;
         };
         easing: {
             linear: string;
@@ -4841,6 +4878,56 @@ interface SpectreGeneratedTokens {
             zIndex: string;
         };
     };
+    decorative: {
+        pattern: {
+            cell: {
+                sm: string;
+                md: string;
+                lg: string;
+                xl: string;
+            };
+            dotRadius: {
+                sm: string;
+                md: string;
+                lg: string;
+            };
+            lineWeight: {
+                sm: string;
+                md: string;
+                lg: string;
+            };
+            opacity: {
+                subtle: string;
+                muted: string;
+                strong: string;
+            };
+        };
+        fade: {
+            edge: {
+                solid: string;
+                clear: string;
+            };
+            corner: {
+                solid: string;
+                clear: string;
+            };
+            radial: {
+                solid: string;
+                clear: string;
+            };
+        };
+        shimmer: {
+            band: {
+                start: string;
+                peak: string;
+                end: string;
+            };
+            travel: string;
+        };
+        gradient: {
+            action: string;
+        };
+    };
     font: {
         xs: {
             size: string;
@@ -4926,6 +5013,8 @@ interface SpectreGeneratedTokens {
             sans: string;
             serif: string;
             mono: string;
+            heading: string;
+            body: string;
         };
         scale: {
             xs: {
@@ -5483,6 +5572,9 @@ interface SpectreModeTokens {
     };
     component: ComponentTokens<SemanticTokenValue>;
     action?: Record<string, SemanticTokenValue>;
+    decorative?: {
+        gradient: Record<string, SemanticTokenValue>;
+    };
     buttons?: Record<string, Record<string, SemanticTokenValue>>;
     link?: Record<string, SemanticTokenValue>;
 }

@@ -75,7 +75,20 @@ const STATIC_FAMILIES: FamilyDefinition[] = [
   { id: 'text-decoration', section: 'Foundations', prefixes: ['text-decoration'], sources: ['textDecoration'] },
   { id: 'icon', section: 'Foundations', prefixes: ['icon'], sources: ['icons'] },
   { id: 'aspect-ratio', section: 'Foundations', prefixes: ['aspect-ratio'], sources: ['aspectRatios'] },
-  { id: 'font-family', section: 'Foundations', prefixes: ['font-family'], sources: ['typography.families'] },
+  {
+    id: 'font-family',
+    section: 'Foundations',
+    prefixes: ['font-family'],
+    sources: ['typography.families'],
+    note: 'A site chooses its faces by setting `--sp-font-family-heading` and `--sp-font-family-body` on `:root`; every heading, display, body, and lead role follows.'
+  },
+  {
+    id: 'decorative',
+    section: 'Foundations',
+    prefixes: ['pattern', 'fade', 'shimmer', 'gradient'],
+    sources: ['decorative', 'modes.*.decorative'],
+    note: 'The gradients follow `data-spectre-action` and the colour mode; never redeclare these.'
+  },
   { id: 'font-scale', section: 'Foundations', prefixes: ['font'], sources: ['font', 'typography.scale'] },
   {
     id: 'accessibility',

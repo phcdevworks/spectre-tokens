@@ -1955,6 +1955,11 @@ var coreTokens = {
       }
     },
     "dark": {
+      "decorative": {
+        "gradient": {
+          "action": "linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)"
+        }
+      },
       "action": {
         "onPage": "{colors.brand.400}",
         "onSurface": "{colors.brand.400}",
@@ -2845,6 +2850,11 @@ var coreTokens = {
       }
     },
     "highContrast": {
+      "decorative": {
+        "gradient": {
+          "action": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)"
+        }
+      },
       "action": {
         "bg": "{colors.brand.800}",
         "bgHover": "{colors.brand.900}",
@@ -4402,6 +4412,32 @@ var coreTokens = {
         "800": "#2b251b",
         "900": "#1f190e",
         "950": "#0e0a05"
+      },
+      "bradpotts-teal": {
+        "50": "#f1fdfc",
+        "100": "#cef9f7",
+        "200": "#9cf4f0",
+        "300": "#5ae8e5",
+        "400": "#34d1cf",
+        "500": "#2db7b6",
+        "600": "#249394",
+        "700": "#1c7578",
+        "800": "#165d61",
+        "900": "#174d50",
+        "950": "#092e31"
+      },
+      "bradpotts-ink": {
+        "50": "#f7fafb",
+        "100": "#f0f6f8",
+        "200": "#dfe9ee",
+        "300": "#c6d7df",
+        "400": "#85a5b3",
+        "500": "#557987",
+        "600": "#395966",
+        "700": "#244552",
+        "800": "#0f2d38",
+        "900": "#001b25",
+        "950": "#00090f"
       }
     }
   },
@@ -4487,7 +4523,8 @@ var coreTokens = {
       "slow": "500ms",
       "slower": "700ms",
       "long": "1000ms",
-      "slowest": "1200ms"
+      "slowest": "1200ms",
+      "ambient": "7000ms"
     },
     "easing": {
       "linear": "linear",
@@ -4870,6 +4907,56 @@ var coreTokens = {
       "zIndex": "{zIndex.modal}"
     }
   },
+  "decorative": {
+    "pattern": {
+      "cell": {
+        "sm": "{space.12}",
+        "md": "{space.20}",
+        "lg": "{space.32}",
+        "xl": "{space.48}"
+      },
+      "dotRadius": {
+        "sm": "{space.1}",
+        "md": "{space.2}",
+        "lg": "{space.4}"
+      },
+      "lineWeight": {
+        "sm": "{space.1}",
+        "md": "{space.2}",
+        "lg": "{space.4}"
+      },
+      "opacity": {
+        "subtle": "0.25",
+        "muted": "0.5",
+        "strong": "0.75"
+      }
+    },
+    "fade": {
+      "edge": {
+        "solid": "0%",
+        "clear": "100%"
+      },
+      "corner": {
+        "solid": "0%",
+        "clear": "50%"
+      },
+      "radial": {
+        "solid": "25%",
+        "clear": "75%"
+      }
+    },
+    "shimmer": {
+      "band": {
+        "start": "35%",
+        "peak": "50%",
+        "end": "65%"
+      },
+      "travel": "60%"
+    },
+    "gradient": {
+      "action": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)"
+    }
+  },
   "font": {
     "xs": {
       "size": "0.75rem",
@@ -4954,7 +5041,9 @@ var coreTokens = {
     "families": {
       "sans": "system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif",
       "serif": "'Times New Roman', Times, serif",
-      "mono": "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+      "mono": "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace",
+      "heading": "{typography.families.sans}",
+      "body": "{typography.families.sans}"
     },
     "scale": {
       "xs": {
@@ -5038,42 +5127,42 @@ var coreTokens = {
     },
     "heading": {
       "h1": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 800,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "h2": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.3xl.fontSize}",
         "lineHeight": "{typography.scale.3xl.lineHeight}",
         "fontWeight": 700,
         "letterSpacing": "{typography.scale.3xl.letterSpacing}"
       },
       "h3": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.2xl.fontSize}",
         "lineHeight": "{typography.scale.2xl.lineHeight}",
         "fontWeight": 700,
         "letterSpacing": "{typography.scale.2xl.letterSpacing}"
       },
       "h4": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.xl.fontSize}",
         "lineHeight": "{typography.scale.xl.lineHeight}",
         "fontWeight": 600,
         "letterSpacing": "{typography.scale.xl.letterSpacing}"
       },
       "h5": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.xl.fontSize}",
         "lineHeight": "{typography.scale.xl.lineHeight}",
         "fontWeight": 600,
         "letterSpacing": "{typography.scale.xl.letterSpacing}"
       },
       "h6": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.xl.fontSize}",
         "lineHeight": "{typography.scale.xl.lineHeight}",
         "fontWeight": 600,
@@ -5081,7 +5170,7 @@ var coreTokens = {
       }
     },
     "body": {
-      "fontFamily": "{typography.families.sans}",
+      "fontFamily": "{typography.families.body}",
       "fontSize": "{typography.scale.md.fontSize}",
       "lineHeight": "{typography.scale.md.lineHeight}",
       "fontWeight": 400,
@@ -5089,42 +5178,42 @@ var coreTokens = {
     },
     "display": {
       "1": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 800,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "2": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 800,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "3": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 700,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "4": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 700,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "5": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.3xl.fontSize}",
         "lineHeight": "{typography.scale.3xl.lineHeight}",
         "fontWeight": 600,
         "letterSpacing": "{typography.scale.3xl.letterSpacing}"
       },
       "6": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.2xl.fontSize}",
         "lineHeight": "{typography.scale.2xl.lineHeight}",
         "fontWeight": 600,
@@ -5132,7 +5221,7 @@ var coreTokens = {
       }
     },
     "lead": {
-      "fontFamily": "{typography.families.sans}",
+      "fontFamily": "{typography.families.body}",
       "fontSize": "{typography.scale.xl.fontSize}",
       "lineHeight": "{typography.scale.xl.lineHeight}",
       "fontWeight": 400,
@@ -5464,8 +5553,12 @@ var createCssVariableMap = (tokens2, options = {}) => {
       assign(toVariableName(prefix, "aspect-ratio", key), value);
     });
   }
+  const familyReference = (value) => {
+    const key = typeof value === "string" ? value.match(/^\{typography\.families\.([^}]+)\}$/)?.[1] : void 0;
+    return key === void 0 ? void 0 : `var(${toVariableName(prefix, "font-family", key)})`;
+  };
   Object.entries(baseTokens.typography.families).forEach(([key, value]) => {
-    assign(toVariableName(prefix, "font-family", key), value);
+    assign(toVariableName(prefix, "font-family", key), familyReference(value) ?? value);
   });
   const typographyScale = baseTokens.typography?.scale ?? {};
   const fontScale = baseTokens.font;
@@ -5488,7 +5581,8 @@ var createCssVariableMap = (tokens2, options = {}) => {
   });
   const assignRole = (rolePrefixParts, entry) => {
     Object.entries(ROLE_FIELD_SUFFIXES).forEach(([field, suffix]) => {
-      assign(toVariableName(prefix, ...rolePrefixParts, suffix), entry[field]);
+      const value = entry[field];
+      assign(toVariableName(prefix, ...rolePrefixParts, suffix), field === "fontFamily" && familyReference(value) || value);
     });
   };
   const heading = baseTokens.typography?.heading;
@@ -5538,6 +5632,17 @@ var createCssVariableMap = (tokens2, options = {}) => {
   Object.entries(baseTokens.opacity).forEach(([key, value]) => {
     assign(toVariableName(prefix, "opacity", key), value);
   });
+  const decorative = baseTokens.decorative;
+  if (isPlainObject(decorative)) {
+    const assignDecorative = (node, parts) => {
+      if (!isPlainObject(node)) {
+        assign(toVariableName(prefix, ...parts.map(kebabCase)), node);
+        return;
+      }
+      Object.entries(node).forEach(([key, nested]) => assignDecorative(nested, [...parts, key]));
+    };
+    Object.entries(decorative).filter(([group]) => group !== "gradient").forEach(([group, node]) => assignDecorative(node, [group]));
+  }
   assign(toVariableName(prefix, "focus-ring-width"), baseTokens.accessibility.focusRing.width);
   assign(toVariableName(prefix, "focus-ring-offset"), baseTokens.accessibility.focusRing.offset);
   assign(toVariableName(prefix, "focus-ring-style"), baseTokens.accessibility.focusRing.style);
@@ -5682,6 +5787,23 @@ var generateCssVariables = (tokens2, options = {}) => {
     addBase(varName, actionValue(value));
     addDark(varName, actionValue(getPath(darkAction, [key]) ?? value));
     addHighContrast(varName, actionValue(getPath(highContrastAction, [key]) ?? value));
+  });
+  const gradientValue = (value) => {
+    const raw = isPlainObject(value) && "value" in value ? value.value : value;
+    if (typeof raw !== "string") return pickSemantic(tokens2, value);
+    return resolveValue(
+      tokens2,
+      raw.replace(/\{colors\.brand\.([^}]+)\}/g, (_, step) => `var(${toVariableName(prefix, "action", step)})`)
+    );
+  };
+  const decorativeGradients = getPath(tokens2, ["decorative", "gradient"]);
+  const darkGradients = getPath(darkMode, ["decorative", "gradient"]);
+  const highContrastGradients = getPath(highContrastMode, ["decorative", "gradient"]);
+  Object.entries(isPlainObject(decorativeGradients) ? decorativeGradients : {}).forEach(([key, value]) => {
+    const varName = toVariableName(prefix, "gradient", kebabPathSegment(key));
+    addBase(varName, gradientValue(value));
+    addDark(varName, gradientValue(getPath(darkGradients, [key]) ?? value));
+    addHighContrast(varName, gradientValue(getPath(highContrastGradients, [key]) ?? value));
   });
   const addButtonOverrides = (mode, add) => {
     const buttons = getPath(mode, ["buttons"]);

@@ -382,5 +382,58 @@
       "surface": "{surface.card}",
       "zIndex": "{zIndex.modal}"
     }
+  },
+  "decorative": {
+    "pattern": {
+      "cell": {
+        "sm": "{space.12}",
+        "md": "{space.20}",
+        "lg": "{space.32}",
+        "xl": "{space.48}"
+      },
+      "dotRadius": {
+        "sm": "{space.1}",
+        "md": "{space.2}",
+        "lg": "{space.4}"
+      },
+      "lineWeight": {
+        "sm": "{space.1}",
+        "md": "{space.2}",
+        "lg": "{space.4}"
+      },
+      "opacity": {
+        "subtle": "0.25",
+        "muted": "0.5",
+        "strong": "0.75"
+      }
+    },
+    "fade": {
+      "edge": {
+        "solid": "0%",
+        "clear": "100%"
+      },
+      "corner": {
+        "solid": "0%",
+        "clear": "50%"
+      },
+      "radial": {
+        "solid": "25%",
+        "clear": "75%"
+      }
+    },
+    "shimmer": {
+      "band": {
+        "start": "35%",
+        "peak": "50%",
+        "end": "65%"
+      },
+      "travel": "60%"
+    },
+    "gradient": {
+      "action": {
+        "value": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)",
+        "description": "decorative gradient from the action ramp, for gradient text, rules, and fills; follows data-spectre-action and the colour mode"
+      }
+    }
   }
 }

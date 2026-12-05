@@ -2909,6 +2909,14 @@
       }
     },
     "dark": {
+      "decorative": {
+        "gradient": {
+          "action": {
+            "value": "linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)",
+            "description": "action gradient lifted two steps to read on the dark page"
+          }
+        }
+      },
       "action": {
         "onPage": {
           "value": "{colors.brand.400}",
@@ -5945,6 +5953,14 @@
       }
     },
     "highContrast": {
+      "decorative": {
+        "gradient": {
+          "action": {
+            "value": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
+            "description": "action gradient dropped two steps for high-contrast mode"
+          }
+        }
+      },
       "action": {
         "bg": {
           "value": "{colors.brand.800}",

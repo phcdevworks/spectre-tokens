@@ -6,6 +6,52 @@ reflects package releases published to npm.
 
 ## [Unreleased]
 
+Contract change type: additive
+
+### Added
+
+- Font family selection. `typography.families.heading` and
+  `typography.families.body` are role families that default to
+  `typography.families.sans`. Every heading and display role now takes
+  `{typography.families.heading}`, and body and lead take
+  `{typography.families.body}`. In CSS, `--sp-font-family-heading` and
+  `--sp-font-family-body` are `var(--sp-font-family-sans)`, and each role's
+  `-family` variable is a `var()` reference to one of them. A site sets
+  those two variables on `:root` to choose its faces. Sizes, weights, and
+  spacing stay resolved literals. Rendered fonts do not change unless a site
+  sets them. `check:typography-refs` now checks the role families and allows
+  `var()` only in `-family` variables. Requested by two downstream web
+  integrations that currently reassign 15 role variables to load their own
+  faces.
+- `transitions.duration.ambient` (`7000ms`, `--sp-duration-ambient`), a slow
+  duration for decorative loops such as shimmer sweeps. The existing
+  durations are tuned for UI feedback. Requested by the same integrations.
+- The `decorative` namespace, for the `spectre-ui` pattern layer:
+  - `pattern.cell.{sm,md,lg,xl}` (12/20/32/48px),
+    `pattern.dotRadius.{sm,md,lg}` and `pattern.lineWeight.{sm,md,lg}`
+    (1/2/4px), all `space` references, plus
+    `pattern.opacity.{subtle,muted,strong}` (0.25/0.5/0.75).
+  - `fade.{edge,corner,radial}.{solid,clear}` mask stops.
+  - `shimmer.band.{start,peak,end}` and `shimmer.travel`.
+  - `gradient.action`, a 135° gradient from the action ramp that follows
+    `data-spectre-action`: 500→700 by default, 300→500 in
+    `modes.dark.decorative.gradient.action`, and 700→900 in
+    `modes.highContrast.decorative.gradient.action`.
+  CSS drops the namespace: `--sp-pattern-*`, `--sp-fade-*`,
+  `--sp-shimmer-*`, and `--sp-gradient-action`, which is redeclared in every
+  mode block. In DTCG, the pattern opacities are numbers and
+  `gradient.action` is a `gradient`. `DOWNSTREAM_PARITY.md` gains a
+  `decorative` family.
+- `colors.palette.bradpotts-teal` and `colors.palette.bradpotts-ink`, full
+  `50`–`950` ramps for two downstream web integrations. Both were generated
+  in OKLCH and keep the
+  lightness of their template at every step. `bradpotts-teal` is `teal`
+  turned 12° toward blue with 88% of its chroma, so it is calmer and less
+  neon. `bradpotts-ink` is the sites' dark `slate` (the social card's ink)
+  tinted to a teal-blue hue, 225°. Both pass every `check:contrast` action
+  pair, so a site can select either with
+  `data-spectre-action="bradpotts-teal"` or `"bradpotts-ink"`.
+
 ## [4.16.0] - 2026-12-02
 
 **Release Title:** Dark Mode Secondary Buttons

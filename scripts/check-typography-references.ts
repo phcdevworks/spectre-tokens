@@ -74,10 +74,39 @@ const resolveReference = (value: string): string => {
   return String(resolved);
 };
 
+// role families stay var() references so a consumer can choose the heading
+// and body faces; every other role field is a resolved literal
+const FAMILY_REFERENCE_PATTERN = /^\{typography\.families\.([^}]+)\}$/;
+const ROLE_FAMILIES = ['heading', 'body'] as const;
+const expectedFamily = (value: string): string => {
+  const key = value.match(FAMILY_REFERENCE_PATTERN)?.[1];
+  return key === undefined ? resolveReference(value) : `var(--sp-font-family-${key})`;
+};
+
+ROLE_FAMILIES.forEach((key) => {
+  const value = resolvePath(typography, `typography.families.${key}`);
+  const target = typeof value === 'string' ? value.match(FAMILY_REFERENCE_PATTERN)?.[1] : undefined;
+  if (target === undefined || typeof resolvePath(typography, `typography.families.${target}`) !== 'string') {
+    errors.push(`typography.families.${key} must reference another typography.families stack, got: ${JSON.stringify(value)}`);
+  }
+});
+const roleFamilyOf = (group: string): string => (group === 'body' || group === 'lead' ? 'body' : 'heading');
+[
+  ...HEADING_LEVELS.map((level) => ['heading', typography.typography.heading[level]] as const),
+  ...Object.values(typography.typography.display).map((role) => ['display', role] as const),
+  ['body', typography.typography.body] as const,
+  ['lead', typography.typography.lead] as const
+].forEach(([group, role]) => {
+  const expected = `{typography.families.${roleFamilyOf(group)}}`;
+  if ((role as Record<string, unknown>).fontFamily !== expected) {
+    errors.push(`typography.${group} roles must take fontFamily ${expected}, got: ${JSON.stringify((role as Record<string, unknown>).fontFamily)}`);
+  }
+});
+
 const assertResolvedCss = (css: string, prefixParts: string[], entry: Record<string, unknown>) => {
   const varBase = `--sp-${prefixParts.join('-')}`;
   const expectations: Array<[string, string]> = [
-    [`${varBase}-family`, resolveReference(entry.fontFamily as string)],
+    [`${varBase}-family`, expectedFamily(entry.fontFamily as string)],
     [`${varBase}-size`, resolveReference(entry.fontSize as string)],
     [`${varBase}-line-height`, resolveReference(entry.lineHeight as string)],
     [`${varBase}-weight`, String(entry.fontWeight)],
@@ -99,7 +128,8 @@ roleLines.forEach((line) => {
   if (line.includes('{') || line.includes('}')) {
     errors.push(`Generated CSS leaks an unresolved token reference: ${line.trim()}`);
   }
-  if (line.includes('var(--sp-font-')) {
+  const isFamily = /^\s*--sp-[a-z0-9-]+-family:/.test(line);
+  if (line.includes('var(--sp-font-') && !isFamily) {
     errors.push(`Generated CSS derives a typography role variable via var() indirection instead of a resolved literal: ${line.trim()}`);
   }
 });

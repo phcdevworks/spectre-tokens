@@ -25,7 +25,7 @@ export function isShadowPath(keyPath: string): boolean {
   return SHADOW_PATH_PREFIXES.some((prefix) => withoutModePrefix.startsWith(prefix))
 }
 
-const GRADIENT_LEAF_PATHS = new Set(['surface.hero'])
+const GRADIENT_LEAF_PATHS = new Set(['surface.hero', 'decorative.gradient.action'])
 
 export function isGradientPath(keyPath: string): boolean {
   const withoutModePrefix = keyPath.replace(/^modes\.(default|dark|highContrast)\./, '')
@@ -142,7 +142,7 @@ export function inferType(keyPath: string, value: unknown): string {
   if (/^radii\./.test(keyPath)) return 'dimension'
   if (/^breakpoints\./.test(keyPath)) return 'dimension'
   if (/^zIndex\./.test(keyPath)) return 'number'
-  if (/^opacity\./.test(keyPath)) return 'number'
+  if (/^(decorative\.pattern\.)?opacity\./.test(keyPath)) return 'number'
   if (/^transitions\.duration\./.test(keyPath)) return 'duration'
   if (/^transitions\.easing\./.test(keyPath)) return 'cubicBezier'
   if (/^typography\.families\./.test(keyPath)) return 'fontFamily'
@@ -207,12 +207,12 @@ export function toDTCG(node: unknown, merged: unknown, keyPath = ''): unknown {
 
 function buildLeaf(value: unknown, keyPath: string, merged: unknown): unknown {
   if (typeof value === 'string') {
-    if (/^zIndex\./.test(keyPath) || /^opacity\./.test(keyPath)) {
+    if (/^zIndex\./.test(keyPath) || /^(decorative\.pattern\.)?opacity\./.test(keyPath)) {
       const numeric = Number(value)
       if (!Number.isNaN(numeric)) return { $value: numeric, $type: 'number' }
     }
 
-    if (/^typography\.families\./.test(keyPath)) {
+    if (/^typography\.families\./.test(keyPath) && !WHOLE_ALIAS_PATTERN.test(value)) {
       return { $value: parseFontFamily(value), $type: 'fontFamily' }
     }
 

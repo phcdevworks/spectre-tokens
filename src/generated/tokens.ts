@@ -6620,6 +6620,14 @@ export interface SpectreSourceTokens {
       };
     };
     dark: {
+      decorative: {
+        gradient: {
+          action: {
+            value: string;
+            description: string;
+          };
+        };
+      };
       action: {
         onPage: {
           value: string;
@@ -9967,6 +9975,14 @@ export interface SpectreSourceTokens {
       };
     };
     highContrast: {
+      decorative: {
+        gradient: {
+          action: {
+            value: string;
+            description: string;
+          };
+        };
+      };
       action: {
         bg: {
           value: string;
@@ -14310,6 +14326,32 @@ export interface SpectreSourceTokens {
         '900': string;
         '950': string;
       };
+      'bradpotts-teal': {
+        '50': string;
+        '100': string;
+        '200': string;
+        '300': string;
+        '400': string;
+        '500': string;
+        '600': string;
+        '700': string;
+        '800': string;
+        '900': string;
+        '950': string;
+      };
+      'bradpotts-ink': {
+        '50': string;
+        '100': string;
+        '200': string;
+        '300': string;
+        '400': string;
+        '500': string;
+        '600': string;
+        '700': string;
+        '800': string;
+        '900': string;
+        '950': string;
+      };
     };
   };
   space: {
@@ -14395,6 +14437,7 @@ export interface SpectreSourceTokens {
       slower: string;
       long: string;
       slowest: string;
+      ambient: string;
     };
     easing: {
       linear: string;
@@ -14976,6 +15019,59 @@ export interface SpectreSourceTokens {
       zIndex: string;
     };
   };
+  decorative: {
+    pattern: {
+      cell: {
+        sm: string;
+        md: string;
+        lg: string;
+        xl: string;
+      };
+      dotRadius: {
+        sm: string;
+        md: string;
+        lg: string;
+      };
+      lineWeight: {
+        sm: string;
+        md: string;
+        lg: string;
+      };
+      opacity: {
+        subtle: string;
+        muted: string;
+        strong: string;
+      };
+    };
+    fade: {
+      edge: {
+        solid: string;
+        clear: string;
+      };
+      corner: {
+        solid: string;
+        clear: string;
+      };
+      radial: {
+        solid: string;
+        clear: string;
+      };
+    };
+    shimmer: {
+      band: {
+        start: string;
+        peak: string;
+        end: string;
+      };
+      travel: string;
+    };
+    gradient: {
+      action: {
+        value: string;
+        description: string;
+      };
+    };
+  };
   font: {
     xs: {
       size: string;
@@ -15061,6 +15157,8 @@ export interface SpectreSourceTokens {
       sans: string;
       serif: string;
       mono: string;
+      heading: string;
+      body: string;
     };
     scale: {
       xs: {
@@ -17215,6 +17313,11 @@ export interface SpectreGeneratedTokens {
       };
     };
     dark: {
+      decorative: {
+        gradient: {
+          action: string;
+        };
+      };
       action: {
         onPage: string;
         onSurface: string;
@@ -18105,6 +18208,11 @@ export interface SpectreGeneratedTokens {
       };
     };
     highContrast: {
+      decorative: {
+        gradient: {
+          action: string;
+        };
+      };
       action: {
         bg: string;
         bgHover: string;
@@ -19663,6 +19771,32 @@ export interface SpectreGeneratedTokens {
         '900': string;
         '950': string;
       };
+      'bradpotts-teal': {
+        '50': string;
+        '100': string;
+        '200': string;
+        '300': string;
+        '400': string;
+        '500': string;
+        '600': string;
+        '700': string;
+        '800': string;
+        '900': string;
+        '950': string;
+      };
+      'bradpotts-ink': {
+        '50': string;
+        '100': string;
+        '200': string;
+        '300': string;
+        '400': string;
+        '500': string;
+        '600': string;
+        '700': string;
+        '800': string;
+        '900': string;
+        '950': string;
+      };
     };
   };
   space: {
@@ -19748,6 +19882,7 @@ export interface SpectreGeneratedTokens {
       slower: string;
       long: string;
       slowest: string;
+      ambient: string;
     };
     easing: {
       linear: string;
@@ -20130,6 +20265,56 @@ export interface SpectreGeneratedTokens {
       zIndex: string;
     };
   };
+  decorative: {
+    pattern: {
+      cell: {
+        sm: string;
+        md: string;
+        lg: string;
+        xl: string;
+      };
+      dotRadius: {
+        sm: string;
+        md: string;
+        lg: string;
+      };
+      lineWeight: {
+        sm: string;
+        md: string;
+        lg: string;
+      };
+      opacity: {
+        subtle: string;
+        muted: string;
+        strong: string;
+      };
+    };
+    fade: {
+      edge: {
+        solid: string;
+        clear: string;
+      };
+      corner: {
+        solid: string;
+        clear: string;
+      };
+      radial: {
+        solid: string;
+        clear: string;
+      };
+    };
+    shimmer: {
+      band: {
+        start: string;
+        peak: string;
+        end: string;
+      };
+      travel: string;
+    };
+    gradient: {
+      action: string;
+    };
+  };
   font: {
     xs: {
       size: string;
@@ -20215,6 +20400,8 @@ export interface SpectreGeneratedTokens {
       sans: string;
       serif: string;
       mono: string;
+      heading: string;
+      body: string;
     };
     scale: {
       xs: {
@@ -22369,6 +22556,11 @@ export const coreTokens: SpectreGeneratedTokens = {
       }
     },
     "dark": {
+      "decorative": {
+        "gradient": {
+          "action": "linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)"
+        }
+      },
       "action": {
         "onPage": "{colors.brand.400}",
         "onSurface": "{colors.brand.400}",
@@ -23259,6 +23451,11 @@ export const coreTokens: SpectreGeneratedTokens = {
       }
     },
     "highContrast": {
+      "decorative": {
+        "gradient": {
+          "action": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)"
+        }
+      },
       "action": {
         "bg": "{colors.brand.800}",
         "bgHover": "{colors.brand.900}",
@@ -24816,6 +25013,32 @@ export const coreTokens: SpectreGeneratedTokens = {
         "800": "#2b251b",
         "900": "#1f190e",
         "950": "#0e0a05"
+      },
+      "bradpotts-teal": {
+        "50": "#f1fdfc",
+        "100": "#cef9f7",
+        "200": "#9cf4f0",
+        "300": "#5ae8e5",
+        "400": "#34d1cf",
+        "500": "#2db7b6",
+        "600": "#249394",
+        "700": "#1c7578",
+        "800": "#165d61",
+        "900": "#174d50",
+        "950": "#092e31"
+      },
+      "bradpotts-ink": {
+        "50": "#f7fafb",
+        "100": "#f0f6f8",
+        "200": "#dfe9ee",
+        "300": "#c6d7df",
+        "400": "#85a5b3",
+        "500": "#557987",
+        "600": "#395966",
+        "700": "#244552",
+        "800": "#0f2d38",
+        "900": "#001b25",
+        "950": "#00090f"
       }
     }
   },
@@ -24901,7 +25124,8 @@ export const coreTokens: SpectreGeneratedTokens = {
       "slow": "500ms",
       "slower": "700ms",
       "long": "1000ms",
-      "slowest": "1200ms"
+      "slowest": "1200ms",
+      "ambient": "7000ms"
     },
     "easing": {
       "linear": "linear",
@@ -25284,6 +25508,56 @@ export const coreTokens: SpectreGeneratedTokens = {
       "zIndex": "{zIndex.modal}"
     }
   },
+  "decorative": {
+    "pattern": {
+      "cell": {
+        "sm": "{space.12}",
+        "md": "{space.20}",
+        "lg": "{space.32}",
+        "xl": "{space.48}"
+      },
+      "dotRadius": {
+        "sm": "{space.1}",
+        "md": "{space.2}",
+        "lg": "{space.4}"
+      },
+      "lineWeight": {
+        "sm": "{space.1}",
+        "md": "{space.2}",
+        "lg": "{space.4}"
+      },
+      "opacity": {
+        "subtle": "0.25",
+        "muted": "0.5",
+        "strong": "0.75"
+      }
+    },
+    "fade": {
+      "edge": {
+        "solid": "0%",
+        "clear": "100%"
+      },
+      "corner": {
+        "solid": "0%",
+        "clear": "50%"
+      },
+      "radial": {
+        "solid": "25%",
+        "clear": "75%"
+      }
+    },
+    "shimmer": {
+      "band": {
+        "start": "35%",
+        "peak": "50%",
+        "end": "65%"
+      },
+      "travel": "60%"
+    },
+    "gradient": {
+      "action": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)"
+    }
+  },
   "font": {
     "xs": {
       "size": "0.75rem",
@@ -25368,7 +25642,9 @@ export const coreTokens: SpectreGeneratedTokens = {
     "families": {
       "sans": "system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif",
       "serif": "'Times New Roman', Times, serif",
-      "mono": "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+      "mono": "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace",
+      "heading": "{typography.families.sans}",
+      "body": "{typography.families.sans}"
     },
     "scale": {
       "xs": {
@@ -25452,42 +25728,42 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "heading": {
       "h1": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 800,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "h2": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.3xl.fontSize}",
         "lineHeight": "{typography.scale.3xl.lineHeight}",
         "fontWeight": 700,
         "letterSpacing": "{typography.scale.3xl.letterSpacing}"
       },
       "h3": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.2xl.fontSize}",
         "lineHeight": "{typography.scale.2xl.lineHeight}",
         "fontWeight": 700,
         "letterSpacing": "{typography.scale.2xl.letterSpacing}"
       },
       "h4": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.xl.fontSize}",
         "lineHeight": "{typography.scale.xl.lineHeight}",
         "fontWeight": 600,
         "letterSpacing": "{typography.scale.xl.letterSpacing}"
       },
       "h5": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.xl.fontSize}",
         "lineHeight": "{typography.scale.xl.lineHeight}",
         "fontWeight": 600,
         "letterSpacing": "{typography.scale.xl.letterSpacing}"
       },
       "h6": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.xl.fontSize}",
         "lineHeight": "{typography.scale.xl.lineHeight}",
         "fontWeight": 600,
@@ -25495,7 +25771,7 @@ export const coreTokens: SpectreGeneratedTokens = {
       }
     },
     "body": {
-      "fontFamily": "{typography.families.sans}",
+      "fontFamily": "{typography.families.body}",
       "fontSize": "{typography.scale.md.fontSize}",
       "lineHeight": "{typography.scale.md.lineHeight}",
       "fontWeight": 400,
@@ -25503,42 +25779,42 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "display": {
       "1": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 800,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "2": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 800,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "3": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 700,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "4": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.4xl.fontSize}",
         "lineHeight": "{typography.scale.4xl.lineHeight}",
         "fontWeight": 700,
         "letterSpacing": "{typography.scale.4xl.letterSpacing}"
       },
       "5": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.3xl.fontSize}",
         "lineHeight": "{typography.scale.3xl.lineHeight}",
         "fontWeight": 600,
         "letterSpacing": "{typography.scale.3xl.letterSpacing}"
       },
       "6": {
-        "fontFamily": "{typography.families.sans}",
+        "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.2xl.fontSize}",
         "lineHeight": "{typography.scale.2xl.lineHeight}",
         "fontWeight": 600,
@@ -25546,7 +25822,7 @@ export const coreTokens: SpectreGeneratedTokens = {
       }
     },
     "lead": {
-      "fontFamily": "{typography.families.sans}",
+      "fontFamily": "{typography.families.body}",
       "fontSize": "{typography.scale.xl.fontSize}",
       "lineHeight": "{typography.scale.xl.lineHeight}",
       "fontWeight": 400,

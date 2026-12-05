@@ -63,6 +63,20 @@ two downstream web integrations. `modes.dark.buttons.secondary` gives
 secondary buttons an outlined appearance on dark surfaces. Both integrations
 can pick up the fix through their normal dependency updates after npm publication.
 
+`[Unreleased]` (2026-12-05) holds three requests from
+two downstream web integrations, done and
+verified and waiting on the next release:
+
+- `typography.families.heading`/`body` role families, so a site chooses its
+  faces with `--sp-font-family-heading`/`--sp-font-family-body` on `:root`.
+- `transitions.duration.ambient` (7000ms) for decorative loops.
+- A new `decorative` namespace (pattern cell, dot, line, and opacity steps;
+  fade and shimmer stops; a mode-aware `gradient.action` that follows
+  `data-spectre-action`). The `spectre-ui` pattern layer builds on it.
+- `colors.palette.bradpotts-teal` (a calmer, bluer `teal`) and
+  `bradpotts-ink` (teal-tinted dark `slate`), both selectable with
+  `data-spectre-action`.
+
 There is no active delivery phase. Add the next phase here when new work is
 planned; do not use `Unreleased` for work already included in a versioned
 changelog entry and release tag.

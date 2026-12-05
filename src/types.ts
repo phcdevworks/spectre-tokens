@@ -379,6 +379,9 @@ export interface SpectreModeTokens {
   component: ComponentTokens<SemanticTokenValue>;
   // dark and high-contrast only; the default mode uses the top-level action.*
   action?: Record<string, SemanticTokenValue>;
+  // dark and high-contrast only; the default mode uses the top-level
+  // decorative.gradient.*
+  decorative?: { gradient: Record<string, SemanticTokenValue> };
   // high-contrast mode only; other modes use the top-level buttons.* and link.*
   buttons?: Record<string, Record<string, SemanticTokenValue>>;
   link?: Record<string, SemanticTokenValue>;

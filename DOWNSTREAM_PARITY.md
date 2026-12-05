@@ -5,8 +5,8 @@ Generated from the published CSS output by `npm run build`
 This file is a derived artifact, not contract authority; `tokens/` and
 `contract.manifest.json` remain the source of truth.
 
-Every CSS custom property in `dist/index.css` (1600 total) belongs
-to exactly one of 89 families. A family is the unit a downstream
+Every CSS custom property in `dist/index.css` (1649 total) belongs
+to exactly one of 90 families. A family is the unit a downstream
 recipe or stylesheet consumes: each one needs a consumer in `spectre-ui`
 before its `tests/token-parity.test.ts` passes. The build fails if a new
 variable does not fit an existing family, so a token group cannot ship
@@ -41,7 +41,7 @@ copy.
 
 | Family | Variables | Count | Varies by mode | Source |
 | ------ | --------- | ----- | --------- | ------ |
-| `color` | `--sp-color-*` | 441 | no | `colors` |
+| `color` | `--sp-color-*` | 463 | no | `colors` |
 | `space` | `--sp-space-*` | 25 | no | `space` |
 | `layout-container` | `--sp-layout-container-*` | 10 | no | `layout.container` |
 | `layout-section` | `--sp-layout-section-*` | 14 | no | `layout.section` |
@@ -57,7 +57,7 @@ copy.
 | `opacity` | `--sp-opacity-*` | 7 | no | `opacity` |
 | `z-index` | `--sp-z-index-*` | 9 | no | `zIndex` |
 | `breakpoint` | `--sp-breakpoint-*` | 5 | no | `breakpoints` — CSS does not allow `var()` in `@media` queries; consume these by value. |
-| `motion` | `--sp-duration-*`, `--sp-easing-*`, `--sp-animation-*` | 64 | no | `transitions`, `animations` |
+| `motion` | `--sp-duration-*`, `--sp-easing-*`, `--sp-animation-*` | 65 | no | `transitions`, `animations` |
 | `tracking` | `--sp-tracking-*` | 7 | no | `tracking` |
 | `leading` | `--sp-leading-*` | 6 | no | `leading` |
 | `font-weight` | `--sp-font-weight-*` | 6 | no | `fontWeight` |
@@ -65,12 +65,13 @@ copy.
 | `text-decoration` | `--sp-text-decoration-*` | 6 | no | `textDecoration` |
 | `icon` | `--sp-icon-*` | 7 | no | `icons` |
 | `aspect-ratio` | `--sp-aspect-ratio-*` | 7 | no | `aspectRatios` |
-| `font-family` | `--sp-font-family-*` | 3 | no | `typography.families` |
+| `font-family` | `--sp-font-family-*` | 5 | no | `typography.families` — A site chooses its faces by setting `--sp-font-family-heading` and `--sp-font-family-body` on `:root`; every heading, display, body, and lead role follows. |
+| `decorative` | `--sp-pattern-*`, `--sp-fade-*`, `--sp-shimmer-*`, `--sp-gradient-*` | 24 | 1 of 24 | `decorative`, `modes.*.decorative` — The gradients follow `data-spectre-action` and the colour mode; never redeclare these. |
 | `font-scale` | `--sp-font-*` | 52 | no | `font`, `typography.scale` |
 | `accessibility` | `--sp-focus-ring-*`, `--sp-min-touch-target`, `--sp-min-text-size`, `--sp-reduced-motion`, `--sp-forced-colors` | 7 | no | `accessibility` |
 
 <details>
-<summary><code>color</code> (441)</summary>
+<summary><code>color</code> (463)</summary>
 
 - `--sp-color-brand-50`
 - `--sp-color-brand-100`
@@ -513,6 +514,28 @@ copy.
 - `--sp-color-palette-phcdevworks-paper-800`
 - `--sp-color-palette-phcdevworks-paper-900`
 - `--sp-color-palette-phcdevworks-paper-950`
+- `--sp-color-palette-bradpotts-teal-50`
+- `--sp-color-palette-bradpotts-teal-100`
+- `--sp-color-palette-bradpotts-teal-200`
+- `--sp-color-palette-bradpotts-teal-300`
+- `--sp-color-palette-bradpotts-teal-400`
+- `--sp-color-palette-bradpotts-teal-500`
+- `--sp-color-palette-bradpotts-teal-600`
+- `--sp-color-palette-bradpotts-teal-700`
+- `--sp-color-palette-bradpotts-teal-800`
+- `--sp-color-palette-bradpotts-teal-900`
+- `--sp-color-palette-bradpotts-teal-950`
+- `--sp-color-palette-bradpotts-ink-50`
+- `--sp-color-palette-bradpotts-ink-100`
+- `--sp-color-palette-bradpotts-ink-200`
+- `--sp-color-palette-bradpotts-ink-300`
+- `--sp-color-palette-bradpotts-ink-400`
+- `--sp-color-palette-bradpotts-ink-500`
+- `--sp-color-palette-bradpotts-ink-600`
+- `--sp-color-palette-bradpotts-ink-700`
+- `--sp-color-palette-bradpotts-ink-800`
+- `--sp-color-palette-bradpotts-ink-900`
+- `--sp-color-palette-bradpotts-ink-950`
 
 </details>
 <details>
@@ -738,7 +761,7 @@ copy.
 
 </details>
 <details>
-<summary><code>motion</code> (64)</summary>
+<summary><code>motion</code> (65)</summary>
 
 - `--sp-duration-reduced`
 - `--sp-duration-instant`
@@ -750,6 +773,7 @@ copy.
 - `--sp-duration-slower`
 - `--sp-duration-long`
 - `--sp-duration-slowest`
+- `--sp-duration-ambient`
 - `--sp-easing-linear`
 - `--sp-easing-in`
 - `--sp-easing-out`
@@ -894,11 +918,42 @@ copy.
 
 </details>
 <details>
-<summary><code>font-family</code> (3)</summary>
+<summary><code>font-family</code> (5)</summary>
 
 - `--sp-font-family-sans`
 - `--sp-font-family-serif`
 - `--sp-font-family-mono`
+- `--sp-font-family-heading`
+- `--sp-font-family-body`
+
+</details>
+<details>
+<summary><code>decorative</code> (24)</summary>
+
+- `--sp-gradient-action` (varies by mode)
+- `--sp-pattern-cell-sm`
+- `--sp-pattern-cell-md`
+- `--sp-pattern-cell-lg`
+- `--sp-pattern-cell-xl`
+- `--sp-pattern-dot-radius-sm`
+- `--sp-pattern-dot-radius-md`
+- `--sp-pattern-dot-radius-lg`
+- `--sp-pattern-line-weight-sm`
+- `--sp-pattern-line-weight-md`
+- `--sp-pattern-line-weight-lg`
+- `--sp-pattern-opacity-subtle`
+- `--sp-pattern-opacity-muted`
+- `--sp-pattern-opacity-strong`
+- `--sp-fade-edge-solid`
+- `--sp-fade-edge-clear`
+- `--sp-fade-corner-solid`
+- `--sp-fade-corner-clear`
+- `--sp-fade-radial-solid`
+- `--sp-fade-radial-clear`
+- `--sp-shimmer-band-start`
+- `--sp-shimmer-band-peak`
+- `--sp-shimmer-band-end`
+- `--sp-shimmer-travel`
 
 </details>
 <details>

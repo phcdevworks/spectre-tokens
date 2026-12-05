@@ -94,6 +94,7 @@ The current public top-level namespaces are:
 - `control`
 - `elevation`
 - `action`
+- `decorative`
 
 These namespaces are treated as public and stable unless intentionally changed
 through the contract process described in this document.
@@ -246,6 +247,31 @@ These rules apply to specific token families beyond the general rules above.
   `@media (min-width: <breakpoint>)`, so the variable name stays the same.
   `check:typography-refs` enforces all of this. Changing a responsive size is
   a semantic change.
+- `typography.families.heading` and `typography.families.body` are role
+  families. Each references another family stack (`sans` by default). Every
+  heading and display role takes `{typography.families.heading}`, and body
+  and lead take `{typography.families.body}`. In CSS the role `-family`
+  variables are `var(--sp-font-family-heading)` or
+  `var(--sp-font-family-body)`, and those two are the only `--sp-*`
+  variables a consumer may set, on `:root`, to choose its faces. Every other
+  role field stays a resolved literal. `check:typography-refs` enforces this.
+  Re-pointing a role family at another stack is a semantic change.
+
+### Decorative layer
+
+- `decorative` holds values for textures and ambient effects:
+  `pattern.cell`, `pattern.dotRadius`, and `pattern.lineWeight` reference
+  `space` steps; `pattern.opacity` is `subtle`, `muted`, and `strong`;
+  `fade.{edge,corner,radial}.{solid,clear}` and
+  `shimmer.band.{start,peak,end}` are gradient stop percentages; and
+  `shimmer.travel` is the share of a cycle spent sweeping. CSS drops the
+  namespace (`--sp-pattern-*`, `--sp-fade-*`, `--sp-shimmer-*`).
+- `decorative.gradient.<role>` is mode-aware (`modes.{dark,highContrast}.decorative.gradient`)
+  and emitted as `--sp-gradient-<role>`. Brand steps in a gradient become
+  `var(--sp-action-<step>)`, so it follows `data-spectre-action`.
+- `transitions.duration.ambient` is for decorative loops, not UI feedback.
+- Adding a step or role is additive; changing a value is a semantic change;
+  removing or renaming one is breaking.
 
 ### Action colour
 
@@ -519,7 +545,10 @@ The generator applies structural transforms so `$value` matches the shape DTCG's
   `[0, 0, 1, 1]`) are parsed into a 4-number array to match
   `$type: "cubicBezier"`.
 - **`typography.families.*`**: comma-separated CSS font stacks are split into an
-  array of unquoted family names to match `$type: "fontFamily"`.
+  array of unquoted family names to match `$type: "fontFamily"`. The role
+  families `heading` and `body` stay whole-value aliases.
+- **`decorative.pattern.opacity.*`**: converted to JSON numbers, like
+  `opacity.*`.
 - **`shadows.*`, `component.modal.shadow`, `buttons.cta.shadow`**: CSS
   `box-shadow` strings are parsed into DTCG's structured shadow shape
   (`{ color, offsetX, offsetY, blur, spread }`, or an array of these for
@@ -527,7 +556,7 @@ The generator applies structural transforms so `$value` matches the shape DTCG's
   path-scoped, not shape-detected, so composite alpha-colors that happen to
   contain a `/ <alpha>` suffix (e.g. `surface.overlay`, `buttons.*.focusRing`)
   are never mistaken for a shadow and stay `$type: "color"`.
-- **`surface.hero`**: CSS `linear-gradient(<angle>, <color> <pos>%, ...)`
+- **`surface.hero`, `decorative.gradient.action`**: CSS `linear-gradient(<angle>, <color> <pos>%, ...)`
   strings are parsed into DTCG's `gradient` `$type` — an array of
   `{ color, position }` stops, with `position` normalized from a CSS percentage
   to a 0–1 number — per the

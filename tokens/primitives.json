@@ -81,7 +81,8 @@
       "slow": "500ms",
       "slower": "700ms",
       "long": "1000ms",
-      "slowest": "1200ms"
+      "slowest": "1200ms",
+      "ambient": "7000ms"
     },
     "easing": {
       "linear": "linear",

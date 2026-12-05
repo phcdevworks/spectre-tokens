@@ -31,7 +31,8 @@
     "fontSize",
     "control",
     "elevation",
-    "action"
+    "action",
+    "decorative"
   ],
   "requiredOutputs": {
     "js": {
@@ -266,7 +267,18 @@
         "layout.container.maxWidth",
         "layout.container.maxWidthProse",
         "layout.container.maxWidthWide",
-        "layout.sidebar.width"
+        "layout.sidebar.width",
+        "typography.families.heading",
+        "typography.families.body",
+        "transitions.duration.ambient",
+        "decorative.pattern.cell.md",
+        "decorative.pattern.dotRadius.md",
+        "decorative.pattern.lineWeight.md",
+        "decorative.pattern.opacity.muted",
+        "decorative.fade.corner.clear",
+        "decorative.shimmer.travel",
+        "decorative.gradient.action",
+        "modes.dark.decorative.gradient.action"
       ],
       "requiredStringPaths": [
         "surface.page",
@@ -403,7 +415,17 @@
         "--sp-action-on-page",
         "--sp-action-rail",
         "--sp-typography-responsive-md-heading-h1-size",
-        "--sp-typography-responsive-md-display-1-size"
+        "--sp-typography-responsive-md-display-1-size",
+        "--sp-font-family-heading",
+        "--sp-font-family-body",
+        "--sp-duration-ambient",
+        "--sp-pattern-cell-md",
+        "--sp-pattern-dot-radius-md",
+        "--sp-pattern-line-weight-md",
+        "--sp-pattern-opacity-muted",
+        "--sp-fade-edge-clear",
+        "--sp-shimmer-band-peak",
+        "--sp-gradient-action"
       ],
       "requiredDarkModeVariables": [
         "--sp-surface-page",
@@ -423,7 +445,8 @@
         "--sp-meter-fill-optimum",
         "--sp-code-syntax-keyword",
         "--sp-action-on-page",
-        "--sp-action-rail"
+        "--sp-action-rail",
+        "--sp-gradient-action"
       ]
     },
     "design": {
@@ -448,7 +471,7 @@
         "breakpoints", "zIndex", "transitions", "animations", "opacity",
         "aspectRatios", "icons", "border", "accessibility", "buttons", "forms",
         "link", "surface", "text", "component", "modes", "tracking", "leading", "textDecoration", "fontWeight", "fontSize",
-        "control", "elevation", "action"
+        "control", "elevation", "action", "decorative"
       ]
     },
     "dtcg": {
@@ -457,7 +480,7 @@
         "breakpoints", "zIndex", "transitions", "animations", "opacity",
         "aspectRatios", "icons", "border", "accessibility", "buttons", "forms",
         "link", "surface", "text", "component", "tracking", "leading", "textDecoration", "fontWeight", "fontSize",
-        "control", "elevation", "action"
+        "control", "elevation", "action", "decorative"
       ]
     },
     "css": {
@@ -483,6 +506,10 @@
         { "sourcePath": "transitions.easing", "prefixParts": ["easing"], "blockStrategy": "cascade-only" },
         { "sourcePath": "link", "prefixParts": ["link"], "blockStrategy": "mode-scoped" },
         { "sourcePath": "action", "prefixParts": ["action"], "blockStrategy": "mode-scoped" },
+        { "sourcePath": "decorative.gradient", "prefixParts": ["gradient"], "blockStrategy": "mode-scoped" },
+        { "sourcePath": "decorative.pattern", "prefixParts": ["pattern"], "blockStrategy": "cascade-only", "kebab": true },
+        { "sourcePath": "decorative.fade", "prefixParts": ["fade"], "blockStrategy": "cascade-only" },
+        { "sourcePath": "decorative.shimmer", "prefixParts": ["shimmer"], "blockStrategy": "cascade-only" },
         { "sourcePath": "modes.default.surface", "prefixParts": ["surface"], "blockStrategy": "mode-scoped" },
         { "sourcePath": "modes.default.text.onPage", "prefixParts": ["text", "on", "page"], "blockStrategy": "mode-scoped" },
         { "sourcePath": "modes.default.text.onSurface", "prefixParts": ["text", "on", "surface"], "blockStrategy": "mode-scoped" },
@@ -515,7 +542,7 @@
         "animations splits into a flat set (fadeIn, fadeOut, ...) plus a nested reducedMotion sub-object emitted with an extra reduced-motion path segment. Covered by check:css requiredVariables.",
         "component is covered exhaustively by tests/css-semantic-coverage.test.ts, which already asserts full leaf coverage per component group.",
         "modes.dark.text is covered by the css-semantic-coverage test asserting tokens.modes.default.surface keys; dark-mode text/surface parity is asserted via requiredDarkModeVariables.",
-        "typography.heading.*, typography.body, typography.display.*, and typography.lead map camelCase role fields (fontFamily, fontSize, lineHeight, fontWeight, letterSpacing) to distinct CSS suffixes (family, size, line-height, weight, letter-spacing) rather than the generic per-leaf checker's default kebab-of-field-name suffix. Covered by check:typography-refs, which is part of npm run check and asserts: every role field is a {typography.*} reference (not a bare scale/family string) that resolves to a real leaf, and generated CSS emits the fully resolved literal for every role variable with no dangling {} references and no var(--sp-font-*) indirection. tests/typography-roles.test.ts duplicates this CSS coverage as a Vitest suite for local dev feedback; it is not part of npm run check and is not the enforced gate."
+        "typography.heading.*, typography.body, typography.display.*, and typography.lead map camelCase role fields (fontFamily, fontSize, lineHeight, fontWeight, letterSpacing) to distinct CSS suffixes (family, size, line-height, weight, letter-spacing) rather than the generic per-leaf checker's default kebab-of-field-name suffix. Covered by check:typography-refs, which is part of npm run check and asserts: every role field is a {typography.*} reference (not a bare scale/family string) that resolves to a real leaf, and generated CSS emits the fully resolved literal for every role size, line-height, weight, and letter-spacing variable with no dangling {} references and no var(--sp-font-*) indirection. Role family variables are the one exception: typography.families.heading and typography.families.body reference another family stack and emit var(--sp-font-family-sans); heading and display roles emit var(--sp-font-family-heading) and body and lead roles var(--sp-font-family-body), so a consumer chooses both faces by setting those two variables on :root. tests/typography-roles.test.ts duplicates this CSS coverage as a Vitest suite for local dev feedback; it is not part of npm run check and is not the enforced gate."
       ]
     }
   },

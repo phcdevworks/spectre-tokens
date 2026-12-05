@@ -367,8 +367,17 @@ export const createCssVariableMap = (tokens: SpectreTokens, options: CssVariable
     })
   }
 
+  // a family that names another family (heading, body) and every role's
+  // fontFamily stay var() references, so a consumer that sets
+  // --sp-font-family-heading or --sp-font-family-body on :root restyles every
+  // role that reads it; sizes, weights, and spacing stay resolved literals
+  const familyReference = (value: unknown): string | undefined => {
+    const key = typeof value === 'string' ? value.match(/^\{typography\.families\.([^}]+)\}$/)?.[1] : undefined
+    return key === undefined ? undefined : `var(${toVariableName(prefix, 'font-family', key)})`
+  }
+
   Object.entries(baseTokens.typography.families).forEach(([key, value]) => {
-    assign(toVariableName(prefix, 'font-family', key), value)
+    assign(toVariableName(prefix, 'font-family', key), familyReference(value) ?? value)
   })
 
   const typographyScale = baseTokens.typography?.scale ?? {}
@@ -395,7 +404,8 @@ export const createCssVariableMap = (tokens: SpectreTokens, options: CssVariable
 
   const assignRole = (rolePrefixParts: string[], entry: TypographyRoleEntry) => {
     Object.entries(ROLE_FIELD_SUFFIXES).forEach(([field, suffix]) => {
-      assign(toVariableName(prefix, ...rolePrefixParts, suffix), entry[field as keyof TypographyRoleEntry])
+      const value = entry[field as keyof TypographyRoleEntry]
+      assign(toVariableName(prefix, ...rolePrefixParts, suffix), (field === 'fontFamily' && familyReference(value)) || value)
     })
   }
 
@@ -456,6 +466,22 @@ export const createCssVariableMap = (tokens: SpectreTokens, options: CssVariable
   Object.entries(baseTokens.opacity).forEach(([key, value]) => {
     assign(toVariableName(prefix, 'opacity', key), value)
   })
+
+  // decorative groups drop the namespace (`--sp-pattern-cell-md`); gradients
+  // are mode-aware and emitted with the mode blocks instead
+  const decorative = (baseTokens as unknown as Record<string, unknown>).decorative
+  if (isPlainObject(decorative)) {
+    const assignDecorative = (node: unknown, parts: string[]): void => {
+      if (!isPlainObject(node)) {
+        assign(toVariableName(prefix, ...parts.map(kebabCase)), node)
+        return
+      }
+      Object.entries(node).forEach(([key, nested]) => assignDecorative(nested, [...parts, key]))
+    }
+    Object.entries(decorative)
+      .filter(([group]) => group !== 'gradient')
+      .forEach(([group, node]) => assignDecorative(node, [group]))
+  }
 
   assign(toVariableName(prefix, 'focus-ring-width'), baseTokens.accessibility.focusRing.width)
   assign(toVariableName(prefix, 'focus-ring-offset'), baseTokens.accessibility.focusRing.offset)
@@ -636,6 +662,26 @@ export const generateCssVariables = (tokens: SpectreTokens, options: CssVariable
     addBase(varName, actionValue(value))
     addDark(varName, actionValue(getPath(darkAction, [key]) ?? value))
     addHighContrast(varName, actionValue(getPath(highContrastAction, [key]) ?? value))
+  })
+
+  // every brand step inside a gradient reads the action ramp, so the gradient
+  // follows data-spectre-action as the action role does
+  const gradientValue = (value: unknown): string | undefined => {
+    const raw = isPlainObject(value) && 'value' in value ? value.value : value
+    if (typeof raw !== 'string') return pickSemantic(tokens, value)
+    return resolveValue(
+      tokens,
+      raw.replace(/\{colors\.brand\.([^}]+)\}/g, (_, step: string) => `var(${toVariableName(prefix, 'action', step)})`)
+    )
+  }
+  const decorativeGradients = getPath(tokens, ['decorative', 'gradient'])
+  const darkGradients = getPath(darkMode, ['decorative', 'gradient'])
+  const highContrastGradients = getPath(highContrastMode, ['decorative', 'gradient'])
+  Object.entries(isPlainObject(decorativeGradients) ? decorativeGradients : {}).forEach(([key, value]) => {
+    const varName = toVariableName(prefix, 'gradient', kebabPathSegment(key))
+    addBase(varName, gradientValue(value))
+    addDark(varName, gradientValue(getPath(darkGradients, [key]) ?? value))
+    addHighContrast(varName, gradientValue(getPath(highContrastGradients, [key]) ?? value))
   })
 
   // `buttons` is declared in :root; dark overrides only the variants whose

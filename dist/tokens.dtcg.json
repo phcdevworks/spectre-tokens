@@ -5658,6 +5658,24 @@
       }
     },
     "dark": {
+      "decorative": {
+        "gradient": {
+          "action": {
+            "$value": [
+              {
+                "color": "{colors.brand.300}",
+                "position": 0
+              },
+              {
+                "color": "{colors.brand.500}",
+                "position": 1
+              }
+            ],
+            "$type": "gradient",
+            "$description": "action gradient lifted two steps to read on the dark page"
+          }
+        }
+      },
       "action": {
         "onPage": {
           "$value": "{colors.brand.400}",
@@ -8255,6 +8273,24 @@
       }
     },
     "highContrast": {
+      "decorative": {
+        "gradient": {
+          "action": {
+            "$value": [
+              {
+                "color": "{colors.brand.700}",
+                "position": 0
+              },
+              {
+                "color": "{colors.brand.900}",
+                "position": 1
+              }
+            ],
+            "$type": "gradient",
+            "$description": "action gradient dropped two steps for high-contrast mode"
+          }
+        }
+      },
       "action": {
         "bg": {
           "$value": "{colors.brand.800}",
@@ -13181,6 +13217,98 @@
           "$value": "#0e0a05",
           "$type": "color"
         }
+      },
+      "bradpotts-teal": {
+        "50": {
+          "$value": "#f1fdfc",
+          "$type": "color"
+        },
+        "100": {
+          "$value": "#cef9f7",
+          "$type": "color"
+        },
+        "200": {
+          "$value": "#9cf4f0",
+          "$type": "color"
+        },
+        "300": {
+          "$value": "#5ae8e5",
+          "$type": "color"
+        },
+        "400": {
+          "$value": "#34d1cf",
+          "$type": "color"
+        },
+        "500": {
+          "$value": "#2db7b6",
+          "$type": "color"
+        },
+        "600": {
+          "$value": "#249394",
+          "$type": "color"
+        },
+        "700": {
+          "$value": "#1c7578",
+          "$type": "color"
+        },
+        "800": {
+          "$value": "#165d61",
+          "$type": "color"
+        },
+        "900": {
+          "$value": "#174d50",
+          "$type": "color"
+        },
+        "950": {
+          "$value": "#092e31",
+          "$type": "color"
+        }
+      },
+      "bradpotts-ink": {
+        "50": {
+          "$value": "#f7fafb",
+          "$type": "color"
+        },
+        "100": {
+          "$value": "#f0f6f8",
+          "$type": "color"
+        },
+        "200": {
+          "$value": "#dfe9ee",
+          "$type": "color"
+        },
+        "300": {
+          "$value": "#c6d7df",
+          "$type": "color"
+        },
+        "400": {
+          "$value": "#85a5b3",
+          "$type": "color"
+        },
+        "500": {
+          "$value": "#557987",
+          "$type": "color"
+        },
+        "600": {
+          "$value": "#395966",
+          "$type": "color"
+        },
+        "700": {
+          "$value": "#244552",
+          "$type": "color"
+        },
+        "800": {
+          "$value": "#0f2d38",
+          "$type": "color"
+        },
+        "900": {
+          "$value": "#001b25",
+          "$type": "color"
+        },
+        "950": {
+          "$value": "#00090f",
+          "$type": "color"
+        }
       }
     }
   },
@@ -13502,6 +13630,10 @@
       },
       "slowest": {
         "$value": "1200ms",
+        "$type": "duration"
+      },
+      "ambient": {
+        "$value": "7000ms",
         "$type": "duration"
       }
     },
@@ -14681,6 +14813,138 @@
       }
     }
   },
+  "decorative": {
+    "pattern": {
+      "cell": {
+        "sm": {
+          "$value": "{space.12}",
+          "$type": "dimension"
+        },
+        "md": {
+          "$value": "{space.20}",
+          "$type": "dimension"
+        },
+        "lg": {
+          "$value": "{space.32}",
+          "$type": "dimension"
+        },
+        "xl": {
+          "$value": "{space.48}",
+          "$type": "dimension"
+        }
+      },
+      "dotRadius": {
+        "sm": {
+          "$value": "{space.1}",
+          "$type": "dimension"
+        },
+        "md": {
+          "$value": "{space.2}",
+          "$type": "dimension"
+        },
+        "lg": {
+          "$value": "{space.4}",
+          "$type": "dimension"
+        }
+      },
+      "lineWeight": {
+        "sm": {
+          "$value": "{space.1}",
+          "$type": "dimension"
+        },
+        "md": {
+          "$value": "{space.2}",
+          "$type": "dimension"
+        },
+        "lg": {
+          "$value": "{space.4}",
+          "$type": "dimension"
+        }
+      },
+      "opacity": {
+        "subtle": {
+          "$value": 0.25,
+          "$type": "number"
+        },
+        "muted": {
+          "$value": 0.5,
+          "$type": "number"
+        },
+        "strong": {
+          "$value": 0.75,
+          "$type": "number"
+        }
+      }
+    },
+    "fade": {
+      "edge": {
+        "solid": {
+          "$value": "0%",
+          "$type": "dimension"
+        },
+        "clear": {
+          "$value": "100%",
+          "$type": "dimension"
+        }
+      },
+      "corner": {
+        "solid": {
+          "$value": "0%",
+          "$type": "dimension"
+        },
+        "clear": {
+          "$value": "50%",
+          "$type": "dimension"
+        }
+      },
+      "radial": {
+        "solid": {
+          "$value": "25%",
+          "$type": "dimension"
+        },
+        "clear": {
+          "$value": "75%",
+          "$type": "dimension"
+        }
+      }
+    },
+    "shimmer": {
+      "band": {
+        "start": {
+          "$value": "35%",
+          "$type": "dimension"
+        },
+        "peak": {
+          "$value": "50%",
+          "$type": "dimension"
+        },
+        "end": {
+          "$value": "65%",
+          "$type": "dimension"
+        }
+      },
+      "travel": {
+        "$value": "60%",
+        "$type": "dimension"
+      }
+    },
+    "gradient": {
+      "action": {
+        "$value": [
+          {
+            "color": "{colors.brand.500}",
+            "position": 0
+          },
+          {
+            "color": "{colors.brand.700}",
+            "position": 1
+          }
+        ],
+        "$type": "gradient",
+        "$description": "decorative gradient from the action ramp, for gradient text, rules, and fills; follows data-spectre-action and the colour mode"
+      }
+    }
+  },
   "font": {
     "xs": {
       "size": {
@@ -14948,6 +15212,14 @@
           "monospace"
         ],
         "$type": "fontFamily"
+      },
+      "heading": {
+        "$value": "{typography.families.sans}",
+        "$type": "fontFamily"
+      },
+      "body": {
+        "$value": "{typography.families.sans}",
+        "$type": "fontFamily"
       }
     },
     "scale": {
@@ -15189,7 +15461,7 @@
     "heading": {
       "h1": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15211,7 +15483,7 @@
       },
       "h2": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15233,7 +15505,7 @@
       },
       "h3": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15255,7 +15527,7 @@
       },
       "h4": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15277,7 +15549,7 @@
       },
       "h5": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15299,7 +15571,7 @@
       },
       "h6": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15322,7 +15594,7 @@
     },
     "body": {
       "fontFamily": {
-        "$value": "{typography.families.sans}",
+        "$value": "{typography.families.body}",
         "$type": "fontFamily"
       },
       "fontSize": {
@@ -15345,7 +15617,7 @@
     "display": {
       "1": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15367,7 +15639,7 @@
       },
       "2": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15389,7 +15661,7 @@
       },
       "3": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15411,7 +15683,7 @@
       },
       "4": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15433,7 +15705,7 @@
       },
       "5": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15455,7 +15727,7 @@
       },
       "6": {
         "fontFamily": {
-          "$value": "{typography.families.sans}",
+          "$value": "{typography.families.heading}",
           "$type": "fontFamily"
         },
         "fontSize": {
@@ -15478,7 +15750,7 @@
     },
     "lead": {
       "fontFamily": {
-        "$value": "{typography.families.sans}",
+        "$value": "{typography.families.body}",
         "$type": "fontFamily"
       },
       "fontSize": {

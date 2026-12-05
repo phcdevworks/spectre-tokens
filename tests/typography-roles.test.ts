@@ -17,7 +17,6 @@ const resolveReference = (value: string): string => {
 }
 
 const resolveRole = (entry: TypographyRoleEntry) => ({
-  fontFamily: resolveReference(entry.fontFamily),
   fontSize: resolveReference(entry.fontSize),
   lineHeight: resolveReference(entry.lineHeight),
   fontWeight: entry.fontWeight,
@@ -27,10 +26,10 @@ const resolveRole = (entry: TypographyRoleEntry) => ({
 describe('typography.heading / typography.body roles', () => {
   const css = generateCssVariables(tokens)
 
-  it('emits fully resolved family/size/line-height/weight/letter-spacing for every heading level', () => {
+  it('emits the heading family reference and resolved size/line-height/weight/letter-spacing for every heading level', () => {
     HEADING_LEVELS.forEach((level) => {
       const entry = resolveRole(tokens.typography.heading[level])
-      expect(css).toContain(`--sp-heading-${level}-family: ${entry.fontFamily}`)
+      expect(css).toContain(`--sp-heading-${level}-family: var(--sp-font-family-heading);`)
       expect(css).toContain(`--sp-heading-${level}-size: ${entry.fontSize}`)
       expect(css).toContain(`--sp-heading-${level}-line-height: ${entry.lineHeight}`)
       expect(css).toContain(`--sp-heading-${level}-weight: ${entry.fontWeight}`)
@@ -38,13 +37,18 @@ describe('typography.heading / typography.body roles', () => {
     })
   })
 
-  it('emits fully resolved family/size/line-height/weight/letter-spacing for body', () => {
+  it('emits the body family reference and resolved size/line-height/weight/letter-spacing for body', () => {
     const entry = resolveRole(tokens.typography.body)
-    expect(css).toContain(`--sp-body-family: ${entry.fontFamily}`)
+    expect(css).toContain('--sp-body-family: var(--sp-font-family-body);')
     expect(css).toContain(`--sp-body-size: ${entry.fontSize}`)
     expect(css).toContain(`--sp-body-line-height: ${entry.lineHeight}`)
     expect(css).toContain(`--sp-body-weight: ${entry.fontWeight}`)
     expect(css).toContain(`--sp-body-letter-spacing: ${entry.letterSpacing}`)
+  })
+
+  it('points the heading and body role families at the sans stack by default', () => {
+    expect(css).toContain('--sp-font-family-heading: var(--sp-font-family-sans);')
+    expect(css).toContain('--sp-font-family-body: var(--sp-font-family-sans);')
   })
 
   it('never leaks an unresolved token reference into heading/body CSS variables', () => {
@@ -58,10 +62,10 @@ describe('typography.heading / typography.body roles', () => {
     })
   })
 
-  it('never derives a heading/body variable from a var() indirection to another --sp-font-* variable', () => {
+  it('derives only the family field through a var() indirection to another --sp-font-* variable', () => {
     const roleLines = css
       .split('\n')
-      .filter((line) => /--sp-(heading|body)-/.test(line))
+      .filter((line) => /--sp-(heading|body)-/.test(line) && !/-family:/.test(line))
 
     roleLines.forEach((line) => {
       expect(line).not.toContain('var(--sp-font-')

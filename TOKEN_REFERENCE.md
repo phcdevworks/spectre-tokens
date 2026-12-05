@@ -6,7 +6,7 @@ contract authority; `tokens/` and `contract.manifest.json` remain the source
 of truth (see `TOKEN_CONTRACT.md`).
 
 Every leaf token path across all 31 public namespaces
-(3409 total), with its resolved source value and a usage note.
+(3436 total), with its resolved source value and a usage note.
 Values shown here are pre-CSS-resolution source values — `{path.to.token}`
 references are shown as-written, not resolved (see `src/css.ts` for
 resolved CSS output).
@@ -456,6 +456,28 @@ resolved CSS output).
 | `colors.palette.phcdevworks-paper.800` | `#2b251b` | Raw palette color — hue `phcdevworks-paper`, step `800`. |
 | `colors.palette.phcdevworks-paper.900` | `#1f190e` | Raw palette color — hue `phcdevworks-paper`, step `900`. |
 | `colors.palette.phcdevworks-paper.950` | `#0e0a05` | Raw palette color — hue `phcdevworks-paper`, step `950`. |
+| `colors.palette.bradpotts-teal.50` | `#f1fdfc` | Raw palette color — hue `bradpotts-teal`, step `50`. |
+| `colors.palette.bradpotts-teal.100` | `#cef9f7` | Raw palette color — hue `bradpotts-teal`, step `100`. |
+| `colors.palette.bradpotts-teal.200` | `#9cf4f0` | Raw palette color — hue `bradpotts-teal`, step `200`. |
+| `colors.palette.bradpotts-teal.300` | `#5ae8e5` | Raw palette color — hue `bradpotts-teal`, step `300`. |
+| `colors.palette.bradpotts-teal.400` | `#34d1cf` | Raw palette color — hue `bradpotts-teal`, step `400`. |
+| `colors.palette.bradpotts-teal.500` | `#2db7b6` | Raw palette color — hue `bradpotts-teal`, step `500`. |
+| `colors.palette.bradpotts-teal.600` | `#249394` | Raw palette color — hue `bradpotts-teal`, step `600`. |
+| `colors.palette.bradpotts-teal.700` | `#1c7578` | Raw palette color — hue `bradpotts-teal`, step `700`. |
+| `colors.palette.bradpotts-teal.800` | `#165d61` | Raw palette color — hue `bradpotts-teal`, step `800`. |
+| `colors.palette.bradpotts-teal.900` | `#174d50` | Raw palette color — hue `bradpotts-teal`, step `900`. |
+| `colors.palette.bradpotts-teal.950` | `#092e31` | Raw palette color — hue `bradpotts-teal`, step `950`. |
+| `colors.palette.bradpotts-ink.50` | `#f7fafb` | Raw palette color — hue `bradpotts-ink`, step `50`. |
+| `colors.palette.bradpotts-ink.100` | `#f0f6f8` | Raw palette color — hue `bradpotts-ink`, step `100`. |
+| `colors.palette.bradpotts-ink.200` | `#dfe9ee` | Raw palette color — hue `bradpotts-ink`, step `200`. |
+| `colors.palette.bradpotts-ink.300` | `#c6d7df` | Raw palette color — hue `bradpotts-ink`, step `300`. |
+| `colors.palette.bradpotts-ink.400` | `#85a5b3` | Raw palette color — hue `bradpotts-ink`, step `400`. |
+| `colors.palette.bradpotts-ink.500` | `#557987` | Raw palette color — hue `bradpotts-ink`, step `500`. |
+| `colors.palette.bradpotts-ink.600` | `#395966` | Raw palette color — hue `bradpotts-ink`, step `600`. |
+| `colors.palette.bradpotts-ink.700` | `#244552` | Raw palette color — hue `bradpotts-ink`, step `700`. |
+| `colors.palette.bradpotts-ink.800` | `#0f2d38` | Raw palette color — hue `bradpotts-ink`, step `800`. |
+| `colors.palette.bradpotts-ink.900` | `#001b25` | Raw palette color — hue `bradpotts-ink`, step `900`. |
+| `colors.palette.bradpotts-ink.950` | `#00090f` | Raw palette color — hue `bradpotts-ink`, step `950`. |
 
 ## space
 
@@ -575,6 +597,8 @@ resolved CSS output).
 | `typography.families.sans` | `system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif` | typography token. |
 | `typography.families.serif` | `'Times New Roman', Times, serif` | typography token. |
 | `typography.families.mono` | `'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace` | typography token. |
+| `typography.families.heading` | `{typography.families.sans}` | typography token. |
+| `typography.families.body` | `{typography.families.sans}` | typography token. |
 | `typography.scale.xs.fontSize` | `0.75rem` | typography token. |
 | `typography.scale.xs.lineHeight` | `1.25rem` | typography token. |
 | `typography.scale.xs.fontWeight` | `400` | typography token. |
@@ -627,72 +651,72 @@ resolved CSS output).
 | `typography.scale.9xl.lineHeight` | `8.5rem` | typography token. |
 | `typography.scale.9xl.fontWeight` | `900` | typography token. |
 | `typography.scale.9xl.letterSpacing` | `0em` | typography token. |
-| `typography.heading.h1.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.heading.h1.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.heading.h1.fontSize` | `{typography.scale.4xl.fontSize}` | typography token. |
 | `typography.heading.h1.lineHeight` | `{typography.scale.4xl.lineHeight}` | typography token. |
 | `typography.heading.h1.fontWeight` | `800` | typography token. |
 | `typography.heading.h1.letterSpacing` | `{typography.scale.4xl.letterSpacing}` | typography token. |
-| `typography.heading.h2.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.heading.h2.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.heading.h2.fontSize` | `{typography.scale.3xl.fontSize}` | typography token. |
 | `typography.heading.h2.lineHeight` | `{typography.scale.3xl.lineHeight}` | typography token. |
 | `typography.heading.h2.fontWeight` | `700` | typography token. |
 | `typography.heading.h2.letterSpacing` | `{typography.scale.3xl.letterSpacing}` | typography token. |
-| `typography.heading.h3.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.heading.h3.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.heading.h3.fontSize` | `{typography.scale.2xl.fontSize}` | typography token. |
 | `typography.heading.h3.lineHeight` | `{typography.scale.2xl.lineHeight}` | typography token. |
 | `typography.heading.h3.fontWeight` | `700` | typography token. |
 | `typography.heading.h3.letterSpacing` | `{typography.scale.2xl.letterSpacing}` | typography token. |
-| `typography.heading.h4.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.heading.h4.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.heading.h4.fontSize` | `{typography.scale.xl.fontSize}` | typography token. |
 | `typography.heading.h4.lineHeight` | `{typography.scale.xl.lineHeight}` | typography token. |
 | `typography.heading.h4.fontWeight` | `600` | typography token. |
 | `typography.heading.h4.letterSpacing` | `{typography.scale.xl.letterSpacing}` | typography token. |
-| `typography.heading.h5.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.heading.h5.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.heading.h5.fontSize` | `{typography.scale.xl.fontSize}` | typography token. |
 | `typography.heading.h5.lineHeight` | `{typography.scale.xl.lineHeight}` | typography token. |
 | `typography.heading.h5.fontWeight` | `600` | typography token. |
 | `typography.heading.h5.letterSpacing` | `{typography.scale.xl.letterSpacing}` | typography token. |
-| `typography.heading.h6.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.heading.h6.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.heading.h6.fontSize` | `{typography.scale.xl.fontSize}` | typography token. |
 | `typography.heading.h6.lineHeight` | `{typography.scale.xl.lineHeight}` | typography token. |
 | `typography.heading.h6.fontWeight` | `600` | typography token. |
 | `typography.heading.h6.letterSpacing` | `{typography.scale.xl.letterSpacing}` | typography token. |
-| `typography.body.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.body.fontFamily` | `{typography.families.body}` | typography token. |
 | `typography.body.fontSize` | `{typography.scale.md.fontSize}` | typography token. |
 | `typography.body.lineHeight` | `{typography.scale.md.lineHeight}` | typography token. |
 | `typography.body.fontWeight` | `400` | typography token. |
 | `typography.body.letterSpacing` | `{typography.scale.md.letterSpacing}` | typography token. |
-| `typography.display.1.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.display.1.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.display.1.fontSize` | `{typography.scale.4xl.fontSize}` | typography token. |
 | `typography.display.1.lineHeight` | `{typography.scale.4xl.lineHeight}` | typography token. |
 | `typography.display.1.fontWeight` | `800` | typography token. |
 | `typography.display.1.letterSpacing` | `{typography.scale.4xl.letterSpacing}` | typography token. |
-| `typography.display.2.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.display.2.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.display.2.fontSize` | `{typography.scale.4xl.fontSize}` | typography token. |
 | `typography.display.2.lineHeight` | `{typography.scale.4xl.lineHeight}` | typography token. |
 | `typography.display.2.fontWeight` | `800` | typography token. |
 | `typography.display.2.letterSpacing` | `{typography.scale.4xl.letterSpacing}` | typography token. |
-| `typography.display.3.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.display.3.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.display.3.fontSize` | `{typography.scale.4xl.fontSize}` | typography token. |
 | `typography.display.3.lineHeight` | `{typography.scale.4xl.lineHeight}` | typography token. |
 | `typography.display.3.fontWeight` | `700` | typography token. |
 | `typography.display.3.letterSpacing` | `{typography.scale.4xl.letterSpacing}` | typography token. |
-| `typography.display.4.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.display.4.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.display.4.fontSize` | `{typography.scale.4xl.fontSize}` | typography token. |
 | `typography.display.4.lineHeight` | `{typography.scale.4xl.lineHeight}` | typography token. |
 | `typography.display.4.fontWeight` | `700` | typography token. |
 | `typography.display.4.letterSpacing` | `{typography.scale.4xl.letterSpacing}` | typography token. |
-| `typography.display.5.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.display.5.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.display.5.fontSize` | `{typography.scale.3xl.fontSize}` | typography token. |
 | `typography.display.5.lineHeight` | `{typography.scale.3xl.lineHeight}` | typography token. |
 | `typography.display.5.fontWeight` | `600` | typography token. |
 | `typography.display.5.letterSpacing` | `{typography.scale.3xl.letterSpacing}` | typography token. |
-| `typography.display.6.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.display.6.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.display.6.fontSize` | `{typography.scale.2xl.fontSize}` | typography token. |
 | `typography.display.6.lineHeight` | `{typography.scale.2xl.lineHeight}` | typography token. |
 | `typography.display.6.fontWeight` | `600` | typography token. |
 | `typography.display.6.letterSpacing` | `{typography.scale.2xl.letterSpacing}` | typography token. |
-| `typography.lead.fontFamily` | `{typography.families.sans}` | typography token. |
+| `typography.lead.fontFamily` | `{typography.families.body}` | typography token. |
 | `typography.lead.fontSize` | `{typography.scale.xl.fontSize}` | typography token. |
 | `typography.lead.lineHeight` | `{typography.scale.xl.lineHeight}` | typography token. |
 | `typography.lead.fontWeight` | `400` | typography token. |
@@ -825,6 +849,7 @@ resolved CSS output).
 | `transitions.duration.slower` | `700ms` | transitions token. |
 | `transitions.duration.long` | `1000ms` | transitions token. |
 | `transitions.duration.slowest` | `1200ms` | transitions token. |
+| `transitions.duration.ambient` | `7000ms` | transitions token. |
 | `transitions.easing.linear` | `linear` | transitions token. |
 | `transitions.easing.in` | `cubic-bezier(0.4, 0, 1, 1)` | transitions token. |
 | `transitions.easing.out` | `cubic-bezier(0, 0, 0.2, 1)` | transitions token. |
@@ -2240,6 +2265,7 @@ resolved CSS output).
 | `modes.default.component.code.syntax.attribute` | `{colors.palette.teal.800}` | Pairs with `modes.default.component.prose.codeBlock.bg` for contrast. |
 | `modes.default.component.proofing.spelling` | `{colors.error.600}` | Pairs with `modes.default.surface.page` for contrast. |
 | `modes.default.component.proofing.grammar` | `{colors.info.600}` | Pairs with `modes.default.surface.page` for contrast. |
+| `modes.dark.decorative.gradient.action` | `linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)` | action gradient lifted two steps to read on the dark page |
 | `modes.dark.action.onPage` | `{colors.brand.400}` | action-coloured text on the dark page |
 | `modes.dark.action.onSurface` | `{colors.brand.400}` | action-coloured text on dark surface containers |
 | `modes.dark.action.rail` | `{colors.brand.400}` | action-coloured accent rail on the dark page |
@@ -2800,6 +2826,7 @@ resolved CSS output).
 | `modes.dark.buttons.secondary.borderDisabled` | `{colors.neutral.700}` | modes token. |
 | `modes.dark.buttons.secondary.focusRing` | `{colors.info.500} / 0.4` | modes token. |
 | `modes.dark.buttons.secondary.focusVisible` | `{colors.info.500} / 0.4` | modes token. |
+| `modes.highContrast.decorative.gradient.action` | `linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)` | action gradient dropped two steps for high-contrast mode |
 | `modes.highContrast.action.bg` | `{colors.brand.800}` | action fill lifted one step so its text holds 7:1 |
 | `modes.highContrast.action.bgHover` | `{colors.brand.900}` | Pairs with `modes.highContrast.action.text` for contrast. |
 | `modes.highContrast.action.bgActive` | `{colors.brand.900}` | same as bgHover: 900 is the darkest step every action family shares |
