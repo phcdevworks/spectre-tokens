@@ -642,9 +642,11 @@ plus fixed layout width tokens for common consumer shells:
 `layout.container.maxWidth`, `layout.container.maxWidthProse`,
 `layout.container.maxWidthWide`, and `layout.sidebar.width`.
 
-Layout spacing sits on one 8px grid; `check:structure` fails on any off-grid
-step. Section padding, section gap, stack gap, and container inline padding
-run `sm | md | lg | xl | 2xl | 3xl | 4xl`. `sm`–`lg` are fixed. `xl`–`4xl`
+Layout spacing sits on one 8px grid; `check:structure` fails on any other
+off-grid step. Section padding, section gap, stack gap, and container inline padding
+run `sm | md | lg | xl | 2xl | 3xl | 4xl`. Stack gap also has two steps
+below the grid, `xxs` (2px) and `xs` (4px), for pairs that read as one unit,
+such as a title and its subtitle. `xxs`–`lg` are fixed. `xl`–`4xl`
 are responsive: the base value applies on narrow viewports and
 `layout.responsive.lg.*` takes over at the `lg` breakpoint. In CSS, the
 `@media (min-width: 1024px)` block re-points `--sp-layout-*-{xl..4xl}` at

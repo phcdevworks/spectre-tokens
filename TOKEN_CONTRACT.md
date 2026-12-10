@@ -317,6 +317,10 @@ These rules apply to specific token families beyond the general rules above.
   `layout.container.paddingInline`) sits on an 8px grid, and responsive
   steps never shrink at a wider breakpoint. `layout.hero.*` must reference
   section padding steps. `check:structure` enforces all three.
+- The only steps below the grid are `layout.stack.gap.xxs` (2px) and
+  `layout.stack.gap.xs` (4px), for pairs that read as one unit, such as a
+  title and its subtitle. `check:structure` pins both values. Adding another
+  sub-grid step needs the same explicit exception.
 - The `xl`–`4xl` steps are responsive: `layout.responsive.lg.*` holds their
   values from the `lg` breakpoint up, and CSS re-points
   `--sp-layout-*-{xl..4xl}` inside `@media (min-width: 1024px)`, so the

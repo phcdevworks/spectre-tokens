@@ -5,7 +5,7 @@ Generated from the published CSS output by `npm run build`
 This file is a derived artifact, not contract authority; `tokens/` and
 `contract.manifest.json` remain the source of truth.
 
-Every CSS custom property in `dist/index.css` (1651 total) belongs
+Every CSS custom property in `dist/index.css` (1653 total) belongs
 to exactly one of 90 families. A family is the unit a downstream
 recipe or stylesheet consumes: each one needs a consumer in `spectre-ui`
 before its `tests/token-parity.test.ts` passes. The build fails if a new
@@ -45,7 +45,7 @@ copy.
 | `space` | `--sp-space-*` | 25 | no | `space` |
 | `layout-container` | `--sp-layout-container-*` | 10 | no | `layout.container` |
 | `layout-section` | `--sp-layout-section-*` | 14 | no | `layout.section` |
-| `layout-stack` | `--sp-layout-stack-*` | 7 | no | `layout.stack` |
+| `layout-stack` | `--sp-layout-stack-*` | 9 | no | `layout.stack` |
 | `layout-hero` | `--sp-layout-hero-*` | 6 | no | `layout.hero` |
 | `layout-prose` | `--sp-layout-prose-*` | 8 | no | `layout.prose` |
 | `layout-responsive` | `--sp-layout-responsive-*` | 16 | no | `layout.responsive` |
@@ -603,8 +603,10 @@ copy.
 
 </details>
 <details>
-<summary><code>layout-stack</code> (7)</summary>
+<summary><code>layout-stack</code> (9)</summary>
 
+- `--sp-layout-stack-gap-xxs`
+- `--sp-layout-stack-gap-xs`
 - `--sp-layout-stack-gap-sm`
 - `--sp-layout-stack-gap-md`
 - `--sp-layout-stack-gap-lg`

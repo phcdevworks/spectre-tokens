@@ -14934,6 +14934,8 @@ export interface SpectreSourceTokens {
     };
     stack: {
       gap: {
+        xxs: string;
+        xs: string;
         sm: string;
         md: string;
         lg: string;
@@ -20191,6 +20193,8 @@ export interface SpectreGeneratedTokens {
     };
     stack: {
       gap: {
+        xxs: string;
+        xs: string;
         sm: string;
         md: string;
         lg: string;
@@ -25442,6 +25446,8 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "stack": {
       "gap": {
+        "xxs": "0.125rem",
+        "xs": "0.25rem",
         "sm": "0.5rem",
         "md": "1rem",
         "lg": "1.5rem",
@@ -25794,21 +25800,21 @@ export const coreTokens: SpectreGeneratedTokens = {
         "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.xl.fontSize}",
         "lineHeight": "{typography.scale.xl.lineHeight}",
-        "fontWeight": 600,
+        "fontWeight": 700,
         "letterSpacing": "{typography.scale.xl.letterSpacing}"
       },
       "h5": {
         "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.xl.fontSize}",
         "lineHeight": "{typography.scale.xl.lineHeight}",
-        "fontWeight": 600,
+        "fontWeight": 700,
         "letterSpacing": "{typography.scale.xl.letterSpacing}"
       },
       "h6": {
         "fontFamily": "{typography.families.heading}",
         "fontSize": "{typography.scale.xl.fontSize}",
         "lineHeight": "{typography.scale.xl.lineHeight}",
-        "fontWeight": 600,
+        "fontWeight": 700,
         "letterSpacing": "{typography.scale.xl.letterSpacing}"
       }
     },

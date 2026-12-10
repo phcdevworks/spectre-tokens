@@ -100,7 +100,7 @@ Changes to those files must be regenerated, validated, and classified in
 | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `check:types`          | `tsc --noEmit` over src, scripts, tests, and config files                                                                                                            |
 | `check:manifest`       | public namespaces and required outputs vs contract.manifest.json                                                                                                     |
-| `check:structure`      | token tree shape; layout spacing on the 8px grid, responsive steps never shrinking, hero padding referencing section padding                                        |
+| `check:structure`      | token tree shape; layout spacing on the 8px grid (except the pinned 2px/4px `stack.gap.xxs`/`xs`), responsive steps never shrinking, hero padding referencing section padding |
 | `check:locked`         | protected color families unchanged                                                                                                                                   |
 | `check:contrast`       | paired tokens meet WCAG AA (4.5:1), AAA (7:1) under `modes.highContrast`, or their `metadata.minContrast` for non-text pairs                                         |
 | `check:regression`     | required paths, flattened values, banned aliases, and space-linked layout values                                                                                                                                   |

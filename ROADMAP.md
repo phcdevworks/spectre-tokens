@@ -41,7 +41,8 @@ this file does not restate delivered work.
 | — | Table stripe fix requested by `spectre-base`, dark-mode link contrast (`modes.dark.link`, enforced by `check:contrast`), and the Tailwind-matched font scale with a numeric `fontSize` scale | 4.14.0 |
 | — | Dark-mode secondary buttons, requested by two downstream web integrations — `modes.dark.buttons.secondary` keeps secondary buttons outlined on dark surfaces | 4.16.0 |
 | — | Font choice, decorative layer, and personal palette, requested by two downstream web integrations — `typography.families.heading`/`body` role families that a site sets with `--sp-font-family-heading`/`--sp-font-family-body` on `:root`; `transitions.duration.ambient` (7000ms) for decorative loops; a new `decorative` namespace (pattern cell, dot, line, and opacity steps, fade and shimmer stops, and a mode-aware `gradient.action` that follows `data-spectre-action`) for the `spectre-ui` pattern layer; and `colors.palette.bradpotts-teal` and `bradpotts-ink`, both selectable with `data-spectre-action` | 4.17.0 |
-| — | Text-safe action gradient — `decorative.gradient.actionSurface` (700→900, 800→900 in high-contrast mode) paired with `text.onGradient.action`, contrast-checked at every stop for every `data-spectre-action` family; whole-project `check:types` step in `npm run check` | Unreleased |
+| — | Text-safe action gradient — `decorative.gradient.actionSurface` (700→900, 800→900 in high-contrast mode) paired with `text.onGradient.action`, contrast-checked at every stop for every `data-spectre-action` family; whole-project `check:types` step in `npm run check` | 4.18.0 |
+| — | Small headings and tight stack gaps, requested by `spectre-base` — `heading.h4`–`h6` weight raised from 600 to 700; `layout.stack.gap.xxs` (2px) and `xs` (4px), the only layout steps below the 8px grid, pinned by `check:structure` | Unreleased |
 
 ---
 
@@ -66,9 +67,15 @@ families. Once published to npm:
   `--sp-shimmer-*`, and `--sp-gradient-action`, and its heading-face utility
   on `--sp-font-family-heading`.
 
-Unreleased: `--sp-gradient-action-surface` and `--sp-text-on-gradient-action`
-give `spectre-ui` a documented accessible pairing for
-`.sp-bg-gradient-action`. It can use them once the next release is published.
+4.18.0 (2026-12-10) adds `--sp-gradient-action-surface` and
+`--sp-text-on-gradient-action`, so `spectre-ui` has a documented accessible
+pairing for `.sp-bg-gradient-action`.
+
+Unreleased: `heading.h4`–`h6` render at weight 700, and
+`--sp-layout-stack-gap-xxs` (2px) and `--sp-layout-stack-gap-xs` (4px) are
+available for tight pairs such as a title and subtitle. Once published,
+`spectre-base` can drop its child-theme heading-weight override, and
+`spectre-ui` can expose `xs` and `xxs` in its stack recipe.
 
 4.16.0 (2026-12-02) fixed dark-mode secondary buttons. Downstream repos are
 on 4.15.0 or 4.16.0. No downstream repo is blocked on this package.

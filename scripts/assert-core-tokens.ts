@@ -93,9 +93,14 @@ layoutPaths.forEach((path) => {
   ensureInSpace(getPathValue(tokens, path), path);
 });
 
-// Layout spacing sits on one 8px grid; 4px and finer steps are reserved for
-// spacing inside a component, never between layout blocks.
+// Layout spacing sits on one 8px grid. The only steps below it are the two
+// tightest stack gaps, for pairs that read as one unit, such as a title and
+// its subtitle.
 const LAYOUT_GRID_PX = 8;
+const SUB_GRID_LAYOUT_STEPS: Record<string, number> = {
+  'layout.stack.gap.xxs': 2,
+  'layout.stack.gap.xs': 4
+};
 const toPx = (value: string): number | undefined => {
   const match = value.match(/^(\d+(?:\.\d+)?)(rem|px)$/);
   if (!match) return undefined;
@@ -127,6 +132,14 @@ layoutScaleNodes.forEach(([scalePath, node]) => {
   Object.entries(node as Record<string, unknown>).forEach(([step, value]) => {
     const path = `${scalePath}.${step}`;
     const px = typeof value === 'string' ? toPx(value) : undefined;
+    if (path in SUB_GRID_LAYOUT_STEPS) {
+      if (px !== SUB_GRID_LAYOUT_STEPS[path]) {
+        throw new Error(
+          `Sub-grid layout step must be ${SUB_GRID_LAYOUT_STEPS[path]}px: ${path} -> ${String(value)}`
+        );
+      }
+      return;
+    }
     if (px === undefined || px % LAYOUT_GRID_PX !== 0) {
       throw new Error(`Layout spacing is off the ${LAYOUT_GRID_PX}px grid: ${path} -> ${String(value)}`);
     }

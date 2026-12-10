@@ -4778,6 +4778,8 @@ interface SpectreGeneratedTokens {
         };
         stack: {
             gap: {
+                xxs: string;
+                xs: string;
                 sm: string;
                 md: string;
                 lg: string;

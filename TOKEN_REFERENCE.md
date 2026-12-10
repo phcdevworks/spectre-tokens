@@ -6,7 +6,7 @@ contract authority; `tokens/` and `contract.manifest.json` remain the source
 of truth (see `TOKEN_CONTRACT.md`).
 
 Every leaf token path across all 31 public namespaces
-(3439 total), with its resolved source value and a usage note.
+(3441 total), with its resolved source value and a usage note.
 Values shown here are pre-CSS-resolution source values — `{path.to.token}`
 references are shown as-written, not resolved (see `src/css.ts` for
 resolved CSS output).
@@ -527,6 +527,8 @@ resolved CSS output).
 | `layout.section.gap.2xl` | `3rem` | layout token. |
 | `layout.section.gap.3xl` | `4rem` | layout token. |
 | `layout.section.gap.4xl` | `5rem` | layout token. |
+| `layout.stack.gap.xxs` | `0.125rem` | layout token. |
+| `layout.stack.gap.xs` | `0.25rem` | layout token. |
 | `layout.stack.gap.sm` | `0.5rem` | layout token. |
 | `layout.stack.gap.md` | `1rem` | layout token. |
 | `layout.stack.gap.lg` | `1.5rem` | layout token. |
@@ -669,17 +671,17 @@ resolved CSS output).
 | `typography.heading.h4.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.heading.h4.fontSize` | `{typography.scale.xl.fontSize}` | typography token. |
 | `typography.heading.h4.lineHeight` | `{typography.scale.xl.lineHeight}` | typography token. |
-| `typography.heading.h4.fontWeight` | `600` | typography token. |
+| `typography.heading.h4.fontWeight` | `700` | typography token. |
 | `typography.heading.h4.letterSpacing` | `{typography.scale.xl.letterSpacing}` | typography token. |
 | `typography.heading.h5.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.heading.h5.fontSize` | `{typography.scale.xl.fontSize}` | typography token. |
 | `typography.heading.h5.lineHeight` | `{typography.scale.xl.lineHeight}` | typography token. |
-| `typography.heading.h5.fontWeight` | `600` | typography token. |
+| `typography.heading.h5.fontWeight` | `700` | typography token. |
 | `typography.heading.h5.letterSpacing` | `{typography.scale.xl.letterSpacing}` | typography token. |
 | `typography.heading.h6.fontFamily` | `{typography.families.heading}` | typography token. |
 | `typography.heading.h6.fontSize` | `{typography.scale.xl.fontSize}` | typography token. |
 | `typography.heading.h6.lineHeight` | `{typography.scale.xl.lineHeight}` | typography token. |
-| `typography.heading.h6.fontWeight` | `600` | typography token. |
+| `typography.heading.h6.fontWeight` | `700` | typography token. |
 | `typography.heading.h6.letterSpacing` | `{typography.scale.xl.letterSpacing}` | typography token. |
 | `typography.body.fontFamily` | `{typography.families.body}` | typography token. |
 | `typography.body.fontSize` | `{typography.scale.md.fontSize}` | typography token. |

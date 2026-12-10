@@ -6,6 +6,26 @@ reflects package releases published to npm.
 
 ## [Unreleased]
 
+Contract change type: semantic change
+
+### Changed
+
+- `typography.heading.h4`, `h5`, and `h6` now use weight 700 (was 600), the
+  same as `h2` and `h3`. Small headings read light beside the larger ones,
+  especially as card titles. `--sp-heading-h4-weight` through
+  `--sp-heading-h6-weight` and the JS and DTCG values change with them.
+  Sizes, line heights, and families do not change. Requested by
+  `spectre-base`, whose child theme can drop its local bold override.
+
+### Added
+
+- `layout.stack.gap.xxs` (2px, `--sp-layout-stack-gap-xxs`) and
+  `layout.stack.gap.xs` (4px, `--sp-layout-stack-gap-xs`), for pairs that
+  read as one unit, such as a title and its subtitle. They are the only
+  layout steps below the 8px grid: `check:structure` allows exactly these
+  two and pins their values. Both are fixed at every breakpoint. Requested
+  by `spectre-base`; `spectre-ui` can expose them in its stack recipe.
+
 ## [4.18.0] - 2026-12-10
 
 **Release Title:** Accessible Action Gradients and Stronger Validation

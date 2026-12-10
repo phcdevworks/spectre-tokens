@@ -123,7 +123,7 @@
       </div>
       <div class="section">
         <h2>Section Padding</h2>
-        <p class="note">All layout spacing sits on an 8px grid. <code>xl</code> to <code>4xl</code> are responsive: they grow at the <code>lg</code> breakpoint (1024px). Resize the window to see it. The variable name stays the same.</p>
+        <p class="note">Layout spacing sits on an 8px grid, except the two tightest stack gaps, <code>xxs</code> (2px) and <code>xs</code> (4px). <code>xl</code> to <code>4xl</code> are responsive: they grow at the <code>lg</code> breakpoint (1024px). Resize the window to see it. The variable name stays the same.</p>
             <div class="bar-row"><span class="bar" style="width: var(--sp-layout-section-padding-sm)"></span><span class="meta">--sp-layout-section-padding-sm</span></div>
             <div class="bar-row"><span class="bar" style="width: var(--sp-layout-section-padding-md)"></span><span class="meta">--sp-layout-section-padding-md</span></div>
             <div class="bar-row"><span class="bar" style="width: var(--sp-layout-section-padding-lg)"></span><span class="meta">--sp-layout-section-padding-lg</span></div>
@@ -144,6 +144,8 @@
       </div>
       <div class="section">
         <h2>Stack Gap</h2>
+            <div class="bar-row"><span class="bar" style="width: var(--sp-layout-stack-gap-xxs)"></span><span class="meta">--sp-layout-stack-gap-xxs (2px, below the grid)</span></div>
+            <div class="bar-row"><span class="bar" style="width: var(--sp-layout-stack-gap-xs)"></span><span class="meta">--sp-layout-stack-gap-xs (4px, below the grid)</span></div>
             <div class="bar-row"><span class="bar" style="width: var(--sp-layout-stack-gap-sm)"></span><span class="meta">--sp-layout-stack-gap-sm</span></div>
             <div class="bar-row"><span class="bar" style="width: var(--sp-layout-stack-gap-md)"></span><span class="meta">--sp-layout-stack-gap-md</span></div>
             <div class="bar-row"><span class="bar" style="width: var(--sp-layout-stack-gap-lg)"></span><span class="meta">--sp-layout-stack-gap-lg</span></div>
@@ -151,6 +153,24 @@
             <div class="bar-row"><span class="bar" style="width: var(--sp-layout-stack-gap-2xl)"></span><span class="meta">--sp-layout-stack-gap-2xl</span></div>
             <div class="bar-row"><span class="bar" style="width: var(--sp-layout-stack-gap-3xl)"></span><span class="meta">--sp-layout-stack-gap-3xl</span></div>
             <div class="bar-row"><span class="bar" style="width: var(--sp-layout-stack-gap-4xl)"></span><span class="meta">--sp-layout-stack-gap-4xl</span></div>
+        <p class="note" style="margin-top: var(--sp-space-24)">The two sub-grid steps hold pairs that read as one unit: an eyebrow over its heading, or a title over its subtitle.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(var(--sp-space-240), 1fr)); gap: var(--sp-space-24)">
+          <div style="display: flex; flex-direction: column; gap: var(--sp-layout-stack-gap-xxs)">
+            <span style="font-size: var(--sp-font-xs-size); line-height: var(--sp-font-xs-line-height); font-weight: var(--sp-font-weight-semibold); letter-spacing: var(--sp-tracking-wide); text-transform: uppercase; color: var(--sp-text-on-surface-accent)">Eyebrow</span>
+            <span style="font-family: var(--sp-heading-h4-family); font-size: var(--sp-heading-h4-size); line-height: var(--sp-heading-h4-line-height); font-weight: var(--sp-heading-h4-weight)">Card heading</span>
+            <span class="meta">xxs: --sp-layout-stack-gap-xxs</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: var(--sp-layout-stack-gap-xs)">
+            <span style="font-family: var(--sp-heading-h4-family); font-size: var(--sp-heading-h4-size); line-height: var(--sp-heading-h4-line-height); font-weight: var(--sp-heading-h4-weight)">Title</span>
+            <span style="font-size: var(--sp-body-size); line-height: var(--sp-body-line-height); color: var(--sp-text-on-surface-muted)">A subtitle that belongs to the title above</span>
+            <span class="meta">xs: --sp-layout-stack-gap-xs</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: var(--sp-layout-stack-gap-sm)">
+            <span style="font-family: var(--sp-heading-h4-family); font-size: var(--sp-heading-h4-size); line-height: var(--sp-heading-h4-line-height); font-weight: var(--sp-heading-h4-weight)">Title</span>
+            <span style="font-size: var(--sp-body-size); line-height: var(--sp-body-line-height); color: var(--sp-text-on-surface-muted)">The same pair at sm, for comparison</span>
+            <span class="meta">sm: --sp-layout-stack-gap-sm</span>
+          </div>
+        </div>
       </div>
       <div class="section">
         <h2>Container Inline Padding</h2>
