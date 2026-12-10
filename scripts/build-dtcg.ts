@@ -25,11 +25,13 @@ export function isShadowPath(keyPath: string): boolean {
   return SHADOW_PATH_PREFIXES.some((prefix) => withoutModePrefix.startsWith(prefix))
 }
 
-const GRADIENT_LEAF_PATHS = new Set(['surface.hero', 'decorative.gradient.action'])
+const GRADIENT_LEAF_PATHS = new Set(['surface.hero'])
+const GRADIENT_PATH_PREFIXES = ['decorative.gradient.']
 
 export function isGradientPath(keyPath: string): boolean {
   const withoutModePrefix = keyPath.replace(/^modes\.(default|dark|highContrast)\./, '')
-  return GRADIENT_LEAF_PATHS.has(withoutModePrefix)
+  if (GRADIENT_LEAF_PATHS.has(withoutModePrefix)) return true
+  return GRADIENT_PATH_PREFIXES.some((prefix) => withoutModePrefix.startsWith(prefix))
 }
 
 function getAtPath(source: unknown, path: string): unknown {
@@ -52,7 +54,7 @@ function resolveSourceValue(merged: unknown, path: string, seen = new Set<string
 
   if (typeof node === 'string') {
     const wholeMatch = node.match(WHOLE_ALIAS_PATTERN)
-    if (wholeMatch) return resolveSourceValue(merged, wholeMatch[1], seen)
+    if (wholeMatch) return resolveSourceValue(merged, wholeMatch[1]!, seen)
   }
 
   return node
@@ -86,14 +88,14 @@ function parseGradientStop(stop: string): DtcgGradientStop | undefined {
   const match = stop.trim().match(/^(.+?)\s+(-?[\d.]+)%$/)
   if (!match) return undefined
   const [, color, percentage] = match
-  return { color, position: Number(percentage) / 100 }
+  return { color: color!, position: Number(percentage) / 100 }
 }
 
 export function parseGradientValue(value: string): DtcgGradientStop[] | undefined {
   const match = value.match(LINEAR_GRADIENT_PATTERN)
   if (!match) return undefined
 
-  const stops = match[1].split(/,(?![^(]*\))/).map((stop) => parseGradientStop(stop))
+  const stops = match[1]!.split(/,(?![^(]*\))/).map((stop) => parseGradientStop(stop))
   if (stops.length < 2 || stops.some((stop) => stop === undefined)) return undefined
 
   return stops as DtcgGradientStop[]
@@ -121,7 +123,7 @@ function parseShadowLayer(layer: string): DtcgShadow | undefined {
   const match = layer.trim().match(SHADOW_LAYER_PATTERN)
   if (!match) return undefined
   const [, offsetX, offsetY, blur, spread, color] = match
-  return { color, offsetX, offsetY, blur, spread }
+  return { color: color!, offsetX: offsetX!, offsetY: offsetY!, blur: blur!, spread: spread! }
 }
 
 // `shadows.none` and any other unparsable single-keyword shadow value has no
@@ -169,12 +171,13 @@ export function inferTypeWithAliasResolution(keyPath: string, value: unknown, me
   if (typeof value === 'string') {
     const wholeMatch = value.match(WHOLE_ALIAS_PATTERN)
     if (wholeMatch) {
-      const resolved = resolveSourceValue(merged, wholeMatch[1])
+      const target = wholeMatch[1]!
+      const resolved = resolveSourceValue(merged, target)
       if (resolved !== undefined) {
-        if (isShadowPath(wholeMatch[1]) && typeof resolved === 'string' && resolved !== 'none' && parseShadowValue(resolved)) {
+        if (isShadowPath(target) && typeof resolved === 'string' && resolved !== 'none' && parseShadowValue(resolved)) {
           return 'shadow'
         }
-        return inferType(wholeMatch[1], resolved)
+        return inferType(target, resolved)
       }
     }
   }

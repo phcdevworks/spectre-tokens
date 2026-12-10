@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Decorative - Spectre Tokens</title>
+    <link rel="stylesheet" href="../dist/index.css" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: var(--sp-font-family-sans);
+        padding: var(--sp-space-32);
+        background: var(--sp-surface-page);
+        color: var(--sp-text-on-page-default);
+      }
+
+      .container {
+        max-width: var(--sp-layout-container-max-width);
+        margin: 0 auto;
+      }
+
+      .header {
+        margin-bottom: var(--sp-space-32);
+      }
+
+      .back-link {
+        color: var(--sp-text-on-page-brand);
+        text-decoration: none;
+        margin-bottom: var(--sp-space-16);
+        display: inline-block;
+      }
+
+      h1 {
+        font-size: var(--sp-font-4xl-size);
+        margin-bottom: var(--sp-space-8);
+      }
+
+      .subtitle {
+        font-size: var(--sp-font-lg-size);
+        color: var(--sp-text-on-page-muted);
+      }
+
+      .section {
+        background: var(--sp-surface-card);
+        color: var(--sp-text-on-surface-default);
+        border-radius: var(--sp-radius-lg);
+        padding: var(--sp-space-32);
+        margin-bottom: var(--sp-space-32);
+        box-shadow: var(--sp-shadow-sm);
+      }
+
+      h2 {
+        font-size: var(--sp-font-xl-size);
+        margin-bottom: var(--sp-space-16);
+      }
+
+      h3 {
+        font-size: var(--sp-font-lg-size);
+        margin-bottom: var(--sp-space-12);
+      }
+
+      .note {
+        font-size: var(--sp-font-sm-size);
+        color: var(--sp-text-on-surface-muted);
+        margin-bottom: var(--sp-space-24);
+        max-width: var(--sp-layout-container-max-width-prose);
+      }
+
+      .meta {
+        font-family: var(--sp-font-family-mono);
+        font-size: var(--sp-font-xs-size);
+        color: var(--sp-text-on-surface-muted);
+        overflow-wrap: anywhere;
+      }
+
+      code {
+        font-family: var(--sp-font-family-mono);
+        font-size: var(--sp-font-sm-size);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(var(--sp-space-192), 1fr));
+        gap: var(--sp-space-24);
+      }
+
+      .grid-wide {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(var(--sp-space-240), 1fr));
+        gap: var(--sp-space-24);
+      }
+
+      .tile {
+        display: grid;
+        gap: var(--sp-space-8);
+        align-content: start;
+      }
+
+      /* Action family switcher */
+      .switcher {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--sp-space-12);
+        margin-bottom: var(--sp-space-24);
+      }
+
+      .switcher select {
+        font: inherit;
+        padding: var(--sp-space-8) var(--sp-space-12);
+        border-radius: var(--sp-radius-md);
+        border: var(--sp-border-width-base) var(--sp-border-style-solid) var(--sp-form-default-border);
+        background: var(--sp-form-default-bg);
+        color: var(--sp-form-default-text);
+      }
+
+      /* Mode panels */
+      .mode-panel {
+        background: var(--sp-surface-page);
+        color: var(--sp-text-on-page-default);
+        border: var(--sp-border-width-base) var(--sp-border-style-solid) var(--sp-surface-divider);
+        border-radius: var(--sp-radius-lg);
+        padding: var(--sp-space-24);
+        display: grid;
+        gap: var(--sp-space-16);
+        align-content: start;
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .mode-muted {
+        color: var(--sp-text-on-page-muted);
+        font-size: var(--sp-font-sm-size);
+      }
+
+      .gradient-text {
+        background: var(--sp-gradient-action);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        font-size: var(--sp-font-3xl-size);
+        line-height: var(--sp-font-3xl-line-height);
+        font-weight: var(--sp-font-weight-extrabold);
+      }
+
+      .gradient-rule {
+        height: var(--sp-space-4);
+        border-radius: var(--sp-radius-pill);
+        background: var(--sp-gradient-action);
+      }
+
+      .gradient-surface {
+        background: var(--sp-gradient-action-surface);
+        color: var(--sp-text-on-gradient-action);
+        border-radius: var(--sp-radius-md);
+        padding: var(--sp-space-16);
+        display: grid;
+        gap: var(--sp-space-4);
+      }
+
+      .gradient-surface strong {
+        font-size: var(--sp-font-lg-size);
+      }
+
+      /* Patterns */
+      .pattern {
+        position: relative;
+        height: var(--sp-space-128);
+        border-radius: var(--sp-radius-md);
+        border: var(--sp-border-width-base) var(--sp-border-style-solid) var(--sp-surface-divider);
+        background: var(--sp-surface-page);
+        color: var(--sp-text-on-page-default);
+        overflow: hidden;
+      }
+
+      .pattern::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        opacity: var(--pattern-opacity, var(--sp-pattern-opacity-muted));
+        background-size: var(--pattern-cell) var(--pattern-cell);
+      }
+
+      .dots::before {
+        background-image: radial-gradient(
+          circle,
+          currentColor var(--pattern-mark),
+          transparent var(--pattern-mark)
+        );
+      }
+
+      .lines::before {
+        background-image:
+          linear-gradient(to right, currentColor var(--pattern-mark), transparent var(--pattern-mark)),
+          linear-gradient(to bottom, currentColor var(--pattern-mark), transparent var(--pattern-mark));
+      }
+
+      .cell-sm { --pattern-cell: var(--sp-pattern-cell-sm); }
+      .cell-md { --pattern-cell: var(--sp-pattern-cell-md); }
+      .cell-lg { --pattern-cell: var(--sp-pattern-cell-lg); }
+      .cell-xl { --pattern-cell: var(--sp-pattern-cell-xl); }
+
+      .dots.mark-sm { --pattern-mark: var(--sp-pattern-dot-radius-sm); }
+      .dots.mark-md { --pattern-mark: var(--sp-pattern-dot-radius-md); }
+      .dots.mark-lg { --pattern-mark: var(--sp-pattern-dot-radius-lg); }
+      .lines.mark-sm { --pattern-mark: var(--sp-pattern-line-weight-sm); }
+      .lines.mark-md { --pattern-mark: var(--sp-pattern-line-weight-md); }
+      .lines.mark-lg { --pattern-mark: var(--sp-pattern-line-weight-lg); }
+
+      .opacity-subtle { --pattern-opacity: var(--sp-pattern-opacity-subtle); }
+      .opacity-muted { --pattern-opacity: var(--sp-pattern-opacity-muted); }
+      .opacity-strong { --pattern-opacity: var(--sp-pattern-opacity-strong); }
+
+      /* Fades */
+      .fade {
+        height: var(--sp-space-128);
+        border-radius: var(--sp-radius-md);
+        background: var(--sp-gradient-action);
+      }
+
+      .fade-edge {
+        -webkit-mask-image: linear-gradient(
+          to bottom,
+          var(--sp-color-black) var(--sp-fade-edge-solid),
+          transparent var(--sp-fade-edge-clear)
+        );
+        mask-image: linear-gradient(
+          to bottom,
+          var(--sp-color-black) var(--sp-fade-edge-solid),
+          transparent var(--sp-fade-edge-clear)
+        );
+      }
+
+      .fade-corner {
+        -webkit-mask-image: radial-gradient(
+          circle at top left,
+          var(--sp-color-black) var(--sp-fade-corner-solid),
+          transparent var(--sp-fade-corner-clear)
+        );
+        mask-image: radial-gradient(
+          circle at top left,
+          var(--sp-color-black) var(--sp-fade-corner-solid),
+          transparent var(--sp-fade-corner-clear)
+        );
+      }
+
+      .fade-radial {
+        -webkit-mask-image: radial-gradient(
+          ellipse at center,
+          var(--sp-color-black) var(--sp-fade-radial-solid),
+          transparent var(--sp-fade-radial-clear)
+        );
+        mask-image: radial-gradient(
+          ellipse at center,
+          var(--sp-color-black) var(--sp-fade-radial-solid),
+          transparent var(--sp-fade-radial-clear)
+        );
+      }
+
+      /* Hero composition */
+      .hero {
+        position: relative;
+        overflow: hidden;
+        border-radius: var(--sp-radius-lg);
+        padding: var(--sp-space-48) var(--sp-space-32);
+        background: var(--sp-surface-page);
+        color: var(--sp-text-on-page-default);
+        border: var(--sp-border-width-base) var(--sp-border-style-solid) var(--sp-surface-divider);
+      }
+
+      .hero::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        opacity: var(--sp-pattern-opacity-subtle);
+        background-image: radial-gradient(
+          circle,
+          var(--sp-action-on-page) var(--sp-pattern-dot-radius-md),
+          transparent var(--sp-pattern-dot-radius-md)
+        );
+        background-size: var(--sp-pattern-cell-md) var(--sp-pattern-cell-md);
+        -webkit-mask-image: radial-gradient(
+          ellipse at center,
+          var(--sp-color-black) var(--sp-fade-radial-solid),
+          transparent var(--sp-fade-radial-clear)
+        );
+        mask-image: radial-gradient(
+          ellipse at center,
+          var(--sp-color-black) var(--sp-fade-radial-solid),
+          transparent var(--sp-fade-radial-clear)
+        );
+      }
+
+      .hero > * {
+        position: relative;
+      }
+
+      .hero-title {
+        font-family: var(--sp-heading-h2-family);
+        font-size: var(--sp-heading-h2-size);
+        line-height: var(--sp-heading-h2-line-height);
+        font-weight: var(--sp-heading-h2-weight);
+        margin-bottom: var(--sp-space-12);
+      }
+
+      .hero-lead {
+        font-size: var(--sp-lead-size);
+        line-height: var(--sp-lead-line-height);
+        color: var(--sp-text-on-page-muted);
+        max-width: var(--sp-layout-container-max-width-prose);
+      }
+
+      /* Shimmer */
+      .shimmer {
+        --shimmer-base: var(--sp-text-on-page-muted);
+        --shimmer-peak: var(--sp-action-on-page);
+        background: linear-gradient(
+          90deg,
+          var(--shimmer-base) var(--sp-shimmer-band-start),
+          var(--shimmer-peak) var(--sp-shimmer-band-peak),
+          var(--shimmer-base) var(--sp-shimmer-band-end)
+        );
+        background-size: 200% 100%;
+        background-position: 100% 0;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        font-size: var(--sp-font-2xl-size);
+        line-height: var(--sp-font-2xl-line-height);
+        font-weight: var(--sp-font-weight-bold);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <a href="examples.html" class="back-link">← Back to Examples</a>
+        <h1>✨ Decorative</h1>
+        <p class="subtitle">Action gradients, patterns, fades, and ambient shimmer</p>
+      </div>
+
+      <div class="section">
+        <h2>Action Gradients</h2>
+        <p class="note">
+          <code>--sp-gradient-action</code> is for gradient text, rules, and
+          fills. <code>--sp-gradient-action-surface</code> is darker, for
+          backgrounds that carry text in <code>--sp-text-on-gradient-action</code>.
+          Both read the <code>--sp-action-*</code> ramp, so they follow
+          <code>data-spectre-action</code> on <code>&lt;html&gt;</code> and the
+          colour mode of the panel they sit in.
+        </p>
+        <div class="switcher">
+          <label for="action-family">Action family</label>
+          <select id="action-family"></select>
+          <span class="meta" id="action-attr">&lt;html&gt;</span>
+        </div>
+        <div class="grid-wide">
+          <div class="mode-panel">
+            <h3>Light</h3>
+            <p class="mode-muted">No attribute</p>
+            <div class="gradient-text">Gradient text</div>
+            <div class="gradient-rule"></div>
+            <div class="gradient-surface">
+              <strong>Action surface</strong>
+              <span>White text at every stop.</span>
+            </div>
+          </div>
+          <div class="mode-panel" data-spectre-theme="dark">
+            <h3>Dark</h3>
+            <p class="mode-muted">data-spectre-theme="dark"</p>
+            <div class="gradient-text">Gradient text</div>
+            <div class="gradient-rule"></div>
+            <div class="gradient-surface">
+              <strong>Action surface</strong>
+              <span>White text at every stop.</span>
+            </div>
+          </div>
+          <div class="mode-panel" data-spectre-theme="high-contrast">
+            <h3>High contrast</h3>
+            <p class="mode-muted">data-spectre-theme="high-contrast"</p>
+            <div class="gradient-text">Gradient text</div>
+            <div class="gradient-rule"></div>
+            <div class="gradient-surface">
+              <strong>Action surface</strong>
+              <span>White text at every stop.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Dot Patterns</h2>
+        <p class="note">
+          Cell size sets the spacing and dot radius sets the mark. Opacity is
+          applied to the pattern layer, not the content above it.
+        </p>
+        <div class="grid">
+          <div class="tile">
+            <div class="pattern dots cell-sm mark-sm"></div>
+            <div class="meta">--sp-pattern-cell-sm (12px)<br />--sp-pattern-dot-radius-sm (1px)</div>
+          </div>
+          <div class="tile">
+            <div class="pattern dots cell-md mark-md"></div>
+            <div class="meta">--sp-pattern-cell-md (20px)<br />--sp-pattern-dot-radius-md (2px)</div>
+          </div>
+          <div class="tile">
+            <div class="pattern dots cell-lg mark-md"></div>
+            <div class="meta">--sp-pattern-cell-lg (32px)<br />--sp-pattern-dot-radius-md (2px)</div>
+          </div>
+          <div class="tile">
+            <div class="pattern dots cell-xl mark-lg"></div>
+            <div class="meta">--sp-pattern-cell-xl (48px)<br />--sp-pattern-dot-radius-lg (4px)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Line Patterns</h2>
+        <div class="grid">
+          <div class="tile">
+            <div class="pattern lines cell-md mark-sm"></div>
+            <div class="meta">--sp-pattern-cell-md<br />--sp-pattern-line-weight-sm (1px)</div>
+          </div>
+          <div class="tile">
+            <div class="pattern lines cell-lg mark-md"></div>
+            <div class="meta">--sp-pattern-cell-lg<br />--sp-pattern-line-weight-md (2px)</div>
+          </div>
+          <div class="tile">
+            <div class="pattern lines cell-xl mark-lg"></div>
+            <div class="meta">--sp-pattern-cell-xl<br />--sp-pattern-line-weight-lg (4px)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Pattern Opacity</h2>
+        <div class="grid">
+          <div class="tile">
+            <div class="pattern dots cell-md mark-md opacity-subtle"></div>
+            <div class="meta">--sp-pattern-opacity-subtle (0.25)</div>
+          </div>
+          <div class="tile">
+            <div class="pattern dots cell-md mark-md opacity-muted"></div>
+            <div class="meta">--sp-pattern-opacity-muted (0.5)</div>
+          </div>
+          <div class="tile">
+            <div class="pattern dots cell-md mark-md opacity-strong"></div>
+            <div class="meta">--sp-pattern-opacity-strong (0.75)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Fade Masks</h2>
+        <p class="note">
+          Mask stops for fading a texture or fill out at an edge, from a
+          corner, or around the centre. Each sample masks
+          <code>--sp-gradient-action</code>.
+        </p>
+        <div class="grid">
+          <div class="tile">
+            <div class="fade fade-edge"></div>
+            <div class="meta">--sp-fade-edge-solid (0%)<br />--sp-fade-edge-clear (100%)</div>
+          </div>
+          <div class="tile">
+            <div class="fade fade-corner"></div>
+            <div class="meta">--sp-fade-corner-solid (0%)<br />--sp-fade-corner-clear (50%)</div>
+          </div>
+          <div class="tile">
+            <div class="fade fade-radial"></div>
+            <div class="meta">--sp-fade-radial-solid (25%)<br />--sp-fade-radial-clear (75%)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Ambient Shimmer</h2>
+        <p class="note">
+          The highlight band runs from <code>--sp-shimmer-band-start</code>
+          through <code>-peak</code> to <code>-end</code>. Each cycle lasts
+          <code>--sp-duration-ambient</code> and spends
+          <code>--sp-shimmer-travel</code> of it sweeping, then rests. The
+          animation reads both values at runtime and does not run when the
+          browser asks for reduced motion.
+        </p>
+        <div class="grid-wide">
+          <div class="mode-panel">
+            <div class="shimmer">Shimmering heading</div>
+          </div>
+          <div class="mode-panel" data-spectre-theme="dark">
+            <div class="shimmer">Shimmering heading</div>
+          </div>
+        </div>
+        <p class="meta" style="margin-top: var(--sp-space-16)">
+          --sp-shimmer-band-start (35%) / -peak (50%) / -end (65%), --sp-shimmer-travel (60%), --sp-duration-ambient (7000ms)
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Composed Hero</h2>
+        <p class="note">
+          A dot grid in the action colour at subtle opacity, faded with the
+          radial mask behind the heading and lead text roles.
+        </p>
+        <div class="grid-wide">
+          <div class="hero">
+            <div class="hero-title">Build on tokens</div>
+            <p class="hero-lead">Patterns, fades, and gradients stay in step with the action family and colour mode.</p>
+          </div>
+          <div class="hero" data-spectre-theme="dark">
+            <div class="hero-title">Build on tokens</div>
+            <p class="hero-lead">Patterns, fades, and gradients stay in step with the action family and colour mode.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const families = [
+        'brand', 'accent', 'info', 'red', 'orange', 'amber', 'lime', 'green',
+        'emerald', 'teal', 'cyan', 'sky', 'blue', 'indigo', 'violet', 'purple',
+        'fuchsia', 'pink', 'rose', 'slate', 'gray', 'zinc', 'neutral', 'stone',
+        'mauve', 'olive', 'mist', 'taupe', 'integration-ink',
+        'integration-gunmetal', 'integration-signal-blue',
+        'phcdevworks-raspberry-red', 'phcdevworks-deep-space-blue',
+        'phcdevworks-paper', 'bradpotts-teal', 'bradpotts-ink'
+      ]
+      const select = document.getElementById('action-family')
+      const attr = document.getElementById('action-attr')
+      for (const family of families) {
+        select.add(new Option(family, family))
+      }
+      const showFamily = () => {
+        attr.textContent = `<html data-spectre-action="${select.value}">`
+      }
+      select.value = document.documentElement.dataset.spectreAction || 'brand'
+      showFamily()
+      select.addEventListener('change', () => {
+        document.documentElement.dataset.spectreAction = select.value
+        showFamily()
+      })
+
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
+      if (!reduceMotion.matches) {
+        const root = getComputedStyle(document.documentElement)
+        const duration = parseFloat(root.getPropertyValue('--sp-duration-ambient'))
+        const travel = parseFloat(root.getPropertyValue('--sp-shimmer-travel')) / 100
+        for (const element of document.querySelectorAll('.shimmer')) {
+          element.animate(
+            [
+              { backgroundPosition: '100% 0' },
+              { backgroundPosition: '0% 0', offset: travel },
+              { backgroundPosition: '0% 0' }
+            ],
+            { duration, iterations: Infinity }
+          )
+        }
+      }
+    </script>
+  </body>
+</html>

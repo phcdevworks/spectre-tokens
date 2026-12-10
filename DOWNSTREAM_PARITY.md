@@ -5,7 +5,7 @@ Generated from the published CSS output by `npm run build`
 This file is a derived artifact, not contract authority; `tokens/` and
 `contract.manifest.json` remain the source of truth.
 
-Every CSS custom property in `dist/index.css` (1649 total) belongs
+Every CSS custom property in `dist/index.css` (1651 total) belongs
 to exactly one of 90 families. A family is the unit a downstream
 recipe or stylesheet consumes: each one needs a consumer in `spectre-ui`
 before its `tests/token-parity.test.ts` passes. The build fails if a new
@@ -66,7 +66,7 @@ copy.
 | `icon` | `--sp-icon-*` | 7 | no | `icons` |
 | `aspect-ratio` | `--sp-aspect-ratio-*` | 7 | no | `aspectRatios` |
 | `font-family` | `--sp-font-family-*` | 5 | no | `typography.families` — A site chooses its faces by setting `--sp-font-family-heading` and `--sp-font-family-body` on `:root`; every heading, display, body, and lead role follows. |
-| `decorative` | `--sp-pattern-*`, `--sp-fade-*`, `--sp-shimmer-*`, `--sp-gradient-*` | 24 | 1 of 24 | `decorative`, `modes.*.decorative` — The gradients follow `data-spectre-action` and the colour mode; never redeclare these. |
+| `decorative` | `--sp-pattern-*`, `--sp-fade-*`, `--sp-shimmer-*`, `--sp-gradient-*` | 25 | 2 of 25 | `decorative`, `modes.*.decorative` — The gradients follow `data-spectre-action` and the colour mode; never redeclare these. |
 | `font-scale` | `--sp-font-*` | 52 | no | `font`, `typography.scale` |
 | `accessibility` | `--sp-focus-ring-*`, `--sp-min-touch-target`, `--sp-min-text-size`, `--sp-reduced-motion`, `--sp-forced-colors` | 7 | no | `accessibility` |
 
@@ -928,9 +928,10 @@ copy.
 
 </details>
 <details>
-<summary><code>decorative</code> (24)</summary>
+<summary><code>decorative</code> (25)</summary>
 
 - `--sp-gradient-action` (varies by mode)
+- `--sp-gradient-action-surface` (varies by mode)
 - `--sp-pattern-cell-sm`
 - `--sp-pattern-cell-md`
 - `--sp-pattern-cell-lg`
@@ -1031,7 +1032,7 @@ copy.
 | Family | Variables | Count | Varies by mode | Source |
 | ------ | --------- | ----- | --------- | ------ |
 | `surface` | `--sp-surface-*` | 11 | 9 of 11 | `surface`, `modes.*.surface` |
-| `text` | `--sp-text-*` | 16 | 12 of 16 | `text`, `modes.*.text` |
+| `text` | `--sp-text-*` | 17 | 12 of 17 | `text`, `modes.*.text` |
 | `link` | `--sp-link-*` | 8 | 6 of 8 | `link` |
 | `action` | `--sp-action-*` | 18 | 7 of 18 | `action`, `modes.*.action` — A theme picks the family with `data-spectre-action="<family>"` on the root element; never redeclare these. |
 
@@ -1052,7 +1053,7 @@ copy.
 
 </details>
 <details>
-<summary><code>text</code> (16)</summary>
+<summary><code>text</code> (17)</summary>
 
 - `--sp-text-on-page-default` (varies by mode)
 - `--sp-text-on-page-muted` (varies by mode)
@@ -1066,6 +1067,7 @@ copy.
 - `--sp-text-on-surface-meta` (varies by mode)
 - `--sp-text-on-surface-brand` (varies by mode)
 - `--sp-text-on-surface-accent` (varies by mode)
+- `--sp-text-on-gradient-action`
 - `--sp-text-on-inverse-default`
 - `--sp-text-on-inverse-muted`
 - `--sp-text-on-inverse-brand`

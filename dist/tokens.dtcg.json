@@ -8288,6 +8288,20 @@
             ],
             "$type": "gradient",
             "$description": "action gradient dropped two steps for high-contrast mode"
+          },
+          "actionSurface": {
+            "$value": [
+              {
+                "color": "{colors.brand.800}",
+                "position": 0
+              },
+              {
+                "color": "{colors.brand.900}",
+                "position": 1
+              }
+            ],
+            "$type": "gradient",
+            "$description": "action surface gradient dropped a step so text.onGradient.action holds 7:1 in high-contrast mode"
           }
         }
       },
@@ -8427,6 +8441,13 @@
           "accent": {
             "$value": "{colors.accent.700}",
             "$type": "color"
+          }
+        },
+        "onGradient": {
+          "action": {
+            "$value": "{colors.white}",
+            "$type": "color",
+            "$description": "white text on the high-contrast action surface gradient; brand.800 is its lowest-contrast stop"
           }
         }
       },
@@ -14459,6 +14480,13 @@
         "$type": "color",
         "$description": "accent-coloured text on surface.inverse (eyebrows, stat units, quote marks), independent of page mode"
       }
+    },
+    "onGradient": {
+      "action": {
+        "$value": "{colors.white}",
+        "$type": "color",
+        "$description": "text on decorative.gradient.actionSurface at every stop, for every data-spectre-action family"
+      }
     }
   },
   "layout": {
@@ -14942,6 +14970,20 @@
         ],
         "$type": "gradient",
         "$description": "decorative gradient from the action ramp, for gradient text, rules, and fills; follows data-spectre-action and the colour mode"
+      },
+      "actionSurface": {
+        "$value": [
+          {
+            "color": "{colors.brand.700}",
+            "position": 0
+          },
+          {
+            "color": "{colors.brand.900}",
+            "position": 1
+          }
+        ],
+        "$type": "gradient",
+        "$description": "action gradient for backgrounds that carry text; dark enough that text.onGradient.action reads at every stop for every data-spectre-action family"
       }
     }
   },

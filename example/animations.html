@@ -211,6 +211,39 @@
         min-width: var(--sp-space-80);
       }
 
+      .duration-note {
+        font-size: var(--sp-font-sm-size);
+        color: var(--sp-color-neutral-500);
+        margin: var(--sp-space-24) 0 var(--sp-space-16);
+      }
+
+      .duration-track {
+        flex: 1;
+        height: var(--sp-space-8);
+        background: var(--sp-color-neutral-200);
+        border-radius: var(--sp-radius-md);
+        overflow: hidden;
+      }
+
+      .duration-sweep {
+        height: 100%;
+        width: 0%;
+        background: var(--sp-gradient-action);
+        animation: ambient-sweep var(--sp-duration-ambient) var(--sp-easing-linear) infinite;
+      }
+
+      @keyframes ambient-sweep {
+        from { width: 0%; }
+        to { width: 100%; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .duration-sweep {
+          animation: none;
+          width: 100%;
+        }
+      }
+
       .easing-block {
         padding: var(--sp-space-16);
         background: var(--sp-surface-page);
@@ -325,33 +358,54 @@
         <h2>Duration Tokens</h2>
         <div class="duration-demo">
           <div class="duration-label">Instant</div>
-          <div class="duration-bar" style="width: 11%"></div>
+          <div class="duration-bar" style="width: 6%"></div>
           <div class="duration-value">--sp-duration-instant (75ms)</div>
         </div>
         <div class="duration-demo">
           <div class="duration-label">Fast</div>
-          <div class="duration-bar" style="width: 21%"></div>
+          <div class="duration-bar" style="width: 13%"></div>
           <div class="duration-value">--sp-duration-fast (150ms)</div>
         </div>
         <div class="duration-demo">
           <div class="duration-label">Base</div>
-          <div class="duration-bar" style="width: 29%"></div>
+          <div class="duration-bar" style="width: 17%"></div>
           <div class="duration-value">--sp-duration-base (200ms)</div>
         </div>
         <div class="duration-demo">
+          <div class="duration-label">Relaxed</div>
+          <div class="duration-bar" style="width: 21%"></div>
+          <div class="duration-value">--sp-duration-relaxed (250ms)</div>
+        </div>
+        <div class="duration-demo">
           <div class="duration-label">Moderate</div>
-          <div class="duration-bar" style="width: 43%"></div>
+          <div class="duration-bar" style="width: 25%"></div>
           <div class="duration-value">--sp-duration-moderate (300ms)</div>
         </div>
         <div class="duration-demo">
           <div class="duration-label">Slow</div>
-          <div class="duration-bar" style="width: 71%"></div>
+          <div class="duration-bar" style="width: 42%"></div>
           <div class="duration-value">--sp-duration-slow (500ms)</div>
         </div>
         <div class="duration-demo">
           <div class="duration-label">Slower</div>
-          <div class="duration-bar" style="width: 100%"></div>
+          <div class="duration-bar" style="width: 58%"></div>
           <div class="duration-value">--sp-duration-slower (700ms)</div>
+        </div>
+        <div class="duration-demo">
+          <div class="duration-label">Long</div>
+          <div class="duration-bar" style="width: 83%"></div>
+          <div class="duration-value">--sp-duration-long (1000ms)</div>
+        </div>
+        <div class="duration-demo">
+          <div class="duration-label">Slowest</div>
+          <div class="duration-bar" style="width: 100%"></div>
+          <div class="duration-value">--sp-duration-slowest (1200ms)</div>
+        </div>
+        <p class="duration-note">UI feedback durations above, drawn against 1200ms. The ambient duration is for decorative loops such as shimmer sweeps, so it sits on its own scale.</p>
+        <div class="duration-demo">
+          <div class="duration-label">Ambient</div>
+          <div class="duration-track"><div class="duration-sweep"></div></div>
+          <div class="duration-value">--sp-duration-ambient (7000ms)</div>
         </div>
       </div>
 

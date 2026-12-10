@@ -6,7 +6,7 @@ contract authority; `tokens/` and `contract.manifest.json` remain the source
 of truth (see `TOKEN_CONTRACT.md`).
 
 Every leaf token path across all 31 public namespaces
-(3436 total), with its resolved source value and a usage note.
+(3439 total), with its resolved source value and a usage note.
 Values shown here are pre-CSS-resolution source values — `{path.to.token}`
 references are shown as-written, not resolved (see `src/css.ts` for
 resolved CSS output).
@@ -1157,6 +1157,7 @@ resolved CSS output).
 | `text.onInverse.muted` | `{colors.neutral.300}` | muted text on surface.inverse |
 | `text.onInverse.brand` | `{colors.brand.300}` | brand-coloured text on surface.inverse, independent of page mode |
 | `text.onInverse.accent` | `{colors.accent.300}` | accent-coloured text on surface.inverse (eyebrows, stat units, quote marks), independent of page mode |
+| `text.onGradient.action` | `{colors.white}` | text on decorative.gradient.actionSurface at every stop, for every data-spectre-action family |
 
 ## action
 
@@ -2827,6 +2828,7 @@ resolved CSS output).
 | `modes.dark.buttons.secondary.focusRing` | `{colors.info.500} / 0.4` | modes token. |
 | `modes.dark.buttons.secondary.focusVisible` | `{colors.info.500} / 0.4` | modes token. |
 | `modes.highContrast.decorative.gradient.action` | `linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)` | action gradient dropped two steps for high-contrast mode |
+| `modes.highContrast.decorative.gradient.actionSurface` | `linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)` | action surface gradient dropped a step so text.onGradient.action holds 7:1 in high-contrast mode |
 | `modes.highContrast.action.bg` | `{colors.brand.800}` | action fill lifted one step so its text holds 7:1 |
 | `modes.highContrast.action.bgHover` | `{colors.brand.900}` | Pairs with `modes.highContrast.action.text` for contrast. |
 | `modes.highContrast.action.bgActive` | `{colors.brand.900}` | same as bgHover: 900 is the darkest step every action family shares |
@@ -2856,6 +2858,7 @@ resolved CSS output).
 | `modes.highContrast.text.onSurface.meta` | `{colors.neutral.600}` | Pairs with `modes.highContrast.surface.card` for contrast. |
 | `modes.highContrast.text.onSurface.brand` | `{colors.brand.700}` | Pairs with `modes.highContrast.surface.card` for contrast. |
 | `modes.highContrast.text.onSurface.accent` | `{colors.accent.700}` | Pairs with `modes.highContrast.surface.card` for contrast. |
+| `modes.highContrast.text.onGradient.action` | `{colors.white}` | white text on the high-contrast action surface gradient; brand.800 is its lowest-contrast stop |
 | `modes.highContrast.forms.default.bg` | `{colors.white}` | modes token. |
 | `modes.highContrast.forms.default.text` | `{colors.neutral.900}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
 | `modes.highContrast.forms.default.placeholder` | `{colors.neutral.600}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |

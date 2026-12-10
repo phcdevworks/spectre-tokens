@@ -6,6 +6,46 @@ reflects package releases published to npm.
 
 ## [Unreleased]
 
+Contract change type: additive
+
+### Added
+
+- `decorative.gradient.actionSurface` (`--sp-gradient-action-surface`), the
+  action gradient for backgrounds that carry text. It runs `brand.700` to
+  `brand.900`, or `brand.800` to `brand.900` in high-contrast mode, and
+  follows `data-spectre-action` like `decorative.gradient.action`, which
+  stays the lighter gradient for gradient text and rules.
+- `text.onGradient.action` (`--sp-text-on-gradient-action`), white text that
+  reads at every stop of the action surface gradient for every
+  `data-spectre-action` family: at least 4.95:1 in light and dark mode and
+  7.05:1 in high-contrast mode. `check:contrast` now re-runs this pair for
+  every action family. Lets `spectre-ui` ship `.sp-bg-gradient-action` with
+  a documented accessible text pairing.
+- In `dist/tokens.dtcg.json`, `decorative.gradient.actionSurface` is a DTCG
+  `gradient` with parsed stops, the same as `decorative.gradient.action`.
+  The build now treats every `decorative.gradient.*` role as a gradient.
+  Before, it typed the new role as `string`.
+
+### Changed
+
+- `npm run check` now type-checks the whole project (`src/`, `scripts/`,
+  `tests/`, and config files) with a new `check:types` step
+  (`tsc --noEmit`) right after the build. Fixed the 27 type errors in
+  `scripts/` and `tests/` that had gone unchecked. Tooling only; the
+  published package is unchanged.
+- Removed the unused `@typescript/native` and `ts-node` dev dependencies
+  and the `ignoreDeprecations` setting that TypeScript 6 no longer needs.
+  The `typescript` dev dependency stays on TypeScript 6 until
+  `typescript-eslint` supports TypeScript 7.
+- The example pages now cover the tokens added since 4.14.0. A new
+  `example/decorative.html` shows the action gradients, dot and line
+  patterns, fade masks, and the ambient shimmer. `colors.html` gains the
+  action role and ramp, with a `data-spectre-action` switcher, and the
+  `bradpotts-teal` and `bradpotts-ink` palettes. `typography.html` gains
+  role font families and responsive heading sizes. `animations.html` lists
+  every duration, including `ambient`. Examples only; the published package
+  is unchanged.
+
 ## [4.17.0] - 2026-12-05
 
 **Release Title:** Themeable Typography and Decorative Tokens

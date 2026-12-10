@@ -66,7 +66,7 @@ npm run build         # regenerate all outputs (always run after token changes)
 npm run check         # full validation gate - must pass before any commit
 ```
 
-`npm run check` runs build -> manifest -> structure -> locked-color -> contrast
+`npm run check` runs build -> types -> manifest -> structure -> locked-color -> contrast
 -> regression -> docs -> exports -> css -> typography references -> parity ->
 DTCG conformance -> DTCG round-trip -> consumer -> integration -> ecosystem ->
 classification -> deprecation -> elements -> dist -> lint. All must pass.
@@ -98,6 +98,7 @@ Changes to those files must be regenerated, validated, and classified in
 
 | Script                 | What it validates                                                                                                                                                    |
 | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `check:types`          | `tsc --noEmit` over src, scripts, tests, and config files                                                                                                            |
 | `check:manifest`       | public namespaces and required outputs vs contract.manifest.json                                                                                                     |
 | `check:structure`      | token tree shape; layout spacing on the 8px grid, responsive steps never shrinking, hero padding referencing section padding                                        |
 | `check:locked`         | protected color families unchanged                                                                                                                                   |

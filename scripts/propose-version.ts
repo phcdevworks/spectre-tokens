@@ -25,7 +25,7 @@ export function extractClassification(
       ].join('\n')
     )
   }
-  return match[1].toLowerCase()
+  return match[1]!.toLowerCase()
 }
 
 export function computeVersionBump(

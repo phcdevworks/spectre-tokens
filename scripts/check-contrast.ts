@@ -25,7 +25,7 @@ export function requiredContrast(path: string, minContrast?: number): number {
 function resolveToken(pathStr: string, allTokens: SpectreSourceTokens): string {
   if (!pathStr || typeof pathStr !== 'string' || !pathStr.includes('{')) {
     if (typeof pathStr === 'string' && pathStr.includes(' / ')) {
-      return pathStr.split(' / ')[0].trim();
+      return pathStr.split(' / ')[0]!.trim();
     }
     return pathStr;
   }
@@ -34,7 +34,7 @@ function resolveToken(pathStr: string, allTokens: SpectreSourceTokens): string {
   if (!match) return pathStr;
 
   const fullMatch = match[0];
-  const cleanPath = match[1];
+  const cleanPath = match[1]!;
   const parts = cleanPath.split('.');
   let current: unknown = allTokens;
   for (const part of parts) {
@@ -62,7 +62,7 @@ function resolveToken(pathStr: string, allTokens: SpectreSourceTokens): string {
 }
 
 if (process.argv[1] !== undefined && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const tokens = loadMergedTokens() as SpectreSourceTokens;
+  const tokens = loadMergedTokens() as unknown as SpectreSourceTokens;
   const failures: string[] = [];
 
   function checkTokensRecursively(
@@ -104,7 +104,8 @@ if (process.argv[1] !== undefined && fileURLToPath(import.meta.url) === process.
   checkTokensRecursively(tokens, '');
 
   // every family a theme can pick with data-spectre-action must hold the same
-  // pairs the brand default does, so re-run the action roles with brand swapped
+  // pairs the brand default does, so re-run the action roles and the
+  // on-gradient text with brand swapped
   const families = actionFamilies(tokens as unknown as SpectreTokens);
   const modes = tokens.modes as unknown as Record<string, Record<string, unknown>>;
   Object.entries(families).forEach(([family, scale]) => {
@@ -113,9 +114,15 @@ if (process.argv[1] !== undefined && fileURLToPath(import.meta.url) === process.
       colors: { ...tokens.colors, brand: scale }
     } as unknown as SpectreSourceTokens;
     const before = failures.length;
-    checkTokensRecursively({ action: (tokens as unknown as Record<string, unknown>).action }, '', swapped);
+    const root = tokens as unknown as Record<string, unknown>;
+    const rootText = root.text as Record<string, unknown>;
+    checkTokensRecursively({ action: root.action, text: { onGradient: rootText.onGradient } }, '', swapped);
     Object.entries(modes).forEach(([mode, node]) => {
       if (node.action) checkTokensRecursively({ action: node.action }, `modes.${mode}`, swapped);
+      const modeText = node.text as Record<string, unknown> | undefined;
+      if (modeText?.onGradient) {
+        checkTokensRecursively({ text: { onGradient: modeText.onGradient } }, `modes.${mode}`, swapped);
+      }
     });
     failures.slice(before).forEach((failure, index) => {
       failures[before + index] = `[data-spectre-action="${family}"] ${failure}`;

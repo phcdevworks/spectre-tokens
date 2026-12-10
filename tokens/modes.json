@@ -5958,6 +5958,10 @@
           "action": {
             "value": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
             "description": "action gradient dropped two steps for high-contrast mode"
+          },
+          "actionSurface": {
+            "value": "linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)",
+            "description": "action surface gradient dropped a step so text.onGradient.action holds 7:1 in high-contrast mode"
           }
         }
       },
@@ -6128,6 +6132,15 @@
             "value": "{colors.accent.700}",
             "metadata": {
               "pair": "modes.highContrast.surface.card"
+            }
+          }
+        },
+        "onGradient": {
+          "action": {
+            "value": "{colors.white}",
+            "description": "white text on the high-contrast action surface gradient; brand.800 is its lowest-contrast stop",
+            "metadata": {
+              "pair": "colors.brand.800"
             }
           }
         }

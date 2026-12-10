@@ -451,10 +451,17 @@ layer consumes it. Its CSS variables drop the namespace.
 | `decorative.shimmer.band.{start,peak,end}` | `--sp-shimmer-band-*` | 35%, 50%, 65% |
 | `decorative.shimmer.travel` | `--sp-shimmer-travel` | 60% of the cycle spent sweeping, then rest |
 | `decorative.gradient.action` | `--sp-gradient-action` | `action` ramp 500→700 at 135° |
+| `decorative.gradient.actionSurface` | `--sp-gradient-action-surface` | `action` ramp 700→900 at 135° |
+| `text.onGradient.action` | `--sp-text-on-gradient-action` | white |
 
-`--sp-gradient-action` reads the action ramp, so it follows
-`data-spectre-action`. It is mode-aware: dark mode lifts it to 300→500 and
-high-contrast mode drops it to 700→900. Ambient effects run on
+Both gradients read the action ramp, so they follow `data-spectre-action`,
+and both are mode-aware. `--sp-gradient-action` is for gradient text, rules,
+and fills: dark mode lifts it to 300→500 and high-contrast mode drops it to
+700→900. `--sp-gradient-action-surface` is for backgrounds that carry text.
+High-contrast mode raises its start to 800. Pair it with
+`--sp-text-on-gradient-action`, which reads at every stop for every
+`data-spectre-action` family: at least 4.5:1 in light and dark mode and 7:1
+in high-contrast mode. Ambient effects run on
 `--sp-duration-ambient` (7000ms), the one duration meant for decoration
 rather than UI feedback. Under `prefers-reduced-motion` they should stop,
 not just speed up.
@@ -817,6 +824,7 @@ This project expects Node.js `^22.12.0 || >=24.0.0` and npm `12.0.1`.
 | ------------------------ | ------------------------------------------------------------ |
 | `npm run build`          | Regenerate all outputs — run after any token source change   |
 | `npm run check`          | Full validation gate — every step must pass before commit    |
+| `npm run check:types`    | Type-check `src/`, `scripts/`, `tests/`, and config files    |
 | `npm run lint`           | Run ESLint against all source files                          |
 | `npm run format`         | Apply Prettier formatting to all files                       |
 | `npm run generate`       | Regenerate `src/generated/tokens.ts` from token sources only |

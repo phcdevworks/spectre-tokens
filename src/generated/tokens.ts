@@ -9981,6 +9981,10 @@ export interface SpectreSourceTokens {
             value: string;
             description: string;
           };
+          actionSurface: {
+            value: string;
+            description: string;
+          };
         };
       };
       action: {
@@ -10148,6 +10152,15 @@ export interface SpectreSourceTokens {
           };
           accent: {
             value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+        };
+        onGradient: {
+          action: {
+            value: string;
+            description: string;
             metadata: {
               pair: string;
             };
@@ -14888,6 +14901,15 @@ export interface SpectreSourceTokens {
         };
       };
     };
+    onGradient: {
+      action: {
+        value: string;
+        description: string;
+        metadata: {
+          pair: string;
+        };
+      };
+    };
   };
   layout: {
     section: {
@@ -15067,6 +15089,10 @@ export interface SpectreSourceTokens {
     };
     gradient: {
       action: {
+        value: string;
+        description: string;
+      };
+      actionSurface: {
         value: string;
         description: string;
       };
@@ -18211,6 +18237,7 @@ export interface SpectreGeneratedTokens {
       decorative: {
         gradient: {
           action: string;
+          actionSurface: string;
         };
       };
       action: {
@@ -18250,6 +18277,9 @@ export interface SpectreGeneratedTokens {
           meta: string;
           brand: string;
           accent: string;
+        };
+        onGradient: {
+          action: string;
         };
       };
       forms: {
@@ -20134,6 +20164,9 @@ export interface SpectreGeneratedTokens {
       brand: string;
       accent: string;
     };
+    onGradient: {
+      action: string;
+    };
   };
   layout: {
     section: {
@@ -20313,6 +20346,7 @@ export interface SpectreGeneratedTokens {
     };
     gradient: {
       action: string;
+      actionSurface: string;
     };
   };
   font: {
@@ -23453,7 +23487,8 @@ export const coreTokens: SpectreGeneratedTokens = {
     "highContrast": {
       "decorative": {
         "gradient": {
-          "action": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)"
+          "action": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
+          "actionSurface": "linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)"
         }
       },
       "action": {
@@ -23493,6 +23528,9 @@ export const coreTokens: SpectreGeneratedTokens = {
           "meta": "{colors.neutral.600}",
           "brand": "{colors.brand.700}",
           "accent": "{colors.accent.700}"
+        },
+        "onGradient": {
+          "action": "{colors.white}"
         }
       },
       "forms": {
@@ -25376,6 +25414,9 @@ export const coreTokens: SpectreGeneratedTokens = {
       "muted": "{colors.neutral.300}",
       "brand": "{colors.brand.300}",
       "accent": "{colors.accent.300}"
+    },
+    "onGradient": {
+      "action": "{colors.white}"
     }
   },
   "layout": {
@@ -25555,7 +25596,8 @@ export const coreTokens: SpectreGeneratedTokens = {
       "travel": "60%"
     },
     "gradient": {
-      "action": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)"
+      "action": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)",
+      "actionSurface": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)"
     }
   },
   "font": {

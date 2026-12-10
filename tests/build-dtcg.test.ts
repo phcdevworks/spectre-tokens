@@ -217,6 +217,18 @@ describe('isGradientPath', () => {
     expect(isGradientPath('surface.page')).toBe(false)
     expect(isGradientPath('surface.overlay')).toBe(false)
   })
+
+  it('matches every decorative gradient role, in every mode', () => {
+    expect(isGradientPath('decorative.gradient.action')).toBe(true)
+    expect(isGradientPath('decorative.gradient.actionSurface')).toBe(true)
+    expect(isGradientPath('modes.dark.decorative.gradient.actionSurface')).toBe(true)
+    expect(isGradientPath('modes.highContrast.decorative.gradient.actionSurface')).toBe(true)
+  })
+
+  it('does not match other decorative paths', () => {
+    expect(isGradientPath('decorative.pattern.cell.md')).toBe(false)
+    expect(isGradientPath('decorative.fade.edge.solid')).toBe(false)
+  })
 })
 
 describe('parseGradientValue', () => {

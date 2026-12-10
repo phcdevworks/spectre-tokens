@@ -57,7 +57,7 @@ npm run build
 npm run check
 ```
 
-`npm run check` runs: build -> manifest -> structure -> locked-color -> contrast
+`npm run check` runs: build -> types -> manifest -> structure -> locked-color -> contrast
 -> regression -> docs -> exports -> css -> typography references -> parity ->
 DTCG conformance -> DTCG round-trip -> consumer -> integration -> ecosystem ->
 classification -> deprecation -> dist -> lint. All steps must pass clean.

@@ -2824,7 +2824,8 @@ var coreTokens = {
     "highContrast": {
       "decorative": {
         "gradient": {
-          "action": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)"
+          "action": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
+          "actionSurface": "linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)"
         }
       },
       "action": {
@@ -2864,6 +2865,9 @@ var coreTokens = {
           "meta": "{colors.neutral.600}",
           "brand": "{colors.brand.700}",
           "accent": "{colors.accent.700}"
+        },
+        "onGradient": {
+          "action": "{colors.white}"
         }
       },
       "forms": {
@@ -4747,6 +4751,9 @@ var coreTokens = {
       "muted": "{colors.neutral.300}",
       "brand": "{colors.brand.300}",
       "accent": "{colors.accent.300}"
+    },
+    "onGradient": {
+      "action": "{colors.white}"
     }
   },
   "layout": {
@@ -4926,7 +4933,8 @@ var coreTokens = {
       "travel": "60%"
     },
     "gradient": {
-      "action": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)"
+      "action": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)",
+      "actionSurface": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)"
     }
   },
   "font": {

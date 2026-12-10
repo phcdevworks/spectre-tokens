@@ -251,6 +251,15 @@
           "pair": "surface.inverse"
         }
       }
+    },
+    "onGradient": {
+      "action": {
+        "value": "{colors.white}",
+        "description": "text on decorative.gradient.actionSurface at every stop, for every data-spectre-action family",
+        "metadata": {
+          "pair": "colors.brand.700"
+        }
+      }
     }
   },
   "layout": {
@@ -433,6 +442,10 @@
       "action": {
         "value": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)",
         "description": "decorative gradient from the action ramp, for gradient text, rules, and fills; follows data-spectre-action and the colour mode"
+      },
+      "actionSurface": {
+        "value": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
+        "description": "action gradient for backgrounds that carry text; dark enough that text.onGradient.action reads at every stop for every data-spectre-action family"
       }
     }
   }

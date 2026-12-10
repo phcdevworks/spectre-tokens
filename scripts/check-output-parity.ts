@@ -13,7 +13,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const manifest = loadContractManifest();
 const parity = manifest.outputParity;
 
-const fail = (message: string): never => {
+const fail: (message: string) => never = (message) => {
   throw new Error(`Output parity check failed: ${message}`);
 };
 

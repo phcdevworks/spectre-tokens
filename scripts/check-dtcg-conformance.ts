@@ -16,7 +16,7 @@ try {
   throw new Error(`Design output file is missing or invalid: ${manifest.requiredOutputs.design.requiredFile}. Run \`npm run build\`.`);
 }
 
-const fail = (message: string): never => {
+const fail: (message: string) => never = (message) => {
   throw new Error(`DTCG conformance check failed: ${message}`);
 };
 

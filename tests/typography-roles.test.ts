@@ -9,7 +9,7 @@ const REFERENCE_PATTERN = /^\{([^}]+)\}$/
 const resolveReference = (value: string): string => {
   const match = value.match(REFERENCE_PATTERN)
   if (!match) return value
-  const resolved = match[1]
+  const resolved = match[1]!
     .split('.')
     .reduce<unknown>((acc, key) => (acc && typeof acc === 'object' ? (acc as Record<string, unknown>)[key] : undefined), tokens)
   expect(resolved).not.toBeUndefined()

@@ -2,14 +2,14 @@ import { loadContractManifest, getPathValue } from './contract-utils';
 import { loadMergedTokens, resolveReferences } from './token-utils';
 
 const rawTokens = loadMergedTokens();
-const tokens = { ...rawTokens, font: resolveReferences(rawTokens.font, rawTokens) };
+const tokens: Record<string, unknown> = { ...rawTokens, font: resolveReferences(rawTokens.font, rawTokens) };
 const manifest = loadContractManifest();
 
 const requiredPaths = manifest.requiredOutputs.js.requiredPaths;
 const namespacePaths = manifest.publicNamespaces;
 const layoutPaths = manifest.requiredOutputs.js.spaceLinkedLayoutPaths;
 
-const badge = tokens.component?.badge as Record<string, unknown> | undefined;
+const badge = (tokens.component as Record<string, unknown> | undefined)?.badge as Record<string, unknown> | undefined;
 if (badge && typeof badge === 'object') {
   const ensureVariantObject = (variant: string, bgKey: string, textKey: string) => {
     const variantValue = badge[variant];

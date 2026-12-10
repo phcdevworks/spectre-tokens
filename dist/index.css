@@ -22,6 +22,7 @@
   --sp-text-on-surface-meta: #657287;
   --sp-text-on-surface-brand: #1f57db;
   --sp-text-on-surface-accent: #7135dd;
+  --sp-text-on-gradient-action: #ffffff;
   --sp-text-on-inverse-default: #f7f8fb;
   --sp-text-on-inverse-muted: #b7c1d4;
   --sp-text-on-inverse-brand: #8ab6ff;
@@ -593,6 +594,7 @@
   --sp-action-on-surface: var(--sp-action-700);
   --sp-action-rail: var(--sp-action-700);
   --sp-gradient-action: linear-gradient(135deg, var(--sp-action-500) 0%, var(--sp-action-700) 100%);
+  --sp-gradient-action-surface: linear-gradient(135deg, var(--sp-action-700) 0%, var(--sp-action-900) 100%);
   --sp-color-brand-50: #eef4ff;
   --sp-color-brand-100: #d9e7ff;
   --sp-color-brand-200: #b9d2ff;
@@ -1674,6 +1676,7 @@
   --sp-text-on-surface-meta: #8a96ad;
   --sp-text-on-surface-brand: #5a92ff;
   --sp-text-on-surface-accent: #a279ff;
+  --sp-text-on-gradient-action: #ffffff;
   --sp-text-on-inverse-default: #f7f8fb;
   --sp-text-on-inverse-muted: #b7c1d4;
   --sp-text-on-inverse-brand: #8ab6ff;
@@ -2245,6 +2248,7 @@
   --sp-action-on-surface: var(--sp-action-400);
   --sp-action-rail: var(--sp-action-400);
   --sp-gradient-action: linear-gradient(135deg, var(--sp-action-300) 0%, var(--sp-action-500) 100%);
+  --sp-gradient-action-surface: linear-gradient(135deg, var(--sp-action-700) 0%, var(--sp-action-900) 100%);
   --sp-button-secondary-bg: transparent;
   --sp-button-secondary-bghover: #222b38;
   --sp-button-secondary-bgactive: #374253;
@@ -2393,6 +2397,7 @@
   --sp-text-on-surface-meta: #4b576a;
   --sp-text-on-surface-brand: #1946b4;
   --sp-text-on-surface-accent: #5d28b8;
+  --sp-text-on-gradient-action: #ffffff;
   --sp-text-on-inverse-default: #f7f8fb;
   --sp-text-on-inverse-muted: #b7c1d4;
   --sp-text-on-inverse-brand: #8ab6ff;
@@ -2964,6 +2969,7 @@
   --sp-action-on-surface: var(--sp-action-900);
   --sp-action-rail: var(--sp-action-900);
   --sp-gradient-action: linear-gradient(135deg, var(--sp-action-700) 0%, var(--sp-action-900) 100%);
+  --sp-gradient-action-surface: linear-gradient(135deg, var(--sp-action-800) 0%, var(--sp-action-900) 100%);
   --sp-button-secondary-bg: #ffffff;
   --sp-button-secondary-bghover: #f7f8fb;
   --sp-button-secondary-bgactive: #eef1f6;
@@ -3114,6 +3120,7 @@
   --sp-text-on-surface-meta: #657287;
   --sp-text-on-surface-brand: #1f57db;
   --sp-text-on-surface-accent: #7135dd;
+  --sp-text-on-gradient-action: #ffffff;
   --sp-text-on-inverse-default: #f7f8fb;
   --sp-text-on-inverse-muted: #b7c1d4;
   --sp-text-on-inverse-brand: #8ab6ff;
@@ -3685,6 +3692,7 @@
   --sp-action-on-surface: var(--sp-action-700);
   --sp-action-rail: var(--sp-action-700);
   --sp-gradient-action: linear-gradient(135deg, var(--sp-action-500) 0%, var(--sp-action-700) 100%);
+  --sp-gradient-action-surface: linear-gradient(135deg, var(--sp-action-700) 0%, var(--sp-action-900) 100%);
   --sp-button-secondary-bg: #ffffff;
   --sp-button-secondary-bghover: #f7f8fb;
   --sp-button-secondary-bgactive: #eef1f6;
@@ -3834,6 +3842,7 @@
     --sp-text-on-surface-meta: #8a96ad;
     --sp-text-on-surface-brand: #5a92ff;
     --sp-text-on-surface-accent: #a279ff;
+    --sp-text-on-gradient-action: #ffffff;
     --sp-text-on-inverse-default: #f7f8fb;
     --sp-text-on-inverse-muted: #b7c1d4;
     --sp-text-on-inverse-brand: #8ab6ff;
@@ -4405,6 +4414,7 @@
     --sp-action-on-surface: var(--sp-action-400);
     --sp-action-rail: var(--sp-action-400);
     --sp-gradient-action: linear-gradient(135deg, var(--sp-action-300) 0%, var(--sp-action-500) 100%);
+    --sp-gradient-action-surface: linear-gradient(135deg, var(--sp-action-700) 0%, var(--sp-action-900) 100%);
     --sp-button-secondary-bg: transparent;
     --sp-button-secondary-bghover: #222b38;
     --sp-button-secondary-bgactive: #374253;

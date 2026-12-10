@@ -115,7 +115,7 @@ export function resolveReferences(tree: unknown, root: unknown): unknown {
   if (typeof tree === 'string') {
     const match = tree.match(REFERENCE_PATTERN);
     if (match) {
-      const resolved = getAtPath(root, match[1]);
+      const resolved = getAtPath(root, match[1]!);
       if (typeof resolved === 'string' || typeof resolved === 'number') {
         return resolved;
       }

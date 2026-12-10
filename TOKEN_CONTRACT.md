@@ -269,6 +269,12 @@ These rules apply to specific token families beyond the general rules above.
 - `decorative.gradient.<role>` is mode-aware (`modes.{dark,highContrast}.decorative.gradient`)
   and emitted as `--sp-gradient-<role>`. Brand steps in a gradient become
   `var(--sp-action-<step>)`, so it follows `data-spectre-action`.
+- `decorative.gradient.action` is for gradient text, rules, and fills.
+  `decorative.gradient.actionSurface` is for backgrounds that carry text, and
+  pairs with `text.onGradient.action` (`--sp-text-on-gradient-action`).
+  `check:contrast` checks that pair at every gradient stop for every
+  `data-spectre-action` family: 4.5:1 in light and dark mode, 7:1 in
+  high-contrast mode.
 - `transitions.duration.ambient` is for decorative loops, not UI feedback.
 - Adding a step or role is additive; changing a value is a semantic change;
   removing or renaming one is breaking.
@@ -556,7 +562,7 @@ The generator applies structural transforms so `$value` matches the shape DTCG's
   path-scoped, not shape-detected, so composite alpha-colors that happen to
   contain a `/ <alpha>` suffix (e.g. `surface.overlay`, `buttons.*.focusRing`)
   are never mistaken for a shadow and stay `$type: "color"`.
-- **`surface.hero`, `decorative.gradient.action`**: CSS `linear-gradient(<angle>, <color> <pos>%, ...)`
+- **`surface.hero`, `decorative.gradient.*`**: CSS `linear-gradient(<angle>, <color> <pos>%, ...)`
   strings are parsed into DTCG's `gradient` `$type` — an array of
   `{ color, position }` stops, with `position` normalized from a CSS percentage
   to a 0–1 number — per the

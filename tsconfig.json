@@ -2,7 +2,6 @@
   "compilerOptions": {
     "rootDir": ".",
     "outDir": "dist",
-    "ignoreDeprecations": "6.0",
     "module": "esnext",
     "target": "es2020",
     "moduleResolution": "bundler",

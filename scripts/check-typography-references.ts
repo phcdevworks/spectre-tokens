@@ -36,7 +36,7 @@ const checkRole = (role: Record<string, unknown>, path: string) => {
       errors.push(`${path}.${field} is a bare string "${value}", not a "{typography...}" reference. Roles must never hold a bare scale/family key.`);
       return;
     }
-    const target = resolvePath(typography, match[1]);
+    const target = resolvePath(typography, match[1]!);
     if (typeof target !== 'string' && typeof target !== 'number') {
       errors.push(`${path}.${field} references "${value}" which does not resolve to a value in typography.json`);
     }
@@ -70,7 +70,7 @@ if (lead) {
 const resolveReference = (value: string): string => {
   const match = value.match(REFERENCE_PATTERN);
   if (!match) return value;
-  const resolved = resolvePath(typography, match[1]);
+  const resolved = resolvePath(typography, match[1]!);
   return String(resolved);
 };
 

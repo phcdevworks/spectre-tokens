@@ -2824,6 +2824,7 @@ interface SpectreGeneratedTokens {
             decorative: {
                 gradient: {
                     action: string;
+                    actionSurface: string;
                 };
             };
             action: {
@@ -2863,6 +2864,9 @@ interface SpectreGeneratedTokens {
                     meta: string;
                     brand: string;
                     accent: string;
+                };
+                onGradient: {
+                    action: string;
                 };
             };
             forms: {
@@ -4747,6 +4751,9 @@ interface SpectreGeneratedTokens {
             brand: string;
             accent: string;
         };
+        onGradient: {
+            action: string;
+        };
     };
     layout: {
         section: {
@@ -4926,6 +4933,7 @@ interface SpectreGeneratedTokens {
         };
         gradient: {
             action: string;
+            actionSurface: string;
         };
     };
     font: {
