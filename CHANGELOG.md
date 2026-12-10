@@ -6,6 +6,10 @@ reflects package releases published to npm.
 
 ## [Unreleased]
 
+## [4.18.0] - 2026-12-10
+
+**Release Title:** Accessible Action Gradients and Stronger Validation
+
 Contract change type: additive
 
 ### Added
@@ -2069,7 +2073,8 @@ Contract change type: breaking
 - Semantic color scales, breakpoint definitions, and transition tokens.
 - Standardized documentation and contributing guidelines.
 
-[Unreleased]: https://github.com/phcdevworks/spectre-tokens/compare/v4.17.0...HEAD
+[Unreleased]: https://github.com/phcdevworks/spectre-tokens/compare/v4.18.0...HEAD
+[4.18.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.17.0...v4.18.0
 [4.17.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.16.0...v4.17.0
 [4.16.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.15.0...v4.16.0
 [4.15.0]: https://github.com/phcdevworks/spectre-tokens/compare/v4.14.0...v4.15.0
