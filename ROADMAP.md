@@ -42,7 +42,7 @@ this file does not restate delivered work.
 | — | Dark-mode secondary buttons, requested by two downstream web integrations — `modes.dark.buttons.secondary` keeps secondary buttons outlined on dark surfaces | 4.16.0 |
 | — | Font choice, decorative layer, and personal palette, requested by two downstream web integrations — `typography.families.heading`/`body` role families that a site sets with `--sp-font-family-heading`/`--sp-font-family-body` on `:root`; `transitions.duration.ambient` (7000ms) for decorative loops; a new `decorative` namespace (pattern cell, dot, line, and opacity steps, fade and shimmer stops, and a mode-aware `gradient.action` that follows `data-spectre-action`) for the `spectre-ui` pattern layer; and `colors.palette.bradpotts-teal` and `bradpotts-ink`, both selectable with `data-spectre-action` | 4.17.0 |
 | — | Text-safe action gradient — `decorative.gradient.actionSurface` (700→900, 800→900 in high-contrast mode) paired with `text.onGradient.action`, contrast-checked at every stop for every `data-spectre-action` family; whole-project `check:types` step in `npm run check` | 4.18.0 |
-| — | Small headings and tight stack gaps, requested by `spectre-base` — `heading.h4`–`h6` weight raised from 600 to 700; `layout.stack.gap.xxs` (2px) and `xs` (4px), the only layout steps below the 8px grid, pinned by `check:structure` | Unreleased |
+| — | Small headings and tight stack gaps, requested by `spectre-base` — `heading.h4`–`h6` weight raised from 600 to 700; `layout.stack.gap.xxs` (2px) and `xs` (4px), the only layout steps below the 8px grid, pinned by `check:structure` | 4.19.0 |
 
 ---
 
@@ -71,8 +71,8 @@ families. Once published to npm:
 `--sp-text-on-gradient-action`, so `spectre-ui` has a documented accessible
 pairing for `.sp-bg-gradient-action`.
 
-Unreleased: `heading.h4`–`h6` render at weight 700, and
-`--sp-layout-stack-gap-xxs` (2px) and `--sp-layout-stack-gap-xs` (4px) are
+4.19.0 (2026-12-10) sets `heading.h4`–`h6` to weight 700 and makes
+`--sp-layout-stack-gap-xxs` (2px) and `--sp-layout-stack-gap-xs` (4px)
 available for tight pairs such as a title and subtitle. Once published,
 `spectre-base` can drop its child-theme heading-weight override, and
 `spectre-ui` can expose `xs` and `xxs` in its stack recipe.
