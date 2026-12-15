@@ -30,7 +30,7 @@
   "bugs": {
     "url": "https://github.com/phcdevworks/spectre-tokens/issues"
   },
-  "homepage": "https://github.com/phcdevworks/spectre-tokens#readme",
+  "homepage": "https://go.phcdev.co/spectre-tokens",
   "engines": {
     "node": "^22.12.0 || >=24.0.0"
   },
