@@ -10,6 +10,10 @@ Contract change type: semantic change
 
 ### Changed
 
+- Added a `Pages` workflow that publishes `example/*.html` and
+  `dist/index.css` to GitHub Pages, with a root page that redirects to the
+  examples index. The examples index and the README link to
+  docs.phcdevworks.com.
 - Docs brought current: `ROADMAP.md` "What's Next" now reflects 4.19.0 on
   npm, downstream adoption, and the three open `TODO.md` requests (it said the
   queue was empty); the README names npm `12.2.3` (was `12.0.1`) and lists
