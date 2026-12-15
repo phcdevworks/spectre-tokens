@@ -851,7 +851,7 @@ treated as downstream UI primitives. `example/all-tokens.html` is generated on
 every build from `dist/index.css` and shows every CSS variable with a live
 preview in each theme, and the `check:examples` step of `npm run check` fails if
 any example references a variable the package does not define. The
-`Pages` workflow publishes the examples with `dist/index.css` to GitHub Pages
+`Examples` workflow publishes the examples with `dist/index.css` to GitHub Pages
 on every push to `main` that touches them. For guides and the full Spectre
 documentation, see [docs.phcdevworks.com](https://docs.phcdevworks.com).
 

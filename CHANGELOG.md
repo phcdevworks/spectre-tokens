@@ -10,7 +10,7 @@ Contract change type: semantic change
 
 ### Changed
 
-- Added a `Pages` workflow that publishes `example/*.html` and
+- Added an `Examples` workflow that publishes `example/*.html` and
   `dist/index.css` to GitHub Pages, with a root page that redirects to the
   examples index. The examples index and the README link to
   docs.phcdevworks.com.
