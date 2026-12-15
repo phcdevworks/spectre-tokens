@@ -17,7 +17,7 @@ release candidate.
 - Contract manifest:
 - Generated outputs:
 - Runtime exports and public types:
-- CSS and Tailwind output:
+- CSS output:
 - Docs:
 - Changelog classification:
 - Validation:

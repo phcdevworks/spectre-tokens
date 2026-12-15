@@ -48,41 +48,30 @@ this file does not restate delivered work.
 
 ## What's Next
 
-Phases 1 through 17 have shipped (see the table above), including every
-downstream request. Phase 17 completed the current "HTML 7" coverage goal:
-every standard element and styleable pseudo-element in the canonical list is
-mapped, and `npm run check:elements` keeps that true. [TODO.md](TODO.md) is
-empty; new gaps go there as they come up.
+Phases 1 through 17 have shipped (see the table above), along with every
+downstream request through 4.19.0, which is published to npm. Phase 17
+completed the current "HTML 7" coverage goal: every standard element and
+styleable pseudo-element in the canonical list is mapped, and
+`npm run check:elements` keeps that true.
 
-4.17.0 (2026-12-05) ships all four requests filed by two downstream web
-integrations that day: font family choice, the ambient duration, the
-`decorative` namespace, and the `bradpotts-teal`/`bradpotts-ink` palette
-families. Once published to npm:
+Every Spectre package and site depends on `^4.19.0` and has adopted the
+4.17.0–4.19.0 additions; `coastos` is the one consumer still on `^4.15.0`.
 
-- Both integrations can retire their local font override, switch their
-  action colour from `teal` if they choose, and replace their hard-coded
-  `7s` shimmer cycle with `--sp-duration-ambient`.
-- `spectre-ui` can build its decorative pattern layer (patterns, fades,
-  shimmer, gradient text) on `--sp-pattern-*`, `--sp-fade-*`,
-  `--sp-shimmer-*`, and `--sp-gradient-action`, and its heading-face utility
-  on `--sp-font-family-heading`.
+There is no active numbered phase. The next release is the open queue in
+[TODO.md](TODO.md), three downstream requests filed 2026-12-10 and
+2026-12-11:
 
-4.18.0 (2026-12-10) adds `--sp-gradient-action-surface` and
-`--sp-text-on-gradient-action`, so `spectre-ui` has a documented accessible
-pairing for `.sp-bg-gradient-action`.
+- Mode-aware `form.valid.bg` and `form.invalid.bg` — a dark-mode contrast
+  defect (about 1:1 typed text on success and error inputs), so it comes
+  first.
+- Brand icon box roles for `spectre-base` child themes.
+- A soft background wash for heroes and section bands, which first needs a
+  decision on whether it belongs to the system or to each child theme.
 
-4.19.0 (2026-12-10) sets `heading.h4`–`h6` to weight 700 and makes
-`--sp-layout-stack-gap-xxs` (2px) and `--sp-layout-stack-gap-xs` (4px)
-available for tight pairs such as a title and subtitle. Once published,
-`spectre-base` can drop its child-theme heading-weight override, and
-`spectre-ui` can expose `xs` and `xxs` in its stack recipe.
-
-4.16.0 (2026-12-02) fixed dark-mode secondary buttons. Downstream repos are
-on 4.15.0 or 4.16.0. No downstream repo is blocked on this package.
-
-There is no active delivery phase. Add the next phase here when new work is
-planned; do not use `Unreleased` for work already included in a versioned
-changelog entry and release tag.
+`[Unreleased]` currently holds tooling and docs only (companywide repo
+standard, Antigravity, smaller package, generated all-tokens example) with no
+token changes. Do not use `Unreleased` for work already included in a
+versioned changelog entry and release tag.
 
 Contract expansion stays proactive. Downstream repos pick up new families through
 `npm run audit:parity`, and `npm run audit:downstream` stays available as one

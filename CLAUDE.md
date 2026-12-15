@@ -15,7 +15,7 @@ If implementation is incomplete or any required check fails, keep the TODO item 
 
 - **Package:** `@phcdevworks/spectre-tokens`
 - **Human owner:** Bradley Potts
-- **Primary AI developer:** Claude Code (claude-sonnet-4-6)
+- **Primary AI developer:** Claude Code
 
 `@phcdevworks/spectre-tokens` is the Layer 1 design-token package of the Spectre
 system. It defines visual language, semantic roles, and token contracts consumed
@@ -33,16 +33,16 @@ Claude Code remains the lead implementation authority for token authoring,
 source changes, and architecture. Resolve implementation conflicts by
 referencing this file and `contract.manifest.json`.
 
-## Git Access — Denied
+## Git Access — Read-Only
 
-**Claude Code has zero git access in this repo, as part of a companywide
+**Claude Code has read-only git access in this repo, as part of a companywide
 policy.** Claude Code must not run `git commit`, `git push`, `git tag`, or
-any other git command — read-only or mutating — here. This supersedes the
+any other git command that changes the repository, its refs, its configuration, or a remote — here. This supersedes the
 prior commit/push/tag grant described in this repo's `AGENTS.md`. OpenAI
 Codex now executes all git operations for this repo, including cutting
 release tags for this npm-published package; see `AGENTS.md` and `CODEX.md`.
 
-When work is ready, Claude Code stops short of any git command and hands off
+When work is ready, Claude Code stops short of any mutating git command and hands off
 to Codex (or Bradley Potts) with a summary of files changed and validation
 performed (`npm run check`).
 
@@ -69,7 +69,7 @@ npm run check         # full validation gate - must pass before any commit
 `npm run check` runs build -> types -> manifest -> structure -> locked-color -> contrast
 -> regression -> docs -> exports -> css -> typography references -> parity ->
 DTCG conformance -> DTCG round-trip -> consumer -> integration -> ecosystem ->
-classification -> deprecation -> elements -> dist -> lint. All must pass.
+classification -> deprecation -> elements -> examples -> dist -> lint. All must pass.
 
 ## File Structure
 
@@ -113,7 +113,8 @@ Changes to those files must be regenerated, validated, and classified in
 | `check:consumer`       | downstream smoke fixture passes                                                                                                                                      |
 | `check:classification` | contract-authority changes have changelog entry                                                                                                                      |
 | `check:elements`       | every HTML element and pseudo-element in `scripts/element-coverage.ts` is mapped in `element-coverage.json` to token paths that exist (or marked "no visual styling") |
-| `check:dist`           | dist artifacts are in sync with source                                                                                                                               |
+| `check:examples`       | every `var(--sp-*)` in `example/*.html` is defined in `dist/index.css`, and every example loads the built CSS |
+| `check:dist`           | dist artifacts, generated docs, and `example/all-tokens.html` are in sync with source                                                                                                                               |
 | `check:downstream`     | packs the tarball and runs spectre-ui/spectre-ui-astro/spectre-components's own `npm run check` against it (sibling repos on disk only; not part of `npm run check`) |
 | `audit:downstream`     | read-only report of raw `--sp-*` redeclarations, hardcoded visual values, and workaround comments across all four downstream repos (sibling repos on disk only; not part of `npm run check`; never mutates a sibling repo) |
 | `audit:parity`         | read-only checklist of which published CSS variable families (see `DOWNSTREAM_PARITY.md`) a sibling repo consumes, with missing variables per family; defaults to `spectre-ui`, pass another repo name after `--` (not part of `npm run check`; never mutates a sibling repo) |

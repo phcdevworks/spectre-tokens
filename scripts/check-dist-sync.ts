@@ -43,9 +43,11 @@ function runOrExit(command: string, args: string[], options: SpawnSyncOptions = 
   return result;
 }
 
-runOrExit(npmCommand, ['run', 'build']);
+if (!process.argv.includes('--no-build')) {
+  runOrExit(npmCommand, ['run', 'build']);
+}
 
-const status = run('git', ['status', '--porcelain', '--', 'dist', 'TOKEN_REFERENCE.md', 'DOWNSTREAM_PARITY.md']);
+const status = run('git', ['status', '--porcelain', '--', 'dist', 'TOKEN_REFERENCE.md', 'DOWNSTREAM_PARITY.md', 'example/all-tokens.html']);
 
 if (status.status !== 0) {
   if (status.stdout) {
@@ -60,7 +62,7 @@ if (status.status !== 0) {
 }
 
 if (status.stdout.trim()) {
-  console.error('dist artifacts, TOKEN_REFERENCE.md, or DOWNSTREAM_PARITY.md are out of sync with the committed build output.');
+  console.error('dist artifacts, TOKEN_REFERENCE.md, DOWNSTREAM_PARITY.md, or example/all-tokens.html are out of sync with the committed build output.');
   console.error('Run `npm run build` and commit the updated files.');
   process.stdout.write(status.stdout);
   process.exit(1);

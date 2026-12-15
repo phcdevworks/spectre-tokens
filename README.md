@@ -36,7 +36,7 @@ contracts for specific frameworks and runtimes.
 | Claude Code       | [CLAUDE.md](CLAUDE.md)                       |
 | Codex             | [CODEX.md](CODEX.md)                         |
 | Copilot           | [COPILOT.md](COPILOT.md)                     |
-| Jules             | [JULES.md](JULES.md)                         |
+| Antigravity             | [ANTIGRAVITY.md](ANTIGRAVITY.md)                         |
 | Grok              | [GROK.md](GROK.md)                           |
 | Roadmap           | [ROADMAP.md](ROADMAP.md)                     |
 | Todo              | [TODO.md](TODO.md)                           |
@@ -818,7 +818,7 @@ npm install
 npm run check
 ```
 
-This project expects Node.js `^22.12.0 || >=24.0.0` and npm `12.0.1`.
+This project expects Node.js `^22.12.0 || >=24.0.0` and npm `12.2.3`.
 
 ### Common commands
 
@@ -834,7 +834,8 @@ This project expects Node.js `^22.12.0 || >=24.0.0` and npm `12.0.1`.
 | `npm run check:docs`     | Validate README and TOKEN_CONTRACT headings against manifest |
 | `npm run check:locked`   | Confirm protected color families are unchanged               |
 | `npm run check:contrast` | Confirm all paired tokens meet WCAG AA                       |
-| `npm run check:dist`     | Confirm `dist/` artifacts are in sync with source            |
+| `npm run check:examples` | Confirm every example uses only defined CSS variables        |
+| `npm run check:dist`     | Confirm `dist/` and generated docs/examples are in sync      |
 
 ### Key source areas
 
@@ -846,7 +847,10 @@ This project expects Node.js `^22.12.0 || >=24.0.0` and npm `12.0.1`.
 
 The files in `example/` are illustrative token demos only. They help explain the
 token contract, but they are not the package contract itself and should not be
-treated as downstream UI primitives.
+treated as downstream UI primitives. `example/all-tokens.html` is generated on
+every build from `dist/index.css` and shows every CSS variable with a live
+preview in each theme, and the `check:examples` step of `npm run check` fails if
+any example references a variable the package does not define.
 
 ## Troubleshooting
 
@@ -862,12 +866,12 @@ treated as downstream UI primitives.
 
 ## AI And Automation Boundaries
 
-Claude Code (`claude-sonnet-4-6`) is the primary development agent for this
+Claude Code is the primary development agent for this
 repository. Codex handles releases and production stabilization, including
-cutting tagged releases and GitHub Releases. Jules handles small automated fixes
+cutting tagged releases and GitHub Releases. Antigravity handles small automated fixes
 and generated-output sync. GitHub Copilot provides development support.
 
-All AI agents with repository access (Claude Code, Codex, Copilot, Jules) have
+All AI agents with repository access (Claude Code, Codex, Copilot, Antigravity) have
 commit, push, and tag authority in this repository. Publishing to npm remains
 Bradley Potts's sole authority. See [AGENTS.md](AGENTS.md) for the full
 commit-policy and release-authority grant.

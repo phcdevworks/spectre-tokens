@@ -14,7 +14,7 @@ get this repo ready for release. npm publishing remains a separate, manual
 step owned by Bradley Potts (see "Release Mechanics" below).
 
 Codex is also responsible for executing git operations on Claude Code's
-behalf in this repo, now that Claude Code has zero git access: when Claude
+behalf in this repo, now that Claude Code has read-only git access: when Claude
 Code hands off validated work, Codex — not Claude Code — stages, commits,
 tags, and pushes it, in addition to Codex's own documentation and hygiene
 commits.
@@ -96,7 +96,7 @@ Audit sequence:
    `contract.manifest.json` under `docContract`.
 3. `README.md` -> must include all required section markers declared in
    `contract.manifest.json` under `docContract`.
-4. `CLAUDE.md`, `CODEX.md`, `JULES.md`, `GROK.md`, `COPILOT.md` -> must stay internally
+4. `CLAUDE.md`, `CODEX.md`, `ANTIGRAVITY.md`, `GROK.md`, `COPILOT.md` -> must stay internally
    consistent and agree with `AGENTS.md`'s authority hierarchy.
 5. `CHANGELOG.md` -> must have a classification line in `[Unreleased]` whenever
    a contract-authority file changed.
@@ -220,7 +220,9 @@ order (4.6.0 was once tagged, never published, and skipped).
    a short release. The GitHub Release title must match the changelog
    release title and must not include the roadmap phase or version number.
 10. `npm publish` is **not** run by Codex — that step, and any npm
-    release-authority decision, stays with Bradley Potts.
+    release-authority decision, stays with Bradley Potts, who runs the manual
+    `Publish to npm` workflow (`.github/workflows/publish.yml`) from the
+    Actions tab once the tag is pushed.
 
 ### Handoff
 

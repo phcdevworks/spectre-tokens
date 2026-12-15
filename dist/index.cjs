@@ -5942,4 +5942,3 @@ var index_default = tokens;
   generateCssVariables,
   tokens
 });
-//# sourceMappingURL=index.cjs.map

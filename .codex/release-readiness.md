@@ -15,7 +15,7 @@ release for `@phcdevworks/spectre-tokens`.
 
 - [ ] `tokens/` remains the source of truth.
 - [ ] `contract.manifest.json` still matches public namespaces and outputs.
-- [ ] Runtime exports, TypeScript types, CSS output, Tailwind output, and docs
+- [ ] Runtime exports, TypeScript types, CSS output, DTCG output, and docs
       describe the same public token shape.
 - [ ] Protected semantic color families were not changed without explicit
       Bradley Potts approval.

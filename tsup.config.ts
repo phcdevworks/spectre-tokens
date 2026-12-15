@@ -4,7 +4,7 @@ export default defineConfig({
   entry: ['src/index.ts'],
   dts: true,
   format: ['esm', 'cjs'],
-  sourcemap: true,
+  sourcemap: false,
   clean: true,
   splitting: false,
   target: 'es2020',

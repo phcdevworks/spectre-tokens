@@ -6,6 +6,49 @@ reflects package releases published to npm.
 
 ## [Unreleased]
 
+Contract change type: semantic change
+
+### Changed
+
+- Docs brought current: `ROADMAP.md` "What's Next" now reflects 4.19.0 on
+  npm, downstream adoption, and the three open `TODO.md` requests (it said the
+  queue was empty); the README names npm `12.2.3` (was `12.0.1`) and lists
+  `check:examples`; the Codex playbooks no longer ask about Tailwind output,
+  which was removed in 4.0.0.
+- Added `example/all-tokens.html`, generated on every build from
+  `dist/index.css`: all 1,653 CSS variables in 115 families, with live color,
+  shadow, and radius previews, a filter, and a theme switch. It covers the 877
+  variables no hand-written example showed, including the full primitive
+  palette. The examples index links it, and `check:dist` keeps it in sync.
+- Added `check:examples` to `npm run check`: every `var(--sp-*)` in
+  `example/*.html` must be defined in `dist/index.css`, and every example must
+  load the built CSS.
+- The published package no longer ships source maps: `dist/index.js.map` and
+  `dist/index.cjs.map` mapped the generated token data back to itself and
+  were 1.5 MB of the 3.3 MB unpacked size. The package is now 157.5 kB packed
+  (was 270.4 kB) and 1.8 MB unpacked; exports and runtime code are unchanged.
+- `npm run check` no longer builds twice: the dist sync step reuses the
+  build from the start of the gate (`check:dist` run alone still builds
+  first), and ESLint caches results under `node_modules/.cache/`. The full
+  gate drops from about 25 s to about 15 s.
+- Brought the repo to the companywide repo standard (`REPO_STANDARD.md` in both
+  HQ roots, 2026-12-15): standard `.editorconfig`, `.gitattributes`, and
+  `.claude/settings.json`, Dependabot config, and issue templates; every agent
+  guide carries the required sections; guides name Claude Code without a model
+  ID. Retired issue templates `docs_request.md`; their standard replacements
+  cover them.
+- Google Antigravity replaces Google Jules as the bounded automated-maintenance
+  agent (Bradley Potts, 2026-12-15), with the same scope and commit authority:
+  `JULES.md` is now `ANTIGRAVITY.md`, and every agent guide names Antigravity.
+  Docs only: no token, CSS variable, or export changes.
+- The `Publish to npm` workflow now matches the companywide copy
+  (`actions/checkout@v7`, a 15-minute timeout).
+- CI uses `actions/checkout@v7`, matching the other npm packages.
+- Claude Code now has read-only git access here, as companywide (Bradley
+  Potts, 2026-12-12): it may read status, diffs, and history, and every
+  mutating git command stays denied in the agent guides and
+  `.claude/settings.json`. Codex still executes all commits and pushes.
+
 ## [4.19.0] - 2026-12-10
 
 **Release Title:** Tighter Stack Gaps and Bolder Small Headings
