@@ -8,6 +8,64 @@ reflects package releases published to npm.
 
 Contract change type: semantic change
 
+### Added
+
+- `component.iconBox.bgBrand` and `iconBrand` (`--sp-icon-box-bg-brand`,
+  `--sp-icon-box-icon-brand`), a brand pair for icon boxes: `brand.600` on
+  `brand.50` in light mode, `brand.300` on `brand.900` in dark mode, and
+  `brand.800` on `brand.50` in high-contrast mode. Requested by
+  `spectre-base`; `spectre-ui` can add `sp-iconbox--brand` on them.
+- `decorative.gradient.wash` (`--sp-gradient-wash`), a soft radial glow for
+  hero and section-band backgrounds that fades to `surface.page`. It follows
+  `data-spectre-action` and is flat in high-contrast mode. It carries
+  `text.onPage.default` and `text.onPage.muted`, and `check:contrast` checks
+  both at every stop for every action family. Requested by `spectre-base`.
+- The DTCG build parses `radial-gradient(...)` stops as well as linear ones.
+
+### Fixed
+
+- Success and error inputs are readable in dark mode. `forms.valid` and
+  `forms.invalid` kept their pale light-mode fills there, about 1:1 against
+  the typed text. `modes.dark.forms.{valid,invalid}` now sets a `900` fill,
+  `400` border, and `200` text from the same family, so `forms.default.text`
+  reads at 8.0:1 and 8.8:1. `--sp-form-{valid,invalid}-*` change in the dark
+  and system-dark blocks only. `check:contrast` now pairs
+  `forms.default.text` with both fills in every mode. Requested by
+  `spectre-ui`, which needs no change.
+- Light-mode form controls meet WCAG contrast minimums, so field outlines are
+  visibly darker on every site. Approved by Bradley Potts, locked success and
+  warning roles included:
+  - Resting borders go from `neutral.300` (1.8:1) to `neutral.500` (4.9:1) on
+    `forms.default`, select, textarea, checkbox, radio, file input, and input
+    group addons.
+  - Hover and focus borders and the focus ring go from `info.500` (2.8:1) to
+    `info.600` (5.9:1), on the same controls where they have them.
+  - Placeholders go from `neutral.500` to `neutral.600`, or `neutral.700` in
+    high-contrast mode, so they read on valid and invalid fills.
+  - `forms.valid.border` goes from `success.500` (2.2:1) to `success.600`
+    (3.1:1).
+  - `component.iconBox.iconWarning` goes from `warning.600` (2.9:1) to
+    `warning.700` (4.4:1) in light and high-contrast modes.
+  - `modes.dark.forms` pins the previous dark border, hover, and focus values,
+    so those do not change. `check:contrast` now covers all of these pairs.
+- Select, textarea, and file input match inputs in every mode. Their success
+  border moves to `success.600` in light mode (approved by Bradley Potts), and
+  their valid and invalid states now have dark (`900` fill, `400` border) and
+  high-contrast (`700` border) values. They kept pale light-mode fills in dark
+  mode, which hid the field's text.
+- Dark-mode resting borders on select, textarea, checkbox, radio, file input,
+  and input group addons go from `neutral.600` (1.95:1) to `neutral.400`, and
+  select and textarea placeholders from `neutral.400` to `neutral.300`.
+  `check:contrast` covers these pairs.
+- Disabled inputs no longer stay near-white in dark mode.
+  `modes.dark.forms.disabled` sets a `neutral.800` fill, `neutral.700` border,
+  and `neutral.400` text.
+- High-contrast mode now darkens field edges. The default border was 1.8:1 and
+  the focus border 2.8:1 on the field; `modes.highContrast.forms` sets them to
+  `neutral.700` and `info.700`, along with the hover border and focus ring, and
+  raises disabled text and border to `neutral.500`. `check:contrast` holds
+  these to 3:1.
+
 ### Changed
 
 - Added an `Examples` workflow that publishes `example/*.html` and
@@ -18,12 +76,11 @@ Contract change type: semantic change
   with the deploy in its own job after the build job, as the actions' READMEs
   show.
 - Docs brought current: `ROADMAP.md` "What's Next" now reflects 4.19.0 on
-  npm, downstream adoption, and the three open `TODO.md` requests (it said the
-  queue was empty); the README names npm `12.2.3` (was `12.0.1`) and lists
+  npm and downstream adoption; the README names npm `12.2.3` (was `12.0.1`) and lists
   `check:examples`; the Codex playbooks no longer ask about Tailwind output,
-  which was removed in 4.0.0.
+  which was removed in 4.0.0, and `CODEX.md` lists the full gate order.
 - Added `example/all-tokens.html`, generated on every build from
-  `dist/index.css`: all 1,653 CSS variables in 115 families, with live color,
+  `dist/index.css`: all 1,656 CSS variables in 115 families, with live color,
   shadow, and radius previews, a filter, and a theme switch. It covers the 877
   variables no hand-written example showed, including the full primitive
   palette. The examples index links it, and `check:dist` keeps it in sync.

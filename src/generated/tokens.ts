@@ -305,9 +305,25 @@ export interface SpectreSourceTokens {
       };
       iconWarning: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       iconDanger: {
         value: string;
+      };
+      bgBrand: {
+        value: string;
+        metadata: {
+          pair: string;
+        };
+      };
+      iconBrand: {
+        value: string;
+        metadata: {
+          pair: string;
+        };
       };
     };
     testimonial: {
@@ -1883,6 +1899,10 @@ export interface SpectreSourceTokens {
       };
       border: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       text: {
         value: string;
@@ -1913,9 +1933,17 @@ export interface SpectreSourceTokens {
       };
       focusBorder: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       borderInvalid: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       bgInvalid: {
         value: string;
@@ -1925,6 +1953,10 @@ export interface SpectreSourceTokens {
       };
       borderSuccess: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       bgSuccess: {
         value: string;
@@ -2199,6 +2231,10 @@ export interface SpectreSourceTokens {
       };
       border: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       checkedBg: {
         value: string;
@@ -2228,6 +2264,10 @@ export interface SpectreSourceTokens {
       };
       border: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       checkedBg: {
         value: string;
@@ -2260,6 +2300,10 @@ export interface SpectreSourceTokens {
       };
       border: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       text: {
         value: string;
@@ -2281,9 +2325,17 @@ export interface SpectreSourceTokens {
       };
       focusBorder: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       borderInvalid: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       bgInvalid: {
         value: string;
@@ -2293,6 +2345,10 @@ export interface SpectreSourceTokens {
       };
       borderSuccess: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       bgSuccess: {
         value: string;
@@ -2342,6 +2398,10 @@ export interface SpectreSourceTokens {
       };
       border: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       text: {
         value: string;
@@ -2363,9 +2423,17 @@ export interface SpectreSourceTokens {
       };
       focusBorder: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       borderInvalid: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       bgInvalid: {
         value: string;
@@ -2375,6 +2443,10 @@ export interface SpectreSourceTokens {
       };
       borderSuccess: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       bgSuccess: {
         value: string;
@@ -3288,6 +3360,10 @@ export interface SpectreSourceTokens {
       };
       border: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       text: {
         value: string;
@@ -3305,22 +3381,42 @@ export interface SpectreSourceTokens {
     hover: {
       border: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
     };
     focus: {
       border: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       ring: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
     };
     focusVisible: {
       border: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
       ring: {
         value: string;
+        metadata: {
+          pair: string;
+          minContrast: number;
+        };
       };
     };
     valid: {
@@ -3827,9 +3923,23 @@ export interface SpectreSourceTokens {
           iconWarning: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           iconDanger: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          bgBrand: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          iconBrand: {
             value: string;
             metadata: {
               pair: string;
@@ -5654,6 +5764,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           text: {
@@ -5692,6 +5804,8 @@ export interface SpectreSourceTokens {
           focusBorder: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
         };
@@ -6010,6 +6124,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           checkedBg: {
@@ -6049,6 +6165,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           checkedBg: {
@@ -6089,6 +6207,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           text: {
@@ -6116,6 +6236,8 @@ export interface SpectreSourceTokens {
           focusBorder: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           option: {
@@ -6161,6 +6283,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           text: {
@@ -6188,6 +6312,8 @@ export interface SpectreSourceTokens {
           focusBorder: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
         };
@@ -6626,6 +6752,10 @@ export interface SpectreSourceTokens {
             value: string;
             description: string;
           };
+          wash: {
+            value: string;
+            description: string;
+          };
         };
       };
       action: {
@@ -6791,6 +6921,105 @@ export interface SpectreSourceTokens {
             value: string;
             metadata: {
               pair: string;
+            };
+          };
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+        };
+        valid: {
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bg: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          text: {
+            value: string;
+          };
+        };
+        invalid: {
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bg: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          text: {
+            value: string;
+          };
+        };
+        disabled: {
+          bg: {
+            value: string;
+          };
+          border: {
+            value: string;
+          };
+          text: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+        };
+        hover: {
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+        };
+        focus: {
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          ring: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+        };
+        focusVisible: {
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          ring: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
         };
@@ -7103,6 +7332,18 @@ export interface SpectreSourceTokens {
             };
           };
           iconDanger: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          bgBrand: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          iconBrand: {
             value: string;
             metadata: {
               pair: string;
@@ -8927,6 +9168,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           text: {
@@ -8965,6 +9208,32 @@ export interface SpectreSourceTokens {
           focusBorder: {
             value: string;
             metadata: {
+            };
+          };
+          borderInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          borderSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
             };
           };
         };
@@ -9283,6 +9552,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           checkedBg: {
@@ -9322,6 +9593,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           checkedBg: {
@@ -9362,6 +9635,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           text: {
@@ -9423,6 +9698,32 @@ export interface SpectreSourceTokens {
               };
             };
           };
+          borderInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          borderSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
         };
         textarea: {
           bg: {
@@ -9434,6 +9735,8 @@ export interface SpectreSourceTokens {
           border: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           text: {
@@ -9461,6 +9764,32 @@ export interface SpectreSourceTokens {
           focusBorder: {
             value: string;
             metadata: {
+            };
+          };
+          borderInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          borderSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
             };
           };
         };
@@ -9985,6 +10314,10 @@ export interface SpectreSourceTokens {
             value: string;
             description: string;
           };
+          wash: {
+            value: string;
+            description: string;
+          };
         };
       };
       action: {
@@ -10184,6 +10517,13 @@ export interface SpectreSourceTokens {
               pair: string;
             };
           };
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
         };
         valid: {
           border: {
@@ -10211,6 +10551,62 @@ export interface SpectreSourceTokens {
           };
           text: {
             value: string;
+          };
+        };
+        disabled: {
+          bg: {
+            value: string;
+          };
+          border: {
+            value: string;
+          };
+          text: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+        };
+        hover: {
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+        };
+        focus: {
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          ring: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+        };
+        focusVisible: {
+          border: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          ring: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
           };
         };
       };
@@ -10499,9 +10895,23 @@ export interface SpectreSourceTokens {
           iconWarning: {
             value: string;
             metadata: {
+              pair: string;
+              minContrast: number;
             };
           };
           iconDanger: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          bgBrand: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          iconBrand: {
             value: string;
             metadata: {
               pair: string;
@@ -12366,6 +12776,32 @@ export interface SpectreSourceTokens {
             metadata: {
             };
           };
+          borderInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          borderSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
         };
         inputGroup: {
           addonBg: {
@@ -12822,6 +13258,32 @@ export interface SpectreSourceTokens {
               };
             };
           };
+          borderInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          borderSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
         };
         textarea: {
           bg: {
@@ -12860,6 +13322,32 @@ export interface SpectreSourceTokens {
           focusBorder: {
             value: string;
             metadata: {
+            };
+          };
+          borderInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgInvalid: {
+            value: string;
+            metadata: {
+              pair: string;
+            };
+          };
+          borderSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
+              minContrast: number;
+            };
+          };
+          bgSuccess: {
+            value: string;
+            metadata: {
+              pair: string;
             };
           };
         };
@@ -15098,6 +15586,10 @@ export interface SpectreSourceTokens {
         value: string;
         description: string;
       };
+      wash: {
+        value: string;
+        description: string;
+      };
     };
   };
   font: {
@@ -15497,6 +15989,8 @@ export interface SpectreGeneratedTokens {
       iconSuccess: string;
       iconWarning: string;
       iconDanger: string;
+      bgBrand: string;
+      iconBrand: string;
     };
     testimonial: {
       bg: string;
@@ -16586,6 +17080,8 @@ export interface SpectreGeneratedTokens {
           iconSuccess: string;
           iconWarning: string;
           iconDanger: string;
+          bgBrand: string;
+          iconBrand: string;
         };
         testimonial: {
           bg: string;
@@ -17344,6 +17840,7 @@ export interface SpectreGeneratedTokens {
       decorative: {
         gradient: {
           action: string;
+          wash: string;
         };
       };
       action: {
@@ -17386,6 +17883,33 @@ export interface SpectreGeneratedTokens {
           bg: string;
           text: string;
           placeholder: string;
+          border: string;
+        };
+        valid: {
+          border: string;
+          bg: string;
+          text: string;
+        };
+        invalid: {
+          border: string;
+          bg: string;
+          text: string;
+        };
+        disabled: {
+          bg: string;
+          border: string;
+          text: string;
+        };
+        hover: {
+          border: string;
+        };
+        focus: {
+          border: string;
+          ring: string;
+        };
+        focusVisible: {
+          border: string;
+          ring: string;
         };
       };
       component: {
@@ -17459,6 +17983,8 @@ export interface SpectreGeneratedTokens {
           iconSuccess: string;
           iconWarning: string;
           iconDanger: string;
+          bgBrand: string;
+          iconBrand: string;
         };
         testimonial: {
           bg: string;
@@ -17967,6 +18493,10 @@ export interface SpectreGeneratedTokens {
           disabledBorder: string;
           disabledText: string;
           focusBorder: string;
+          borderInvalid: string;
+          bgInvalid: string;
+          borderSuccess: string;
+          bgSuccess: string;
         };
         inputGroup: {
           addonBg: string;
@@ -18098,6 +18628,10 @@ export interface SpectreGeneratedTokens {
           optgroup: {
             labelText: string;
           };
+          borderInvalid: string;
+          bgInvalid: string;
+          borderSuccess: string;
+          bgSuccess: string;
         };
         textarea: {
           bg: string;
@@ -18107,6 +18641,10 @@ export interface SpectreGeneratedTokens {
           disabledBg: string;
           disabledBorder: string;
           focusBorder: string;
+          borderInvalid: string;
+          bgInvalid: string;
+          borderSuccess: string;
+          bgSuccess: string;
         };
         fieldset: {
           border: string;
@@ -18240,6 +18778,7 @@ export interface SpectreGeneratedTokens {
         gradient: {
           action: string;
           actionSurface: string;
+          wash: string;
         };
       };
       action: {
@@ -18289,6 +18828,7 @@ export interface SpectreGeneratedTokens {
           bg: string;
           text: string;
           placeholder: string;
+          border: string;
         };
         valid: {
           border: string;
@@ -18299,6 +18839,22 @@ export interface SpectreGeneratedTokens {
           border: string;
           bg: string;
           text: string;
+        };
+        disabled: {
+          bg: string;
+          border: string;
+          text: string;
+        };
+        hover: {
+          border: string;
+        };
+        focus: {
+          border: string;
+          ring: string;
+        };
+        focusVisible: {
+          border: string;
+          ring: string;
         };
       };
       component: {
@@ -18369,6 +18925,8 @@ export interface SpectreGeneratedTokens {
           iconSuccess: string;
           iconWarning: string;
           iconDanger: string;
+          bgBrand: string;
+          iconBrand: string;
         };
         testimonial: {
           bg: string;
@@ -18877,6 +19435,10 @@ export interface SpectreGeneratedTokens {
           disabledBorder: string;
           disabledText: string;
           focusBorder: string;
+          borderInvalid: string;
+          bgInvalid: string;
+          borderSuccess: string;
+          bgSuccess: string;
         };
         inputGroup: {
           addonBg: string;
@@ -19008,6 +19570,10 @@ export interface SpectreGeneratedTokens {
           optgroup: {
             labelText: string;
           };
+          borderInvalid: string;
+          bgInvalid: string;
+          borderSuccess: string;
+          bgSuccess: string;
         };
         textarea: {
           bg: string;
@@ -19017,6 +19583,10 @@ export interface SpectreGeneratedTokens {
           disabledBg: string;
           disabledBorder: string;
           focusBorder: string;
+          borderInvalid: string;
+          bgInvalid: string;
+          borderSuccess: string;
+          bgSuccess: string;
         };
         fieldset: {
           border: string;
@@ -20351,6 +20921,7 @@ export interface SpectreGeneratedTokens {
     gradient: {
       action: string;
       actionSurface: string;
+      wash: string;
     };
   };
   font: {
@@ -20701,7 +21272,7 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "input": {
       "text": "{colors.neutral.900}",
-      "placeholder": "{colors.neutral.500}"
+      "placeholder": "{colors.neutral.600}"
     },
     "button": {
       "textDefault": "{colors.neutral.900}",
@@ -20748,8 +21319,10 @@ export const coreTokens: SpectreGeneratedTokens = {
       "border": "{colors.neutral.200}",
       "iconDefault": "{colors.info.600}",
       "iconSuccess": "{colors.success.600}",
-      "iconWarning": "{colors.warning.600}",
-      "iconDanger": "{colors.error.600}"
+      "iconWarning": "{colors.warning.700}",
+      "iconDanger": "{colors.error.600}",
+      "bgBrand": "{colors.brand.50}",
+      "iconBrand": "{colors.brand.600}"
     },
     "testimonial": {
       "bg": "{colors.white}",
@@ -21258,24 +21831,24 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "fileInput": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "text": "{colors.neutral.900}",
       "actionBg": "{colors.neutral.100}",
       "actionText": "{colors.neutral.700}",
       "disabledBg": "{colors.neutral.50}",
       "disabledBorder": "{colors.neutral.200}",
       "disabledText": "{colors.neutral.400}",
-      "focusBorder": "{colors.info.500}",
+      "focusBorder": "{colors.info.600}",
       "borderInvalid": "{colors.error.500}",
       "bgInvalid": "{colors.error.50}",
-      "borderSuccess": "{colors.success.500}",
+      "borderSuccess": "{colors.success.600}",
       "bgSuccess": "{colors.success.50}"
     },
     "inputGroup": {
       "addonBg": "{colors.neutral.100}",
       "addonText": "{colors.neutral.600}",
-      "addonBorder": "{colors.neutral.300}",
-      "focusBorder": "{colors.info.500}",
+      "addonBorder": "{colors.neutral.500}",
+      "focusBorder": "{colors.info.600}",
       "disabledBg": "{colors.neutral.50}",
       "disabledText": "{colors.neutral.400}"
     },
@@ -21368,7 +21941,7 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "checkbox": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "checkedBg": "{colors.info.600}",
       "checkedBorder": "{colors.info.600}",
       "text": "{colors.white}",
@@ -21377,7 +21950,7 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "radio": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "checkedBg": "{colors.info.600}",
       "checkedBorder": "{colors.info.600}",
       "text": "{colors.white}",
@@ -21386,15 +21959,15 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "select": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "text": "{colors.neutral.900}",
-      "placeholderText": "{colors.neutral.500}",
+      "placeholderText": "{colors.neutral.600}",
       "disabledBg": "{colors.neutral.50}",
       "disabledBorder": "{colors.neutral.200}",
-      "focusBorder": "{colors.info.500}",
+      "focusBorder": "{colors.info.600}",
       "borderInvalid": "{colors.error.500}",
       "bgInvalid": "{colors.error.50}",
-      "borderSuccess": "{colors.success.500}",
+      "borderSuccess": "{colors.success.600}",
       "bgSuccess": "{colors.success.50}",
       "option": {
         "hoverBg": "{colors.neutral.100}",
@@ -21408,15 +21981,15 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "textarea": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "text": "{colors.neutral.900}",
-      "placeholder": "{colors.neutral.500}",
+      "placeholder": "{colors.neutral.600}",
       "disabledBg": "{colors.neutral.50}",
       "disabledBorder": "{colors.neutral.200}",
-      "focusBorder": "{colors.info.500}",
+      "focusBorder": "{colors.info.600}",
       "borderInvalid": "{colors.error.500}",
       "bgInvalid": "{colors.error.50}",
-      "borderSuccess": "{colors.success.500}",
+      "borderSuccess": "{colors.success.600}",
       "bgSuccess": "{colors.success.50}"
     },
     "fieldset": {
@@ -21667,23 +22240,23 @@ export const coreTokens: SpectreGeneratedTokens = {
   "forms": {
     "default": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "text": "{colors.neutral.900}",
-      "placeholder": "{colors.neutral.500}"
+      "placeholder": "{colors.neutral.600}"
     },
     "hover": {
-      "border": "{colors.info.500}"
+      "border": "{colors.info.600}"
     },
     "focus": {
-      "border": "{colors.info.500}",
-      "ring": "{colors.info.500}"
+      "border": "{colors.info.600}",
+      "ring": "{colors.info.600}"
     },
     "focusVisible": {
-      "border": "{colors.info.500}",
-      "ring": "{colors.info.500}"
+      "border": "{colors.info.600}",
+      "ring": "{colors.info.600}"
     },
     "valid": {
-      "border": "{colors.success.500}",
+      "border": "{colors.success.600}",
       "bg": "{colors.success.50}",
       "text": "{colors.success.700}"
     },
@@ -21768,7 +22341,7 @@ export const coreTokens: SpectreGeneratedTokens = {
         "default": {
           "bg": "{colors.white}",
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.500}"
+          "placeholder": "{colors.neutral.600}"
         }
       },
       "component": {
@@ -21799,7 +22372,7 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "input": {
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.500}"
+          "placeholder": "{colors.neutral.600}"
         },
         "button": {
           "textDefault": "{colors.neutral.900}",
@@ -21837,8 +22410,10 @@ export const coreTokens: SpectreGeneratedTokens = {
           "border": "{colors.neutral.200}",
           "iconDefault": "{colors.info.600}",
           "iconSuccess": "{colors.success.600}",
-          "iconWarning": "{colors.warning.600}",
-          "iconDanger": "{colors.error.600}"
+          "iconWarning": "{colors.warning.700}",
+          "iconDanger": "{colors.error.600}",
+          "bgBrand": "{colors.brand.50}",
+          "iconBrand": "{colors.brand.600}"
         },
         "testimonial": {
           "bg": "{colors.white}",
@@ -22339,20 +22914,20 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "fileInput": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "text": "{colors.neutral.900}",
           "actionBg": "{colors.neutral.100}",
           "actionText": "{colors.neutral.700}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.200}",
           "disabledText": "{colors.neutral.400}",
-          "focusBorder": "{colors.info.500}"
+          "focusBorder": "{colors.info.600}"
         },
         "inputGroup": {
           "addonBg": "{colors.neutral.100}",
           "addonText": "{colors.neutral.600}",
-          "addonBorder": "{colors.neutral.300}",
-          "focusBorder": "{colors.info.500}",
+          "addonBorder": "{colors.neutral.500}",
+          "focusBorder": "{colors.info.600}",
           "disabledBg": "{colors.neutral.50}",
           "disabledText": "{colors.neutral.400}"
         },
@@ -22445,7 +23020,7 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "checkbox": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "checkedBg": "{colors.info.600}",
           "checkedBorder": "{colors.info.600}",
           "text": "{colors.white}",
@@ -22454,7 +23029,7 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "radio": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "checkedBg": "{colors.info.600}",
           "checkedBorder": "{colors.info.600}",
           "text": "{colors.white}",
@@ -22463,12 +23038,12 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "select": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "text": "{colors.neutral.900}",
-          "placeholderText": "{colors.neutral.500}",
+          "placeholderText": "{colors.neutral.600}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.200}",
-          "focusBorder": "{colors.info.500}",
+          "focusBorder": "{colors.info.600}",
           "option": {
             "hoverBg": "{colors.neutral.100}",
             "selectedBg": "{colors.info.50}",
@@ -22481,12 +23056,12 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "textarea": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.500}",
+          "placeholder": "{colors.neutral.600}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.200}",
-          "focusBorder": "{colors.info.500}"
+          "focusBorder": "{colors.info.600}"
         },
         "fieldset": {
           "border": "{colors.neutral.200}",
@@ -22596,7 +23171,8 @@ export const coreTokens: SpectreGeneratedTokens = {
     "dark": {
       "decorative": {
         "gradient": {
-          "action": "linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)"
+          "action": "linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)",
+          "wash": "radial-gradient(ellipse 80% 100% at 50% 0%, {colors.brand.900} 0%, {colors.neutral.900} 100%)"
         }
       },
       "action": {
@@ -22638,7 +23214,34 @@ export const coreTokens: SpectreGeneratedTokens = {
         "default": {
           "bg": "{colors.neutral.700}",
           "text": "{colors.neutral.100}",
-          "placeholder": "{colors.neutral.300}"
+          "placeholder": "{colors.neutral.300}",
+          "border": "{colors.neutral.300}"
+        },
+        "valid": {
+          "border": "{colors.success.400}",
+          "bg": "{colors.success.900}",
+          "text": "{colors.success.200}"
+        },
+        "invalid": {
+          "border": "{colors.error.400}",
+          "bg": "{colors.error.900}",
+          "text": "{colors.error.200}"
+        },
+        "disabled": {
+          "bg": "{colors.neutral.800}",
+          "border": "{colors.neutral.700}",
+          "text": "{colors.neutral.400}"
+        },
+        "hover": {
+          "border": "{colors.info.500}"
+        },
+        "focus": {
+          "border": "{colors.info.500}",
+          "ring": "{colors.info.500}"
+        },
+        "focusVisible": {
+          "border": "{colors.info.500}",
+          "ring": "{colors.info.500}"
         }
       },
       "component": {
@@ -22711,7 +23314,9 @@ export const coreTokens: SpectreGeneratedTokens = {
           "iconDefault": "{colors.info.400}",
           "iconSuccess": "{colors.success.400}",
           "iconWarning": "{colors.warning.400}",
-          "iconDanger": "{colors.error.400}"
+          "iconDanger": "{colors.error.400}",
+          "bgBrand": "{colors.brand.900}",
+          "iconBrand": "{colors.brand.300}"
         },
         "testimonial": {
           "bg": "{colors.neutral.800}",
@@ -23212,19 +23817,23 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "fileInput": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "text": "{colors.neutral.50}",
           "actionBg": "{colors.neutral.700}",
           "actionText": "{colors.neutral.100}",
           "disabledBg": "{colors.neutral.900}",
           "disabledBorder": "{colors.neutral.700}",
           "disabledText": "{colors.neutral.600}",
-          "focusBorder": "{colors.info.400}"
+          "focusBorder": "{colors.info.400}",
+          "borderInvalid": "{colors.error.400}",
+          "bgInvalid": "{colors.error.900}",
+          "borderSuccess": "{colors.success.400}",
+          "bgSuccess": "{colors.success.900}"
         },
         "inputGroup": {
           "addonBg": "{colors.neutral.700}",
           "addonText": "{colors.neutral.300}",
-          "addonBorder": "{colors.neutral.600}",
+          "addonBorder": "{colors.neutral.400}",
           "focusBorder": "{colors.info.400}",
           "disabledBg": "{colors.neutral.900}",
           "disabledText": "{colors.neutral.600}"
@@ -23318,7 +23927,7 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "checkbox": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "checkedBg": "{colors.info.600}",
           "checkedBorder": "{colors.info.600}",
           "text": "{colors.white}",
@@ -23327,7 +23936,7 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "radio": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "checkedBg": "{colors.info.600}",
           "checkedBorder": "{colors.info.600}",
           "text": "{colors.white}",
@@ -23336,9 +23945,9 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "select": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "text": "{colors.neutral.50}",
-          "placeholderText": "{colors.neutral.400}",
+          "placeholderText": "{colors.neutral.300}",
           "disabledBg": "{colors.neutral.900}",
           "disabledBorder": "{colors.neutral.700}",
           "focusBorder": "{colors.info.400}",
@@ -23350,16 +23959,24 @@ export const coreTokens: SpectreGeneratedTokens = {
           },
           "optgroup": {
             "labelText": "{colors.neutral.300}"
-          }
+          },
+          "borderInvalid": "{colors.error.400}",
+          "bgInvalid": "{colors.error.900}",
+          "borderSuccess": "{colors.success.400}",
+          "bgSuccess": "{colors.success.900}"
         },
         "textarea": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "text": "{colors.neutral.50}",
-          "placeholder": "{colors.neutral.400}",
+          "placeholder": "{colors.neutral.300}",
           "disabledBg": "{colors.neutral.900}",
           "disabledBorder": "{colors.neutral.700}",
-          "focusBorder": "{colors.info.400}"
+          "focusBorder": "{colors.info.400}",
+          "borderInvalid": "{colors.error.400}",
+          "bgInvalid": "{colors.error.900}",
+          "borderSuccess": "{colors.success.400}",
+          "bgSuccess": "{colors.success.900}"
         },
         "fieldset": {
           "border": "{colors.neutral.700}",
@@ -23492,7 +24109,8 @@ export const coreTokens: SpectreGeneratedTokens = {
       "decorative": {
         "gradient": {
           "action": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
-          "actionSurface": "linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)"
+          "actionSurface": "linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)",
+          "wash": "radial-gradient(ellipse 80% 100% at 50% 0%, {colors.white} 0%, {colors.white} 100%)"
         }
       },
       "action": {
@@ -23541,7 +24159,8 @@ export const coreTokens: SpectreGeneratedTokens = {
         "default": {
           "bg": "{colors.white}",
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.600}"
+          "placeholder": "{colors.neutral.700}",
+          "border": "{colors.neutral.700}"
         },
         "valid": {
           "border": "{colors.success.700}",
@@ -23552,6 +24171,22 @@ export const coreTokens: SpectreGeneratedTokens = {
           "border": "{colors.error.700}",
           "bg": "{colors.error.50}",
           "text": "{colors.error.800}"
+        },
+        "disabled": {
+          "bg": "{colors.neutral.50}",
+          "border": "{colors.neutral.500}",
+          "text": "{colors.neutral.500}"
+        },
+        "hover": {
+          "border": "{colors.info.700}"
+        },
+        "focus": {
+          "border": "{colors.info.700}",
+          "ring": "{colors.info.700}"
+        },
+        "focusVisible": {
+          "border": "{colors.info.700}",
+          "ring": "{colors.info.700}"
         }
       },
       "component": {
@@ -23582,7 +24217,7 @@ export const coreTokens: SpectreGeneratedTokens = {
         },
         "input": {
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.600}"
+          "placeholder": "{colors.neutral.700}"
         },
         "button": {
           "textDefault": "{colors.neutral.900}",
@@ -23620,8 +24255,10 @@ export const coreTokens: SpectreGeneratedTokens = {
           "border": "{colors.neutral.700}",
           "iconDefault": "{colors.info.700}",
           "iconSuccess": "{colors.success.600}",
-          "iconWarning": "{colors.warning.600}",
-          "iconDanger": "{colors.error.800}"
+          "iconWarning": "{colors.warning.700}",
+          "iconDanger": "{colors.error.800}",
+          "bgBrand": "{colors.brand.50}",
+          "iconBrand": "{colors.brand.800}"
         },
         "testimonial": {
           "bg": "{colors.white}",
@@ -24129,7 +24766,11 @@ export const coreTokens: SpectreGeneratedTokens = {
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.700}",
           "disabledText": "{colors.neutral.400}",
-          "focusBorder": "{colors.info.600}"
+          "focusBorder": "{colors.info.600}",
+          "borderInvalid": "{colors.error.700}",
+          "bgInvalid": "{colors.error.50}",
+          "borderSuccess": "{colors.success.700}",
+          "bgSuccess": "{colors.success.50}"
         },
         "inputGroup": {
           "addonBg": "{colors.neutral.100}",
@@ -24248,7 +24889,7 @@ export const coreTokens: SpectreGeneratedTokens = {
           "bg": "{colors.white}",
           "border": "{colors.neutral.700}",
           "text": "{colors.neutral.900}",
-          "placeholderText": "{colors.neutral.600}",
+          "placeholderText": "{colors.neutral.700}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.700}",
           "focusBorder": "{colors.info.600}",
@@ -24260,16 +24901,24 @@ export const coreTokens: SpectreGeneratedTokens = {
           },
           "optgroup": {
             "labelText": "{colors.neutral.700}"
-          }
+          },
+          "borderInvalid": "{colors.error.700}",
+          "bgInvalid": "{colors.error.50}",
+          "borderSuccess": "{colors.success.700}",
+          "bgSuccess": "{colors.success.50}"
         },
         "textarea": {
           "bg": "{colors.white}",
           "border": "{colors.neutral.700}",
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.600}",
+          "placeholder": "{colors.neutral.700}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.700}",
-          "focusBorder": "{colors.info.600}"
+          "focusBorder": "{colors.info.600}",
+          "borderInvalid": "{colors.error.700}",
+          "bgInvalid": "{colors.error.50}",
+          "borderSuccess": "{colors.success.700}",
+          "bgSuccess": "{colors.success.50}"
         },
         "fieldset": {
           "border": "{colors.neutral.700}",
@@ -25603,7 +26252,8 @@ export const coreTokens: SpectreGeneratedTokens = {
     },
     "gradient": {
       "action": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)",
-      "actionSurface": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)"
+      "actionSurface": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
+      "wash": "radial-gradient(ellipse 80% 100% at 50% 0%, {colors.brand.100} 0%, {colors.brand.50} 50%, {colors.neutral.50} 100%)"
     }
   },
   "font": {

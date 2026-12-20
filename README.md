@@ -296,9 +296,9 @@ consumers get a text-role contract instead of hand-picking a raw
 
 `--sp-form-default-{bg,text,placeholder}` are redeclared in the
 `[data-spectre-theme="dark"]` block from `modes.dark.forms.default.*`, so they
-follow the active mode. Other `forms.*` variables, including
-`--sp-form-default-border`, keep their `:root` value in every mode, except
-that high-contrast mode overrides `forms.valid.*` and `forms.invalid.*`.
+follow the active mode. Every other `--sp-form-*` variable (borders, hover,
+focus, valid, invalid, and disabled) is redeclared in the dark and
+high-contrast blocks too, from `modes.<mode>.forms.*`.
 
 Color modes apply wherever the attribute is set, not only on the root.
 `data-spectre-theme="dark"`, `"high-contrast"`, or `"light"` on any element
@@ -311,10 +311,10 @@ light.
 `modes.highContrast` is a third mode alongside `default` and `dark`. It is
 light-based, and every text pair in it meets WCAG AAA (7:1). Borders and
 dividers are darkened too. Set `data-spectre-theme="high-contrast"` on the
-root, or on a section, to apply it. Buttons and the valid/invalid form
-states don't change between light and dark, but high-contrast mode overrides
-them (`modes.highContrast.buttons` and `.forms.{valid,invalid}`), so those
-also meet 7:1.
+root, or on a section, to apply it. High-contrast mode also overrides buttons
+(`modes.highContrast.buttons`) and valid/invalid form text
+(`modes.highContrast.forms`) to meet 7:1, and field borders and focus rings to
+meet 3:1.
 
 Links change in every mode. `modes.dark.link` lightens `default`, `hover`,
 `active`, `visited`, and the underline colours so they meet 4.5:1 on dark
@@ -452,16 +452,20 @@ layer consumes it. Its CSS variables drop the namespace.
 | `decorative.shimmer.travel` | `--sp-shimmer-travel` | 60% of the cycle spent sweeping, then rest |
 | `decorative.gradient.action` | `--sp-gradient-action` | `action` ramp 500→700 at 135° |
 | `decorative.gradient.actionSurface` | `--sp-gradient-action-surface` | `action` ramp 700→900 at 135° |
+| `decorative.gradient.wash` | `--sp-gradient-wash` | radial glow, `action` ramp 100→50 fading to `surface.page` |
 | `text.onGradient.action` | `--sp-text-on-gradient-action` | white |
 
-Both gradients read the action ramp, so they follow `data-spectre-action`,
+The two action gradients read the action ramp, so they follow `data-spectre-action`,
 and both are mode-aware. `--sp-gradient-action` is for gradient text, rules,
 and fills: dark mode lifts it to 300→500 and high-contrast mode drops it to
 700→900. `--sp-gradient-action-surface` is for backgrounds that carry text.
 High-contrast mode raises its start to 800. Pair it with
 `--sp-text-on-gradient-action`, which reads at every stop for every
 `data-spectre-action` family: at least 4.5:1 in light and dark mode and 7:1
-in high-contrast mode. Ambient effects run on
+in high-contrast mode. `--sp-gradient-wash` is a pale background for heroes
+and section bands. It follows `data-spectre-action` too, starts at 900 in dark
+mode, and is the flat page surface in high-contrast mode. Put only
+`--sp-text-on-page-default` and `--sp-text-on-page-muted` on it. Ambient effects run on
 `--sp-duration-ambient` (7000ms), the one duration meant for decoration
 rather than UI feedback. Under `prefers-reduced-motion` they should stop,
 not just speed up.

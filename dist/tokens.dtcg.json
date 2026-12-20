@@ -106,7 +106,7 @@
         "$type": "color"
       },
       "placeholder": {
-        "$value": "{colors.neutral.500}",
+        "$value": "{colors.neutral.600}",
         "$type": "color"
       }
     },
@@ -270,11 +270,19 @@
         "$type": "color"
       },
       "iconWarning": {
-        "$value": "{colors.warning.600}",
+        "$value": "{colors.warning.700}",
         "$type": "color"
       },
       "iconDanger": {
         "$value": "{colors.error.600}",
+        "$type": "color"
+      },
+      "bgBrand": {
+        "$value": "{colors.brand.50}",
+        "$type": "color"
+      },
+      "iconBrand": {
+        "$value": "{colors.brand.600}",
         "$type": "color"
       }
     },
@@ -1728,7 +1736,7 @@
         "$type": "color"
       },
       "border": {
-        "$value": "{colors.neutral.300}",
+        "$value": "{colors.neutral.500}",
         "$type": "color"
       },
       "text": {
@@ -1756,7 +1764,7 @@
         "$type": "color"
       },
       "focusBorder": {
-        "$value": "{colors.info.500}",
+        "$value": "{colors.info.600}",
         "$type": "color"
       },
       "borderInvalid": {
@@ -1768,7 +1776,7 @@
         "$type": "color"
       },
       "borderSuccess": {
-        "$value": "{colors.success.500}",
+        "$value": "{colors.success.600}",
         "$type": "color"
       },
       "bgSuccess": {
@@ -1786,11 +1794,11 @@
         "$type": "color"
       },
       "addonBorder": {
-        "$value": "{colors.neutral.300}",
+        "$value": "{colors.neutral.500}",
         "$type": "color"
       },
       "focusBorder": {
-        "$value": "{colors.info.500}",
+        "$value": "{colors.info.600}",
         "$type": "color"
       },
       "disabledBg": {
@@ -2018,7 +2026,7 @@
         "$type": "color"
       },
       "border": {
-        "$value": "{colors.neutral.300}",
+        "$value": "{colors.neutral.500}",
         "$type": "color"
       },
       "checkedBg": {
@@ -2048,7 +2056,7 @@
         "$type": "color"
       },
       "border": {
-        "$value": "{colors.neutral.300}",
+        "$value": "{colors.neutral.500}",
         "$type": "color"
       },
       "checkedBg": {
@@ -2078,7 +2086,7 @@
         "$type": "color"
       },
       "border": {
-        "$value": "{colors.neutral.300}",
+        "$value": "{colors.neutral.500}",
         "$type": "color"
       },
       "text": {
@@ -2086,7 +2094,7 @@
         "$type": "color"
       },
       "placeholderText": {
-        "$value": "{colors.neutral.500}",
+        "$value": "{colors.neutral.600}",
         "$type": "color"
       },
       "disabledBg": {
@@ -2098,7 +2106,7 @@
         "$type": "color"
       },
       "focusBorder": {
-        "$value": "{colors.info.500}",
+        "$value": "{colors.info.600}",
         "$type": "color"
       },
       "borderInvalid": {
@@ -2110,7 +2118,7 @@
         "$type": "color"
       },
       "borderSuccess": {
-        "$value": "{colors.success.500}",
+        "$value": "{colors.success.600}",
         "$type": "color"
       },
       "bgSuccess": {
@@ -2148,7 +2156,7 @@
         "$type": "color"
       },
       "border": {
-        "$value": "{colors.neutral.300}",
+        "$value": "{colors.neutral.500}",
         "$type": "color"
       },
       "text": {
@@ -2156,7 +2164,7 @@
         "$type": "color"
       },
       "placeholder": {
-        "$value": "{colors.neutral.500}",
+        "$value": "{colors.neutral.600}",
         "$type": "color"
       },
       "disabledBg": {
@@ -2168,7 +2176,7 @@
         "$type": "color"
       },
       "focusBorder": {
-        "$value": "{colors.info.500}",
+        "$value": "{colors.info.600}",
         "$type": "color"
       },
       "borderInvalid": {
@@ -2180,7 +2188,7 @@
         "$type": "color"
       },
       "borderSuccess": {
-        "$value": "{colors.success.500}",
+        "$value": "{colors.success.600}",
         "$type": "color"
       },
       "bgSuccess": {
@@ -2996,7 +3004,7 @@
         "$type": "color"
       },
       "border": {
-        "$value": "{colors.neutral.300}",
+        "$value": "{colors.neutral.500}",
         "$type": "color"
       },
       "text": {
@@ -3004,39 +3012,39 @@
         "$type": "color"
       },
       "placeholder": {
-        "$value": "{colors.neutral.500}",
+        "$value": "{colors.neutral.600}",
         "$type": "color"
       }
     },
     "hover": {
       "border": {
-        "$value": "{colors.info.500}",
+        "$value": "{colors.info.600}",
         "$type": "color"
       }
     },
     "focus": {
       "border": {
-        "$value": "{colors.info.500}",
+        "$value": "{colors.info.600}",
         "$type": "color"
       },
       "ring": {
-        "$value": "{colors.info.500}",
+        "$value": "{colors.info.600}",
         "$type": "color"
       }
     },
     "focusVisible": {
       "border": {
-        "$value": "{colors.info.500}",
+        "$value": "{colors.info.600}",
         "$type": "color"
       },
       "ring": {
-        "$value": "{colors.info.500}",
+        "$value": "{colors.info.600}",
         "$type": "color"
       }
     },
     "valid": {
       "border": {
-        "$value": "{colors.success.500}",
+        "$value": "{colors.success.600}",
         "$type": "color"
       },
       "bg": {
@@ -3285,7 +3293,7 @@
             "$type": "color"
           },
           "placeholder": {
-            "$value": "{colors.neutral.500}",
+            "$value": "{colors.neutral.600}",
             "$type": "color"
           }
         }
@@ -3379,7 +3387,7 @@
             "$type": "color"
           },
           "placeholder": {
-            "$value": "{colors.neutral.500}",
+            "$value": "{colors.neutral.600}",
             "$type": "color"
           }
         },
@@ -3507,11 +3515,19 @@
             "$type": "color"
           },
           "iconWarning": {
-            "$value": "{colors.warning.600}",
+            "$value": "{colors.warning.700}",
             "$type": "color"
           },
           "iconDanger": {
             "$value": "{colors.error.600}",
+            "$type": "color"
+          },
+          "bgBrand": {
+            "$value": "{colors.brand.50}",
+            "$type": "color"
+          },
+          "iconBrand": {
+            "$value": "{colors.brand.600}",
             "$type": "color"
           }
         },
@@ -4933,7 +4949,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.300}",
+            "$value": "{colors.neutral.500}",
             "$type": "color"
           },
           "text": {
@@ -4961,7 +4977,7 @@
             "$type": "color"
           },
           "focusBorder": {
-            "$value": "{colors.info.500}",
+            "$value": "{colors.info.600}",
             "$type": "color"
           }
         },
@@ -4975,11 +4991,11 @@
             "$type": "color"
           },
           "addonBorder": {
-            "$value": "{colors.neutral.300}",
+            "$value": "{colors.neutral.500}",
             "$type": "color"
           },
           "focusBorder": {
-            "$value": "{colors.info.500}",
+            "$value": "{colors.info.600}",
             "$type": "color"
           },
           "disabledBg": {
@@ -5207,7 +5223,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.300}",
+            "$value": "{colors.neutral.500}",
             "$type": "color"
           },
           "checkedBg": {
@@ -5237,7 +5253,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.300}",
+            "$value": "{colors.neutral.500}",
             "$type": "color"
           },
           "checkedBg": {
@@ -5267,7 +5283,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.300}",
+            "$value": "{colors.neutral.500}",
             "$type": "color"
           },
           "text": {
@@ -5275,7 +5291,7 @@
             "$type": "color"
           },
           "placeholderText": {
-            "$value": "{colors.neutral.500}",
+            "$value": "{colors.neutral.600}",
             "$type": "color"
           },
           "disabledBg": {
@@ -5287,7 +5303,7 @@
             "$type": "color"
           },
           "focusBorder": {
-            "$value": "{colors.info.500}",
+            "$value": "{colors.info.600}",
             "$type": "color"
           },
           "option": {
@@ -5321,7 +5337,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.300}",
+            "$value": "{colors.neutral.500}",
             "$type": "color"
           },
           "text": {
@@ -5329,7 +5345,7 @@
             "$type": "color"
           },
           "placeholder": {
-            "$value": "{colors.neutral.500}",
+            "$value": "{colors.neutral.600}",
             "$type": "color"
           },
           "disabledBg": {
@@ -5341,7 +5357,7 @@
             "$type": "color"
           },
           "focusBorder": {
-            "$value": "{colors.info.500}",
+            "$value": "{colors.info.600}",
             "$type": "color"
           }
         },
@@ -5673,6 +5689,20 @@
             ],
             "$type": "gradient",
             "$description": "action gradient lifted two steps to read on the dark page"
+          },
+          "wash": {
+            "$value": [
+              {
+                "color": "{colors.brand.900}",
+                "position": 0
+              },
+              {
+                "color": "{colors.neutral.900}",
+                "position": 1
+              }
+            ],
+            "$type": "gradient",
+            "$description": "soft action-tinted glow that fades to the dark page"
           }
         }
       },
@@ -5812,6 +5842,78 @@
           },
           "placeholder": {
             "$value": "{colors.neutral.300}",
+            "$type": "color"
+          },
+          "border": {
+            "$value": "{colors.neutral.300}",
+            "$type": "color"
+          }
+        },
+        "valid": {
+          "border": {
+            "$value": "{colors.success.400}",
+            "$type": "color"
+          },
+          "bg": {
+            "$value": "{colors.success.900}",
+            "$type": "color"
+          },
+          "text": {
+            "$value": "{colors.success.200}",
+            "$type": "color"
+          }
+        },
+        "invalid": {
+          "border": {
+            "$value": "{colors.error.400}",
+            "$type": "color"
+          },
+          "bg": {
+            "$value": "{colors.error.900}",
+            "$type": "color"
+          },
+          "text": {
+            "$value": "{colors.error.200}",
+            "$type": "color"
+          }
+        },
+        "disabled": {
+          "bg": {
+            "$value": "{colors.neutral.800}",
+            "$type": "color"
+          },
+          "border": {
+            "$value": "{colors.neutral.700}",
+            "$type": "color"
+          },
+          "text": {
+            "$value": "{colors.neutral.400}",
+            "$type": "color"
+          }
+        },
+        "hover": {
+          "border": {
+            "$value": "{colors.info.500}",
+            "$type": "color"
+          }
+        },
+        "focus": {
+          "border": {
+            "$value": "{colors.info.500}",
+            "$type": "color"
+          },
+          "ring": {
+            "$value": "{colors.info.500}",
+            "$type": "color"
+          }
+        },
+        "focusVisible": {
+          "border": {
+            "$value": "{colors.info.500}",
+            "$type": "color"
+          },
+          "ring": {
+            "$value": "{colors.info.500}",
             "$type": "color"
           }
         }
@@ -6050,6 +6152,14 @@
           },
           "iconDanger": {
             "$value": "{colors.error.400}",
+            "$type": "color"
+          },
+          "bgBrand": {
+            "$value": "{colors.brand.900}",
+            "$type": "color"
+          },
+          "iconBrand": {
+            "$value": "{colors.brand.300}",
             "$type": "color"
           }
         },
@@ -7471,7 +7581,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.400}",
             "$type": "color"
           },
           "text": {
@@ -7501,6 +7611,22 @@
           "focusBorder": {
             "$value": "{colors.info.400}",
             "$type": "color"
+          },
+          "borderInvalid": {
+            "$value": "{colors.error.400}",
+            "$type": "color"
+          },
+          "bgInvalid": {
+            "$value": "{colors.error.900}",
+            "$type": "color"
+          },
+          "borderSuccess": {
+            "$value": "{colors.success.400}",
+            "$type": "color"
+          },
+          "bgSuccess": {
+            "$value": "{colors.success.900}",
+            "$type": "color"
           }
         },
         "inputGroup": {
@@ -7513,7 +7639,7 @@
             "$type": "color"
           },
           "addonBorder": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.400}",
             "$type": "color"
           },
           "focusBorder": {
@@ -7745,7 +7871,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.400}",
             "$type": "color"
           },
           "checkedBg": {
@@ -7775,7 +7901,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.400}",
             "$type": "color"
           },
           "checkedBg": {
@@ -7805,7 +7931,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.400}",
             "$type": "color"
           },
           "text": {
@@ -7813,7 +7939,7 @@
             "$type": "color"
           },
           "placeholderText": {
-            "$value": "{colors.neutral.400}",
+            "$value": "{colors.neutral.300}",
             "$type": "color"
           },
           "disabledBg": {
@@ -7851,6 +7977,22 @@
               "$value": "{colors.neutral.300}",
               "$type": "color"
             }
+          },
+          "borderInvalid": {
+            "$value": "{colors.error.400}",
+            "$type": "color"
+          },
+          "bgInvalid": {
+            "$value": "{colors.error.900}",
+            "$type": "color"
+          },
+          "borderSuccess": {
+            "$value": "{colors.success.400}",
+            "$type": "color"
+          },
+          "bgSuccess": {
+            "$value": "{colors.success.900}",
+            "$type": "color"
           }
         },
         "textarea": {
@@ -7859,7 +8001,7 @@
             "$type": "color"
           },
           "border": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.400}",
             "$type": "color"
           },
           "text": {
@@ -7867,7 +8009,7 @@
             "$type": "color"
           },
           "placeholder": {
-            "$value": "{colors.neutral.400}",
+            "$value": "{colors.neutral.300}",
             "$type": "color"
           },
           "disabledBg": {
@@ -7880,6 +8022,22 @@
           },
           "focusBorder": {
             "$value": "{colors.info.400}",
+            "$type": "color"
+          },
+          "borderInvalid": {
+            "$value": "{colors.error.400}",
+            "$type": "color"
+          },
+          "bgInvalid": {
+            "$value": "{colors.error.900}",
+            "$type": "color"
+          },
+          "borderSuccess": {
+            "$value": "{colors.success.400}",
+            "$type": "color"
+          },
+          "bgSuccess": {
+            "$value": "{colors.success.900}",
             "$type": "color"
           }
         },
@@ -8302,6 +8460,20 @@
             ],
             "$type": "gradient",
             "$description": "action surface gradient dropped a step so text.onGradient.action holds 7:1 in high-contrast mode"
+          },
+          "wash": {
+            "$value": [
+              {
+                "color": "{colors.white}",
+                "position": 0
+              },
+              {
+                "color": "{colors.white}",
+                "position": 1
+              }
+            ],
+            "$type": "gradient",
+            "$description": "flat page surface: high-contrast mode drops the tint so every text.onPage role keeps its contrast"
           }
         }
       },
@@ -8462,7 +8634,11 @@
             "$type": "color"
           },
           "placeholder": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.700}",
+            "$type": "color"
+          },
+          "border": {
+            "$value": "{colors.neutral.700}",
             "$type": "color"
           }
         },
@@ -8491,6 +8667,46 @@
           },
           "text": {
             "$value": "{colors.error.800}",
+            "$type": "color"
+          }
+        },
+        "disabled": {
+          "bg": {
+            "$value": "{colors.neutral.50}",
+            "$type": "color"
+          },
+          "border": {
+            "$value": "{colors.neutral.500}",
+            "$type": "color"
+          },
+          "text": {
+            "$value": "{colors.neutral.500}",
+            "$type": "color"
+          }
+        },
+        "hover": {
+          "border": {
+            "$value": "{colors.info.700}",
+            "$type": "color"
+          }
+        },
+        "focus": {
+          "border": {
+            "$value": "{colors.info.700}",
+            "$type": "color"
+          },
+          "ring": {
+            "$value": "{colors.info.700}",
+            "$type": "color"
+          }
+        },
+        "focusVisible": {
+          "border": {
+            "$value": "{colors.info.700}",
+            "$type": "color"
+          },
+          "ring": {
+            "$value": "{colors.info.700}",
             "$type": "color"
           }
         }
@@ -8584,7 +8800,7 @@
             "$type": "color"
           },
           "placeholder": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.700}",
             "$type": "color"
           }
         },
@@ -8712,11 +8928,19 @@
             "$type": "color"
           },
           "iconWarning": {
-            "$value": "{colors.warning.600}",
+            "$value": "{colors.warning.700}",
             "$type": "color"
           },
           "iconDanger": {
             "$value": "{colors.error.800}",
+            "$type": "color"
+          },
+          "bgBrand": {
+            "$value": "{colors.brand.50}",
+            "$type": "color"
+          },
+          "iconBrand": {
+            "$value": "{colors.brand.800}",
             "$type": "color"
           }
         },
@@ -10168,6 +10392,22 @@
           "focusBorder": {
             "$value": "{colors.info.600}",
             "$type": "color"
+          },
+          "borderInvalid": {
+            "$value": "{colors.error.700}",
+            "$type": "color"
+          },
+          "bgInvalid": {
+            "$value": "{colors.error.50}",
+            "$type": "color"
+          },
+          "borderSuccess": {
+            "$value": "{colors.success.700}",
+            "$type": "color"
+          },
+          "bgSuccess": {
+            "$value": "{colors.success.50}",
+            "$type": "color"
           }
         },
         "inputGroup": {
@@ -10480,7 +10720,7 @@
             "$type": "color"
           },
           "placeholderText": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.700}",
             "$type": "color"
           },
           "disabledBg": {
@@ -10518,6 +10758,22 @@
               "$value": "{colors.neutral.700}",
               "$type": "color"
             }
+          },
+          "borderInvalid": {
+            "$value": "{colors.error.700}",
+            "$type": "color"
+          },
+          "bgInvalid": {
+            "$value": "{colors.error.50}",
+            "$type": "color"
+          },
+          "borderSuccess": {
+            "$value": "{colors.success.700}",
+            "$type": "color"
+          },
+          "bgSuccess": {
+            "$value": "{colors.success.50}",
+            "$type": "color"
           }
         },
         "textarea": {
@@ -10534,7 +10790,7 @@
             "$type": "color"
           },
           "placeholder": {
-            "$value": "{colors.neutral.600}",
+            "$value": "{colors.neutral.700}",
             "$type": "color"
           },
           "disabledBg": {
@@ -10547,6 +10803,22 @@
           },
           "focusBorder": {
             "$value": "{colors.info.600}",
+            "$type": "color"
+          },
+          "borderInvalid": {
+            "$value": "{colors.error.700}",
+            "$type": "color"
+          },
+          "bgInvalid": {
+            "$value": "{colors.error.50}",
+            "$type": "color"
+          },
+          "borderSuccess": {
+            "$value": "{colors.success.700}",
+            "$type": "color"
+          },
+          "bgSuccess": {
+            "$value": "{colors.success.50}",
             "$type": "color"
           }
         },
@@ -14992,6 +15264,24 @@
         ],
         "$type": "gradient",
         "$description": "action gradient for backgrounds that carry text; dark enough that text.onGradient.action reads at every stop for every data-spectre-action family"
+      },
+      "wash": {
+        "$value": [
+          {
+            "color": "{colors.brand.100}",
+            "position": 0
+          },
+          {
+            "color": "{colors.brand.50}",
+            "position": 0.5
+          },
+          {
+            "color": "{colors.neutral.50}",
+            "position": 1
+          }
+        ],
+        "$type": "gradient",
+        "$description": "soft action-tinted glow that fades to surface.page, for hero and section-band backgrounds; carries text.onPage.default and text.onPage.muted"
       }
     }
   },

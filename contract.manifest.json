@@ -88,6 +88,8 @@
         "component.iconBox.iconSuccess",
         "component.iconBox.iconWarning",
         "component.iconBox.iconDanger",
+        "component.iconBox.bgBrand",
+        "component.iconBox.iconBrand",
         "component.nav.bg",
         "component.nav.text",
         "component.nav.link",
@@ -278,6 +280,7 @@
         "decorative.fade.corner.clear",
         "decorative.shimmer.travel",
         "decorative.gradient.action",
+        "decorative.gradient.wash",
         "modes.dark.decorative.gradient.action"
       ],
       "requiredStringPaths": [

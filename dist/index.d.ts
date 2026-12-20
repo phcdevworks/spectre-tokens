@@ -82,6 +82,8 @@ interface SpectreGeneratedTokens {
             iconSuccess: string;
             iconWarning: string;
             iconDanger: string;
+            bgBrand: string;
+            iconBrand: string;
         };
         testimonial: {
             bg: string;
@@ -1171,6 +1173,8 @@ interface SpectreGeneratedTokens {
                     iconSuccess: string;
                     iconWarning: string;
                     iconDanger: string;
+                    bgBrand: string;
+                    iconBrand: string;
                 };
                 testimonial: {
                     bg: string;
@@ -1929,6 +1933,7 @@ interface SpectreGeneratedTokens {
             decorative: {
                 gradient: {
                     action: string;
+                    wash: string;
                 };
             };
             action: {
@@ -1971,6 +1976,33 @@ interface SpectreGeneratedTokens {
                     bg: string;
                     text: string;
                     placeholder: string;
+                    border: string;
+                };
+                valid: {
+                    border: string;
+                    bg: string;
+                    text: string;
+                };
+                invalid: {
+                    border: string;
+                    bg: string;
+                    text: string;
+                };
+                disabled: {
+                    bg: string;
+                    border: string;
+                    text: string;
+                };
+                hover: {
+                    border: string;
+                };
+                focus: {
+                    border: string;
+                    ring: string;
+                };
+                focusVisible: {
+                    border: string;
+                    ring: string;
                 };
             };
             component: {
@@ -2044,6 +2076,8 @@ interface SpectreGeneratedTokens {
                     iconSuccess: string;
                     iconWarning: string;
                     iconDanger: string;
+                    bgBrand: string;
+                    iconBrand: string;
                 };
                 testimonial: {
                     bg: string;
@@ -2552,6 +2586,10 @@ interface SpectreGeneratedTokens {
                     disabledBorder: string;
                     disabledText: string;
                     focusBorder: string;
+                    borderInvalid: string;
+                    bgInvalid: string;
+                    borderSuccess: string;
+                    bgSuccess: string;
                 };
                 inputGroup: {
                     addonBg: string;
@@ -2683,6 +2721,10 @@ interface SpectreGeneratedTokens {
                     optgroup: {
                         labelText: string;
                     };
+                    borderInvalid: string;
+                    bgInvalid: string;
+                    borderSuccess: string;
+                    bgSuccess: string;
                 };
                 textarea: {
                     bg: string;
@@ -2692,6 +2734,10 @@ interface SpectreGeneratedTokens {
                     disabledBg: string;
                     disabledBorder: string;
                     focusBorder: string;
+                    borderInvalid: string;
+                    bgInvalid: string;
+                    borderSuccess: string;
+                    bgSuccess: string;
                 };
                 fieldset: {
                     border: string;
@@ -2825,6 +2871,7 @@ interface SpectreGeneratedTokens {
                 gradient: {
                     action: string;
                     actionSurface: string;
+                    wash: string;
                 };
             };
             action: {
@@ -2874,6 +2921,7 @@ interface SpectreGeneratedTokens {
                     bg: string;
                     text: string;
                     placeholder: string;
+                    border: string;
                 };
                 valid: {
                     border: string;
@@ -2884,6 +2932,22 @@ interface SpectreGeneratedTokens {
                     border: string;
                     bg: string;
                     text: string;
+                };
+                disabled: {
+                    bg: string;
+                    border: string;
+                    text: string;
+                };
+                hover: {
+                    border: string;
+                };
+                focus: {
+                    border: string;
+                    ring: string;
+                };
+                focusVisible: {
+                    border: string;
+                    ring: string;
                 };
             };
             component: {
@@ -2954,6 +3018,8 @@ interface SpectreGeneratedTokens {
                     iconSuccess: string;
                     iconWarning: string;
                     iconDanger: string;
+                    bgBrand: string;
+                    iconBrand: string;
                 };
                 testimonial: {
                     bg: string;
@@ -3462,6 +3528,10 @@ interface SpectreGeneratedTokens {
                     disabledBorder: string;
                     disabledText: string;
                     focusBorder: string;
+                    borderInvalid: string;
+                    bgInvalid: string;
+                    borderSuccess: string;
+                    bgSuccess: string;
                 };
                 inputGroup: {
                     addonBg: string;
@@ -3593,6 +3663,10 @@ interface SpectreGeneratedTokens {
                     optgroup: {
                         labelText: string;
                     };
+                    borderInvalid: string;
+                    bgInvalid: string;
+                    borderSuccess: string;
+                    bgSuccess: string;
                 };
                 textarea: {
                     bg: string;
@@ -3602,6 +3676,10 @@ interface SpectreGeneratedTokens {
                     disabledBg: string;
                     disabledBorder: string;
                     focusBorder: string;
+                    borderInvalid: string;
+                    bgInvalid: string;
+                    borderSuccess: string;
+                    bgSuccess: string;
                 };
                 fieldset: {
                     border: string;
@@ -4936,6 +5014,7 @@ interface SpectreGeneratedTokens {
         gradient: {
             action: string;
             actionSurface: string;
+            wash: string;
         };
     };
     font: {
@@ -5354,6 +5433,8 @@ interface ComponentIconBoxTokens<Value = string> {
     iconSuccess: Value;
     iconWarning: Value;
     iconDanger: Value;
+    bgBrand: Value;
+    iconBrand: Value;
 }
 interface ComponentTestimonialTokens<Value = string> {
     bg: Value;
@@ -5576,9 +5657,14 @@ interface SpectreModeTokens {
             bg: SemanticTokenValue;
             text: SemanticTokenValue;
             placeholder: SemanticTokenValue;
+            border?: SemanticTokenValue;
         };
+        hover?: Record<string, SemanticTokenValue>;
+        focus?: Record<string, SemanticTokenValue>;
+        focusVisible?: Record<string, SemanticTokenValue>;
         valid?: Record<string, SemanticTokenValue>;
         invalid?: Record<string, SemanticTokenValue>;
+        disabled?: Record<string, SemanticTokenValue>;
     };
     component: ComponentTokens<SemanticTokenValue>;
     action?: Record<string, SemanticTokenValue>;

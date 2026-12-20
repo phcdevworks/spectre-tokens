@@ -34,7 +34,7 @@ var coreTokens = {
     },
     "input": {
       "text": "{colors.neutral.900}",
-      "placeholder": "{colors.neutral.500}"
+      "placeholder": "{colors.neutral.600}"
     },
     "button": {
       "textDefault": "{colors.neutral.900}",
@@ -81,8 +81,10 @@ var coreTokens = {
       "border": "{colors.neutral.200}",
       "iconDefault": "{colors.info.600}",
       "iconSuccess": "{colors.success.600}",
-      "iconWarning": "{colors.warning.600}",
-      "iconDanger": "{colors.error.600}"
+      "iconWarning": "{colors.warning.700}",
+      "iconDanger": "{colors.error.600}",
+      "bgBrand": "{colors.brand.50}",
+      "iconBrand": "{colors.brand.600}"
     },
     "testimonial": {
       "bg": "{colors.white}",
@@ -591,24 +593,24 @@ var coreTokens = {
     },
     "fileInput": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "text": "{colors.neutral.900}",
       "actionBg": "{colors.neutral.100}",
       "actionText": "{colors.neutral.700}",
       "disabledBg": "{colors.neutral.50}",
       "disabledBorder": "{colors.neutral.200}",
       "disabledText": "{colors.neutral.400}",
-      "focusBorder": "{colors.info.500}",
+      "focusBorder": "{colors.info.600}",
       "borderInvalid": "{colors.error.500}",
       "bgInvalid": "{colors.error.50}",
-      "borderSuccess": "{colors.success.500}",
+      "borderSuccess": "{colors.success.600}",
       "bgSuccess": "{colors.success.50}"
     },
     "inputGroup": {
       "addonBg": "{colors.neutral.100}",
       "addonText": "{colors.neutral.600}",
-      "addonBorder": "{colors.neutral.300}",
-      "focusBorder": "{colors.info.500}",
+      "addonBorder": "{colors.neutral.500}",
+      "focusBorder": "{colors.info.600}",
       "disabledBg": "{colors.neutral.50}",
       "disabledText": "{colors.neutral.400}"
     },
@@ -701,7 +703,7 @@ var coreTokens = {
     },
     "checkbox": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "checkedBg": "{colors.info.600}",
       "checkedBorder": "{colors.info.600}",
       "text": "{colors.white}",
@@ -710,7 +712,7 @@ var coreTokens = {
     },
     "radio": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "checkedBg": "{colors.info.600}",
       "checkedBorder": "{colors.info.600}",
       "text": "{colors.white}",
@@ -719,15 +721,15 @@ var coreTokens = {
     },
     "select": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "text": "{colors.neutral.900}",
-      "placeholderText": "{colors.neutral.500}",
+      "placeholderText": "{colors.neutral.600}",
       "disabledBg": "{colors.neutral.50}",
       "disabledBorder": "{colors.neutral.200}",
-      "focusBorder": "{colors.info.500}",
+      "focusBorder": "{colors.info.600}",
       "borderInvalid": "{colors.error.500}",
       "bgInvalid": "{colors.error.50}",
-      "borderSuccess": "{colors.success.500}",
+      "borderSuccess": "{colors.success.600}",
       "bgSuccess": "{colors.success.50}",
       "option": {
         "hoverBg": "{colors.neutral.100}",
@@ -741,15 +743,15 @@ var coreTokens = {
     },
     "textarea": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "text": "{colors.neutral.900}",
-      "placeholder": "{colors.neutral.500}",
+      "placeholder": "{colors.neutral.600}",
       "disabledBg": "{colors.neutral.50}",
       "disabledBorder": "{colors.neutral.200}",
-      "focusBorder": "{colors.info.500}",
+      "focusBorder": "{colors.info.600}",
       "borderInvalid": "{colors.error.500}",
       "bgInvalid": "{colors.error.50}",
-      "borderSuccess": "{colors.success.500}",
+      "borderSuccess": "{colors.success.600}",
       "bgSuccess": "{colors.success.50}"
     },
     "fieldset": {
@@ -1000,23 +1002,23 @@ var coreTokens = {
   "forms": {
     "default": {
       "bg": "{colors.white}",
-      "border": "{colors.neutral.300}",
+      "border": "{colors.neutral.500}",
       "text": "{colors.neutral.900}",
-      "placeholder": "{colors.neutral.500}"
+      "placeholder": "{colors.neutral.600}"
     },
     "hover": {
-      "border": "{colors.info.500}"
+      "border": "{colors.info.600}"
     },
     "focus": {
-      "border": "{colors.info.500}",
-      "ring": "{colors.info.500}"
+      "border": "{colors.info.600}",
+      "ring": "{colors.info.600}"
     },
     "focusVisible": {
-      "border": "{colors.info.500}",
-      "ring": "{colors.info.500}"
+      "border": "{colors.info.600}",
+      "ring": "{colors.info.600}"
     },
     "valid": {
-      "border": "{colors.success.500}",
+      "border": "{colors.success.600}",
       "bg": "{colors.success.50}",
       "text": "{colors.success.700}"
     },
@@ -1101,7 +1103,7 @@ var coreTokens = {
         "default": {
           "bg": "{colors.white}",
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.500}"
+          "placeholder": "{colors.neutral.600}"
         }
       },
       "component": {
@@ -1132,7 +1134,7 @@ var coreTokens = {
         },
         "input": {
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.500}"
+          "placeholder": "{colors.neutral.600}"
         },
         "button": {
           "textDefault": "{colors.neutral.900}",
@@ -1170,8 +1172,10 @@ var coreTokens = {
           "border": "{colors.neutral.200}",
           "iconDefault": "{colors.info.600}",
           "iconSuccess": "{colors.success.600}",
-          "iconWarning": "{colors.warning.600}",
-          "iconDanger": "{colors.error.600}"
+          "iconWarning": "{colors.warning.700}",
+          "iconDanger": "{colors.error.600}",
+          "bgBrand": "{colors.brand.50}",
+          "iconBrand": "{colors.brand.600}"
         },
         "testimonial": {
           "bg": "{colors.white}",
@@ -1672,20 +1676,20 @@ var coreTokens = {
         },
         "fileInput": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "text": "{colors.neutral.900}",
           "actionBg": "{colors.neutral.100}",
           "actionText": "{colors.neutral.700}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.200}",
           "disabledText": "{colors.neutral.400}",
-          "focusBorder": "{colors.info.500}"
+          "focusBorder": "{colors.info.600}"
         },
         "inputGroup": {
           "addonBg": "{colors.neutral.100}",
           "addonText": "{colors.neutral.600}",
-          "addonBorder": "{colors.neutral.300}",
-          "focusBorder": "{colors.info.500}",
+          "addonBorder": "{colors.neutral.500}",
+          "focusBorder": "{colors.info.600}",
           "disabledBg": "{colors.neutral.50}",
           "disabledText": "{colors.neutral.400}"
         },
@@ -1778,7 +1782,7 @@ var coreTokens = {
         },
         "checkbox": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "checkedBg": "{colors.info.600}",
           "checkedBorder": "{colors.info.600}",
           "text": "{colors.white}",
@@ -1787,7 +1791,7 @@ var coreTokens = {
         },
         "radio": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "checkedBg": "{colors.info.600}",
           "checkedBorder": "{colors.info.600}",
           "text": "{colors.white}",
@@ -1796,12 +1800,12 @@ var coreTokens = {
         },
         "select": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "text": "{colors.neutral.900}",
-          "placeholderText": "{colors.neutral.500}",
+          "placeholderText": "{colors.neutral.600}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.200}",
-          "focusBorder": "{colors.info.500}",
+          "focusBorder": "{colors.info.600}",
           "option": {
             "hoverBg": "{colors.neutral.100}",
             "selectedBg": "{colors.info.50}",
@@ -1814,12 +1818,12 @@ var coreTokens = {
         },
         "textarea": {
           "bg": "{colors.white}",
-          "border": "{colors.neutral.300}",
+          "border": "{colors.neutral.500}",
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.500}",
+          "placeholder": "{colors.neutral.600}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.200}",
-          "focusBorder": "{colors.info.500}"
+          "focusBorder": "{colors.info.600}"
         },
         "fieldset": {
           "border": "{colors.neutral.200}",
@@ -1929,7 +1933,8 @@ var coreTokens = {
     "dark": {
       "decorative": {
         "gradient": {
-          "action": "linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)"
+          "action": "linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)",
+          "wash": "radial-gradient(ellipse 80% 100% at 50% 0%, {colors.brand.900} 0%, {colors.neutral.900} 100%)"
         }
       },
       "action": {
@@ -1971,7 +1976,34 @@ var coreTokens = {
         "default": {
           "bg": "{colors.neutral.700}",
           "text": "{colors.neutral.100}",
-          "placeholder": "{colors.neutral.300}"
+          "placeholder": "{colors.neutral.300}",
+          "border": "{colors.neutral.300}"
+        },
+        "valid": {
+          "border": "{colors.success.400}",
+          "bg": "{colors.success.900}",
+          "text": "{colors.success.200}"
+        },
+        "invalid": {
+          "border": "{colors.error.400}",
+          "bg": "{colors.error.900}",
+          "text": "{colors.error.200}"
+        },
+        "disabled": {
+          "bg": "{colors.neutral.800}",
+          "border": "{colors.neutral.700}",
+          "text": "{colors.neutral.400}"
+        },
+        "hover": {
+          "border": "{colors.info.500}"
+        },
+        "focus": {
+          "border": "{colors.info.500}",
+          "ring": "{colors.info.500}"
+        },
+        "focusVisible": {
+          "border": "{colors.info.500}",
+          "ring": "{colors.info.500}"
         }
       },
       "component": {
@@ -2044,7 +2076,9 @@ var coreTokens = {
           "iconDefault": "{colors.info.400}",
           "iconSuccess": "{colors.success.400}",
           "iconWarning": "{colors.warning.400}",
-          "iconDanger": "{colors.error.400}"
+          "iconDanger": "{colors.error.400}",
+          "bgBrand": "{colors.brand.900}",
+          "iconBrand": "{colors.brand.300}"
         },
         "testimonial": {
           "bg": "{colors.neutral.800}",
@@ -2545,19 +2579,23 @@ var coreTokens = {
         },
         "fileInput": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "text": "{colors.neutral.50}",
           "actionBg": "{colors.neutral.700}",
           "actionText": "{colors.neutral.100}",
           "disabledBg": "{colors.neutral.900}",
           "disabledBorder": "{colors.neutral.700}",
           "disabledText": "{colors.neutral.600}",
-          "focusBorder": "{colors.info.400}"
+          "focusBorder": "{colors.info.400}",
+          "borderInvalid": "{colors.error.400}",
+          "bgInvalid": "{colors.error.900}",
+          "borderSuccess": "{colors.success.400}",
+          "bgSuccess": "{colors.success.900}"
         },
         "inputGroup": {
           "addonBg": "{colors.neutral.700}",
           "addonText": "{colors.neutral.300}",
-          "addonBorder": "{colors.neutral.600}",
+          "addonBorder": "{colors.neutral.400}",
           "focusBorder": "{colors.info.400}",
           "disabledBg": "{colors.neutral.900}",
           "disabledText": "{colors.neutral.600}"
@@ -2651,7 +2689,7 @@ var coreTokens = {
         },
         "checkbox": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "checkedBg": "{colors.info.600}",
           "checkedBorder": "{colors.info.600}",
           "text": "{colors.white}",
@@ -2660,7 +2698,7 @@ var coreTokens = {
         },
         "radio": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "checkedBg": "{colors.info.600}",
           "checkedBorder": "{colors.info.600}",
           "text": "{colors.white}",
@@ -2669,9 +2707,9 @@ var coreTokens = {
         },
         "select": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "text": "{colors.neutral.50}",
-          "placeholderText": "{colors.neutral.400}",
+          "placeholderText": "{colors.neutral.300}",
           "disabledBg": "{colors.neutral.900}",
           "disabledBorder": "{colors.neutral.700}",
           "focusBorder": "{colors.info.400}",
@@ -2683,16 +2721,24 @@ var coreTokens = {
           },
           "optgroup": {
             "labelText": "{colors.neutral.300}"
-          }
+          },
+          "borderInvalid": "{colors.error.400}",
+          "bgInvalid": "{colors.error.900}",
+          "borderSuccess": "{colors.success.400}",
+          "bgSuccess": "{colors.success.900}"
         },
         "textarea": {
           "bg": "{colors.neutral.800}",
-          "border": "{colors.neutral.600}",
+          "border": "{colors.neutral.400}",
           "text": "{colors.neutral.50}",
-          "placeholder": "{colors.neutral.400}",
+          "placeholder": "{colors.neutral.300}",
           "disabledBg": "{colors.neutral.900}",
           "disabledBorder": "{colors.neutral.700}",
-          "focusBorder": "{colors.info.400}"
+          "focusBorder": "{colors.info.400}",
+          "borderInvalid": "{colors.error.400}",
+          "bgInvalid": "{colors.error.900}",
+          "borderSuccess": "{colors.success.400}",
+          "bgSuccess": "{colors.success.900}"
         },
         "fieldset": {
           "border": "{colors.neutral.700}",
@@ -2825,7 +2871,8 @@ var coreTokens = {
       "decorative": {
         "gradient": {
           "action": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
-          "actionSurface": "linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)"
+          "actionSurface": "linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)",
+          "wash": "radial-gradient(ellipse 80% 100% at 50% 0%, {colors.white} 0%, {colors.white} 100%)"
         }
       },
       "action": {
@@ -2874,7 +2921,8 @@ var coreTokens = {
         "default": {
           "bg": "{colors.white}",
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.600}"
+          "placeholder": "{colors.neutral.700}",
+          "border": "{colors.neutral.700}"
         },
         "valid": {
           "border": "{colors.success.700}",
@@ -2885,6 +2933,22 @@ var coreTokens = {
           "border": "{colors.error.700}",
           "bg": "{colors.error.50}",
           "text": "{colors.error.800}"
+        },
+        "disabled": {
+          "bg": "{colors.neutral.50}",
+          "border": "{colors.neutral.500}",
+          "text": "{colors.neutral.500}"
+        },
+        "hover": {
+          "border": "{colors.info.700}"
+        },
+        "focus": {
+          "border": "{colors.info.700}",
+          "ring": "{colors.info.700}"
+        },
+        "focusVisible": {
+          "border": "{colors.info.700}",
+          "ring": "{colors.info.700}"
         }
       },
       "component": {
@@ -2915,7 +2979,7 @@ var coreTokens = {
         },
         "input": {
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.600}"
+          "placeholder": "{colors.neutral.700}"
         },
         "button": {
           "textDefault": "{colors.neutral.900}",
@@ -2953,8 +3017,10 @@ var coreTokens = {
           "border": "{colors.neutral.700}",
           "iconDefault": "{colors.info.700}",
           "iconSuccess": "{colors.success.600}",
-          "iconWarning": "{colors.warning.600}",
-          "iconDanger": "{colors.error.800}"
+          "iconWarning": "{colors.warning.700}",
+          "iconDanger": "{colors.error.800}",
+          "bgBrand": "{colors.brand.50}",
+          "iconBrand": "{colors.brand.800}"
         },
         "testimonial": {
           "bg": "{colors.white}",
@@ -3462,7 +3528,11 @@ var coreTokens = {
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.700}",
           "disabledText": "{colors.neutral.400}",
-          "focusBorder": "{colors.info.600}"
+          "focusBorder": "{colors.info.600}",
+          "borderInvalid": "{colors.error.700}",
+          "bgInvalid": "{colors.error.50}",
+          "borderSuccess": "{colors.success.700}",
+          "bgSuccess": "{colors.success.50}"
         },
         "inputGroup": {
           "addonBg": "{colors.neutral.100}",
@@ -3581,7 +3651,7 @@ var coreTokens = {
           "bg": "{colors.white}",
           "border": "{colors.neutral.700}",
           "text": "{colors.neutral.900}",
-          "placeholderText": "{colors.neutral.600}",
+          "placeholderText": "{colors.neutral.700}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.700}",
           "focusBorder": "{colors.info.600}",
@@ -3593,16 +3663,24 @@ var coreTokens = {
           },
           "optgroup": {
             "labelText": "{colors.neutral.700}"
-          }
+          },
+          "borderInvalid": "{colors.error.700}",
+          "bgInvalid": "{colors.error.50}",
+          "borderSuccess": "{colors.success.700}",
+          "bgSuccess": "{colors.success.50}"
         },
         "textarea": {
           "bg": "{colors.white}",
           "border": "{colors.neutral.700}",
           "text": "{colors.neutral.900}",
-          "placeholder": "{colors.neutral.600}",
+          "placeholder": "{colors.neutral.700}",
           "disabledBg": "{colors.neutral.50}",
           "disabledBorder": "{colors.neutral.700}",
-          "focusBorder": "{colors.info.600}"
+          "focusBorder": "{colors.info.600}",
+          "borderInvalid": "{colors.error.700}",
+          "bgInvalid": "{colors.error.50}",
+          "borderSuccess": "{colors.success.700}",
+          "bgSuccess": "{colors.success.50}"
         },
         "fieldset": {
           "border": "{colors.neutral.700}",
@@ -4936,7 +5014,8 @@ var coreTokens = {
     },
     "gradient": {
       "action": "linear-gradient(135deg, {colors.brand.500} 0%, {colors.brand.700} 100%)",
-      "actionSurface": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)"
+      "actionSurface": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
+      "wash": "radial-gradient(ellipse 80% 100% at 50% 0%, {colors.brand.100} 0%, {colors.brand.50} 50%, {colors.neutral.50} 100%)"
     }
   },
   "font": {
@@ -5745,7 +5824,7 @@ var generateCssVariables = (tokens2, options = {}) => {
   );
   walkSemanticGroup(
     "forms",
-    (path) => ["form", ...path.map(kebabPathSegment)],
+    (path) => ["form", ...path],
     void 0
   );
   const darkLink = getPath(darkMode, ["link"]);

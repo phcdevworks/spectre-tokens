@@ -103,6 +103,54 @@ if (process.argv[1] !== undefined && fileURLToPath(import.meta.url) === process.
 
   checkTokensRecursively(tokens, '');
 
+  // gradient values have no single colour to pair, so the wash is checked stop
+  // by stop against the page text it carries, and must end on the page surface
+  function checkWash(mode: string, node: Record<string, unknown>, source: SpectreSourceTokens) {
+    type Leaf = { value: string };
+    type Gradients = { gradient?: { wash?: Leaf } };
+    const path = `modes.${mode}.decorative.gradient.wash`;
+    const wash =
+      (node.decorative as Gradients | undefined)?.gradient?.wash ??
+      (tokens as unknown as { decorative: { gradient: { wash: Leaf } } }).decorative.gradient.wash;
+    const stops = wash.value.match(/\{[^}]+\}/g) ?? [];
+    const onPage = (node.text as { onPage: Record<string, Leaf> }).onPage;
+    const page = (node.surface as { page: Leaf }).page.value;
+    if (stops[stops.length - 1] !== page) failures.push(`${path} must end on surface.page (${page})`);
+    for (const stop of stops) {
+      for (const role of ['default', 'muted']) {
+        const contrast = computeContrast(resolveToken(stop, source), resolveToken(onPage[role]!.value, source));
+        const required = requiredContrast(path);
+        if (contrast < required) {
+          failures.push(`${path} stop ${stop} vs text.onPage.${role}: ${contrast.toFixed(2)}:1 (need ${required}:1)`);
+        }
+      }
+    }
+  }
+
+  // a field in a valid/invalid state still shows the default text or
+  // placeholder, which the state fill's own pair (its message text) does not
+  // cover; the locked state borders carry no pair metadata either
+  type FormStates = Record<string, Record<string, { value: string }>>;
+  const rootForms = tokens.forms as unknown as FormStates;
+  Object.entries(tokens.modes as unknown as Record<string, { forms: FormStates }>).forEach(([mode, { forms }]) => {
+    const valueAt = (state: string, prop: string) => (forms[state]?.[prop] ?? rootForms[state]![prop]!).value;
+    for (const state of ['valid', 'invalid']) {
+      const path = `modes.${mode}.forms.${state}.bg`;
+      const fill = resolveToken(valueAt(state, 'bg'), tokens);
+      const pairs: Array<[string, string, number]> = [
+        ['default', 'text', requiredContrast(path)],
+        ['default', 'placeholder', requiredContrast(path)],
+        [state, 'border', 3]
+      ];
+      for (const [pairState, prop, required] of pairs) {
+        const contrast = computeContrast(fill, resolveToken(valueAt(pairState, prop), tokens));
+        if (contrast < required) {
+          failures.push(`${path} vs forms.${pairState}.${prop}: ${contrast.toFixed(2)}:1 (need ${required}:1)`);
+        }
+      }
+    }
+  });
+
   // every family a theme can pick with data-spectre-action must hold the same
   // pairs the brand default does, so re-run the action roles and the
   // on-gradient text with brand swapped
@@ -124,6 +172,7 @@ if (process.argv[1] !== undefined && fileURLToPath(import.meta.url) === process.
         checkTokensRecursively({ text: { onGradient: modeText.onGradient } }, `modes.${mode}`, swapped);
       }
     });
+    Object.entries(modes).forEach(([mode, node]) => checkWash(mode, node, swapped));
     failures.slice(before).forEach((failure, index) => {
       failures[before + index] = `[data-spectre-action="${family}"] ${failure}`;
     });

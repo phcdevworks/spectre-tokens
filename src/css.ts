@@ -631,11 +631,12 @@ export const generateCssVariables = (tokens: SpectreTokens, options: CssVariable
   )
 
   // only the mode-aware subset of `forms` lives under `modes.*.forms`
-  // (default.* in every mode, valid/invalid in highContrast only); the rest
-  // (border, hover, focus, ...) stays cascade-only in :root
+  // (default.* in every mode, every other state in dark and highContrast); where a mode has no
+  // override the :root value applies. State names match createCssVariableMap
+  // (`--sp-form-focusvisible-*`), not the kebab-split mode names
   walkSemanticGroup(
     'forms',
-    (path) => ['form', ...path.map(kebabPathSegment)],
+    (path) => ['form', ...path],
     undefined
   )
 

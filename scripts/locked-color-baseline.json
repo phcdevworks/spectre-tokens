@@ -198,7 +198,7 @@
     "value": "{colors.error.800}"
   },
   "forms.valid.border": {
-    "value": "{colors.success.500}"
+    "value": "{colors.success.600}"
   },
   "forms.valid.bg": {
     "value": "{colors.success.50}",

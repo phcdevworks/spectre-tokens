@@ -5,7 +5,7 @@ Generated from the published CSS output by `npm run build`
 This file is a derived artifact, not contract authority; `tokens/` and
 `contract.manifest.json` remain the source of truth.
 
-Every CSS custom property in `dist/index.css` (1653 total) belongs
+Every CSS custom property in `dist/index.css` (1656 total) belongs
 to exactly one of 90 families. A family is the unit a downstream
 recipe or stylesheet consumes: each one needs a consumer in `spectre-ui`
 before its `tests/token-parity.test.ts` passes. The build fails if a new
@@ -66,7 +66,7 @@ copy.
 | `icon` | `--sp-icon-*` | 7 | no | `icons` |
 | `aspect-ratio` | `--sp-aspect-ratio-*` | 7 | no | `aspectRatios` |
 | `font-family` | `--sp-font-family-*` | 5 | no | `typography.families` — A site chooses its faces by setting `--sp-font-family-heading` and `--sp-font-family-body` on `:root`; every heading, display, body, and lead role follows. |
-| `decorative` | `--sp-pattern-*`, `--sp-fade-*`, `--sp-shimmer-*`, `--sp-gradient-*` | 25 | 2 of 25 | `decorative`, `modes.*.decorative` — The gradients follow `data-spectre-action` and the colour mode; never redeclare these. |
+| `decorative` | `--sp-pattern-*`, `--sp-fade-*`, `--sp-shimmer-*`, `--sp-gradient-*` | 26 | 3 of 26 | `decorative`, `modes.*.decorative` — The gradients follow `data-spectre-action` and the colour mode; never redeclare these. |
 | `font-scale` | `--sp-font-*` | 52 | no | `font`, `typography.scale` |
 | `accessibility` | `--sp-focus-ring-*`, `--sp-min-touch-target`, `--sp-min-text-size`, `--sp-reduced-motion`, `--sp-forced-colors` | 7 | no | `accessibility` |
 
@@ -930,10 +930,11 @@ copy.
 
 </details>
 <details>
-<summary><code>decorative</code> (25)</summary>
+<summary><code>decorative</code> (26)</summary>
 
 - `--sp-gradient-action` (varies by mode)
 - `--sp-gradient-action-surface` (varies by mode)
+- `--sp-gradient-wash` (varies by mode)
 - `--sp-pattern-cell-sm`
 - `--sp-pattern-cell-md`
 - `--sp-pattern-cell-lg`
@@ -1240,7 +1241,7 @@ copy.
 | Family | Variables | Count | Varies by mode | Source |
 | ------ | --------- | ----- | --------- | ------ |
 | `button` | `--sp-button-*` | 114 | 29 of 114 | `buttons`, `component.button`, `modes.*.component.button` |
-| `form` | `--sp-form-*` | 18 | 7 of 18 | `forms`, `modes.*.forms` |
+| `form` | `--sp-form-*` | 18 | yes | `forms`, `modes.*.forms` |
 | `control` | `--sp-control-*` | 18 | no | `control` |
 
 <details>
@@ -1368,21 +1369,21 @@ copy.
 - `--sp-form-default-bg` (varies by mode)
 - `--sp-form-default-text` (varies by mode)
 - `--sp-form-default-placeholder` (varies by mode)
-- `--sp-form-default-border`
-- `--sp-form-hover-border`
-- `--sp-form-focus-border`
-- `--sp-form-focus-ring`
-- `--sp-form-focusvisible-border`
-- `--sp-form-focusvisible-ring`
+- `--sp-form-default-border` (varies by mode)
+- `--sp-form-hover-border` (varies by mode)
+- `--sp-form-focus-border` (varies by mode)
+- `--sp-form-focus-ring` (varies by mode)
+- `--sp-form-focusvisible-border` (varies by mode)
+- `--sp-form-focusvisible-ring` (varies by mode)
 - `--sp-form-valid-border` (varies by mode)
-- `--sp-form-valid-bg`
+- `--sp-form-valid-bg` (varies by mode)
 - `--sp-form-valid-text` (varies by mode)
 - `--sp-form-invalid-border` (varies by mode)
-- `--sp-form-invalid-bg`
+- `--sp-form-invalid-bg` (varies by mode)
 - `--sp-form-invalid-text` (varies by mode)
-- `--sp-form-disabled-bg`
-- `--sp-form-disabled-border`
-- `--sp-form-disabled-text`
+- `--sp-form-disabled-bg` (varies by mode)
+- `--sp-form-disabled-border` (varies by mode)
+- `--sp-form-disabled-text` (varies by mode)
 
 </details>
 <details>
@@ -1417,7 +1418,7 @@ copy.
 | `choice-card` | `--sp-choice-card-*` | 9 | 7 of 9 | `component.choiceCard`, `modes.*.component.choiceCard` |
 | `input` | `--sp-component-input-*` | 2 | yes | `component.input`, `modes.*.component.input` |
 | `badge` | `--sp-badge-*` | 32 | 26 of 32 | `component.badge`, `modes.*.component.badge` |
-| `icon-box` | `--sp-icon-box-*` | 6 | yes | `component.iconBox`, `modes.*.component.iconBox` |
+| `icon-box` | `--sp-icon-box-*` | 8 | yes | `component.iconBox`, `modes.*.component.iconBox` |
 | `testimonial` | `--sp-testimonial-*` | 16 | 15 of 16 | `component.testimonial`, `modes.*.component.testimonial` |
 | `pricing-card` | `--sp-pricing-card-*` | 18 | 14 of 18 | `component.pricingCard`, `modes.*.component.pricingCard` |
 | `rating` | `--sp-rating-*` | 3 | yes | `component.rating`, `modes.*.component.rating` |
@@ -1442,7 +1443,7 @@ copy.
 | `loading-indicator` | `--sp-loading-indicator-*` | 8 | 7 of 8 | `component.loadingIndicator`, `modes.*.component.loadingIndicator` |
 | `switch` | `--sp-switch-*` | 6 | 3 of 6 | `component.switch`, `modes.*.component.switch` |
 | `range` | `--sp-range-*` | 7 | 3 of 7 | `component.range`, `modes.*.component.range` |
-| `file-input` | `--sp-file-input-*` | 13 | 9 of 13 | `component.fileInput`, `modes.*.component.fileInput` |
+| `file-input` | `--sp-file-input-*` | 13 | yes | `component.fileInput`, `modes.*.component.fileInput` |
 | `input-group` | `--sp-input-group-*` | 6 | yes | `component.inputGroup`, `modes.*.component.inputGroup` |
 | `datepicker` | `--sp-datepicker-*` | 4 | yes | `component.datepicker`, `modes.*.component.datepicker` |
 | `day` | `--sp-day-*` | 7 | 5 of 7 | `component.day`, `modes.*.component.day` |
@@ -1450,8 +1451,8 @@ copy.
 | `external-auth-button` | `--sp-external-auth-button-*` | 8 | 7 of 8 | `component.externalAuthButton`, `modes.*.component.externalAuthButton` |
 | `checkbox` | `--sp-checkbox-*` | 7 | 5 of 7 | `component.checkbox`, `modes.*.component.checkbox` |
 | `radio` | `--sp-radio-*` | 7 | 5 of 7 | `component.radio`, `modes.*.component.radio` |
-| `select` | `--sp-select-*` | 16 | 12 of 16 | `component.select`, `modes.*.component.select` |
-| `textarea` | `--sp-textarea-*` | 11 | 7 of 11 | `component.textarea`, `modes.*.component.textarea` |
+| `select` | `--sp-select-*` | 16 | yes | `component.select`, `modes.*.component.select` |
+| `textarea` | `--sp-textarea-*` | 11 | yes | `component.textarea`, `modes.*.component.textarea` |
 | `fieldset` | `--sp-fieldset-*` | 2 | yes | `component.fieldset`, `modes.*.component.fieldset` |
 | `label` | `--sp-label-*` | 3 | yes | `component.label`, `modes.*.component.label` |
 | `skeleton` | `--sp-skeleton-*` | 2 | yes | `component.skeleton`, `modes.*.component.skeleton` |
@@ -1542,7 +1543,7 @@ copy.
 
 </details>
 <details>
-<summary><code>icon-box</code> (6)</summary>
+<summary><code>icon-box</code> (8)</summary>
 
 - `--sp-icon-box-bg` (varies by mode)
 - `--sp-icon-box-border` (varies by mode)
@@ -1550,6 +1551,8 @@ copy.
 - `--sp-icon-box-icon-success` (varies by mode)
 - `--sp-icon-box-icon-warning` (varies by mode)
 - `--sp-icon-box-icon-danger` (varies by mode)
+- `--sp-icon-box-bg-brand` (varies by mode)
+- `--sp-icon-box-icon-brand` (varies by mode)
 
 </details>
 <details>
@@ -1995,10 +1998,10 @@ copy.
 - `--sp-file-input-disabled-border` (varies by mode)
 - `--sp-file-input-disabled-text` (varies by mode)
 - `--sp-file-input-focus-border` (varies by mode)
-- `--sp-file-input-border-invalid`
-- `--sp-file-input-bg-invalid`
-- `--sp-file-input-border-success`
-- `--sp-file-input-bg-success`
+- `--sp-file-input-border-invalid` (varies by mode)
+- `--sp-file-input-bg-invalid` (varies by mode)
+- `--sp-file-input-border-success` (varies by mode)
+- `--sp-file-input-bg-success` (varies by mode)
 
 </details>
 <details>
@@ -2112,10 +2115,10 @@ copy.
 - `--sp-select-option-selected-text` (varies by mode)
 - `--sp-select-option-disabled-text` (varies by mode)
 - `--sp-select-optgroup-label-text` (varies by mode)
-- `--sp-select-border-invalid`
-- `--sp-select-bg-invalid`
-- `--sp-select-border-success`
-- `--sp-select-bg-success`
+- `--sp-select-border-invalid` (varies by mode)
+- `--sp-select-bg-invalid` (varies by mode)
+- `--sp-select-border-success` (varies by mode)
+- `--sp-select-bg-success` (varies by mode)
 
 </details>
 <details>
@@ -2128,10 +2131,10 @@ copy.
 - `--sp-textarea-disabled-bg` (varies by mode)
 - `--sp-textarea-disabled-border` (varies by mode)
 - `--sp-textarea-focus-border` (varies by mode)
-- `--sp-textarea-border-invalid`
-- `--sp-textarea-bg-invalid`
-- `--sp-textarea-border-success`
-- `--sp-textarea-bg-success`
+- `--sp-textarea-border-invalid` (varies by mode)
+- `--sp-textarea-bg-invalid` (varies by mode)
+- `--sp-textarea-border-success` (varies by mode)
+- `--sp-textarea-bg-success` (varies by mode)
 
 </details>
 <details>

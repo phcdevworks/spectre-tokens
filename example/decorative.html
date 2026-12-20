@@ -162,6 +162,19 @@
         gap: var(--sp-space-4);
       }
 
+      .gradient-wash {
+        background: var(--sp-gradient-wash);
+        color: var(--sp-text-on-page-default);
+        border-radius: var(--sp-radius-md);
+        padding: var(--sp-space-24);
+        margin-top: var(--sp-space-16);
+      }
+
+      .gradient-wash span {
+        display: block;
+        color: var(--sp-text-on-page-muted);
+      }
+
       .gradient-surface strong {
         font-size: var(--sp-font-lg-size);
       }
@@ -350,7 +363,9 @@
           <code>--sp-gradient-action</code> is for gradient text, rules, and
           fills. <code>--sp-gradient-action-surface</code> is darker, for
           backgrounds that carry text in <code>--sp-text-on-gradient-action</code>.
-          Both read the <code>--sp-action-*</code> ramp, so they follow
+          <code>--sp-gradient-wash</code> is a pale glow for heroes and section
+          bands, and is flat in high contrast.
+          All three read the <code>--sp-action-*</code> ramp, so they follow
           <code>data-spectre-action</code> on <code>&lt;html&gt;</code> and the
           colour mode of the panel they sit in.
         </p>
@@ -369,6 +384,10 @@
               <strong>Action surface</strong>
               <span>White text at every stop.</span>
             </div>
+            <div class="gradient-wash">
+              <strong>Wash</strong>
+              <span>Fades to the page surface.</span>
+            </div>
           </div>
           <div class="mode-panel" data-spectre-theme="dark">
             <h3>Dark</h3>
@@ -379,6 +398,10 @@
               <strong>Action surface</strong>
               <span>White text at every stop.</span>
             </div>
+            <div class="gradient-wash">
+              <strong>Wash</strong>
+              <span>Fades to the page surface.</span>
+            </div>
           </div>
           <div class="mode-panel" data-spectre-theme="high-contrast">
             <h3>High contrast</h3>
@@ -388,6 +411,10 @@
             <div class="gradient-surface">
               <strong>Action surface</strong>
               <span>White text at every stop.</span>
+            </div>
+            <div class="gradient-wash">
+              <strong>Wash</strong>
+              <span>Fades to the page surface.</span>
             </div>
           </div>
         </div>

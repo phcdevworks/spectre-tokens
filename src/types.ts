@@ -128,6 +128,8 @@ export interface ComponentIconBoxTokens<Value = string> {
   iconSuccess: Value;
   iconWarning: Value;
   iconDanger: Value;
+  bgBrand: Value;
+  iconBrand: Value;
 }
 
 export interface ComponentTestimonialTokens<Value = string> {
@@ -371,10 +373,17 @@ export interface SpectreModeTokens {
       bg: SemanticTokenValue;
       text: SemanticTokenValue;
       placeholder: SemanticTokenValue;
+      // dark and high-contrast only; the default mode uses forms.default.border
+      border?: SemanticTokenValue;
     };
-    // high-contrast mode only; other modes inherit the top-level forms.*
+    // dark and high-contrast only; the default mode uses the top-level forms.*
+    hover?: Record<string, SemanticTokenValue>;
+    focus?: Record<string, SemanticTokenValue>;
+    focusVisible?: Record<string, SemanticTokenValue>;
+    // dark and high-contrast only; the default mode uses the top-level forms.*
     valid?: Record<string, SemanticTokenValue>;
     invalid?: Record<string, SemanticTokenValue>;
+    disabled?: Record<string, SemanticTokenValue>;
   };
   component: ComponentTokens<SemanticTokenValue>;
   // dark and high-contrast only; the default mode uses the top-level action.*

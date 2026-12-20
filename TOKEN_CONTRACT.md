@@ -187,7 +187,8 @@ Current behavior:
 - `modes.default`, `modes.dark`, and `modes.highContrast` are part of the
   public contract. `modes.highContrast` is light-based, and every text pair in
   it meets WCAG AAA (7:1); it also overrides `buttons` and
-  `forms.{valid,invalid}`, which are otherwise mode-invariant
+  every `forms` state. `modes.dark.forms` does the same for dark
+  surfaces
 - `link` is mode-aware: `modes.dark.link` and `modes.highContrast.link`
   override the top-level (default-mode) values, and each link text colour is
   paired with the mode's surface for `check:contrast`
@@ -200,10 +201,16 @@ Current behavior:
 - consumers should prefer semantic mode-aware tokens rather than branching on
   palette values manually
 - `modes.*` carries `surface`, `text`, `component`, `link` and `action` (dark
-  and high-contrast), and the `forms.default.{bg,text,placeholder}` subset;
-  top-level `forms.default.*`
-  holds the default-mode value, and every other `forms.*` state is
-  mode-invariant
+  and high-contrast), the `forms.default.{bg,text,placeholder}` subset,
+  and `forms.default.border` and every other `forms` state (dark and
+  high-contrast); top-level `forms.*` holds the default-mode value, which applies
+  wherever a mode has no override
+- field borders and focus rings meet 3:1 in every mode against
+  `forms.default.bg`, and dark and high-contrast disabled text meets 3:1 on
+  `forms.disabled.bg`; `check:contrast` enforces both
+- `forms.default.text` and `forms.default.placeholder` must read on
+  `forms.valid.bg` and `forms.invalid.bg` in every mode, and each state's
+  border must meet 3:1 on its fill; `check:contrast` enforces both
 
 Rules:
 
@@ -275,6 +282,11 @@ These rules apply to specific token families beyond the general rules above.
   `check:contrast` checks that pair at every gradient stop for every
   `data-spectre-action` family: 4.5:1 in light and dark mode, 7:1 in
   high-contrast mode.
+- `decorative.gradient.wash` is a soft radial glow for hero and section-band
+  backgrounds. It must end on the mode's `surface.page`, and it carries
+  `text.onPage.default` and `text.onPage.muted` only. `check:contrast` checks
+  both roles at every stop for every `data-spectre-action` family. In
+  high-contrast mode it is flat `surface.page`.
 - `transitions.duration.ambient` is for decorative loops, not UI feedback.
 - Adding a step or role is additive; changing a value is a semantic change;
   removing or renaming one is breaking.
@@ -566,8 +578,8 @@ The generator applies structural transforms so `$value` matches the shape DTCG's
   path-scoped, not shape-detected, so composite alpha-colors that happen to
   contain a `/ <alpha>` suffix (e.g. `surface.overlay`, `buttons.*.focusRing`)
   are never mistaken for a shadow and stay `$type: "color"`.
-- **`surface.hero`, `decorative.gradient.*`**: CSS `linear-gradient(<angle>, <color> <pos>%, ...)`
-  strings are parsed into DTCG's `gradient` `$type` — an array of
+- **`surface.hero`, `decorative.gradient.*`**: CSS `linear-gradient(...)`
+  and `radial-gradient(...)` strings are parsed into DTCG's `gradient` `$type` — an array of
   `{ color, position }` stops, with `position` normalized from a CSS percentage
   to a 0–1 number — per the
   [DTCG Format Module's gradient type](https://www.designtokens.org/tr/drafts/format/#gradient)
@@ -589,10 +601,9 @@ The generator applies structural transforms so `$value` matches the shape DTCG's
   stops only — it has no field for CSS gradient geometry (angle, shape,
   repeating). `surface.hero`'s `135deg` direction is therefore dropped when
   converting to DTCG; a downstream consumer reconstructing CSS from the DTCG
-  value must supply its own direction (Spectre's gradients are always `135deg`,
-  documented per-token via `$description`, so a consumer can hardcode it or fall
-  back to `spectre-ui`'s CSS output, which retains the full
-  `linear-gradient(...)` string).
+  value must supply its own direction (Spectre's linear gradients are always
+  `135deg`; `decorative.gradient.wash` is a radial ellipse from the top centre)
+  or use `dist/index.css`, which keeps the full gradient string.
 - **`fontWeight`**: DTCG permits either a number or one of a small set of CSS
   keyword strings (e.g. `"bold"`); this repo only ever emits numeric weights, so
   the generator does not need to special-case keyword weights, but

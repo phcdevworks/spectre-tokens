@@ -253,8 +253,15 @@ describe('parseGradientValue', () => {
     expect(JSON.stringify(result)).not.toContain('deg')
   })
 
-  it('returns undefined for a non-linear-gradient value', () => {
-    expect(parseGradientValue('radial-gradient(circle, #fff 0%, #000 100%)')).toBeUndefined()
+  it('parses a radial-gradient and drops its shape and position', () => {
+    expect(parseGradientValue('radial-gradient(ellipse 80% 100% at 50% 0%, {colors.brand.50} 0%, #fff 100%)')).toEqual([
+      { color: '{colors.brand.50}', position: 0 },
+      { color: '#fff', position: 1 }
+    ])
+  })
+
+  it('returns undefined for other gradient functions', () => {
+    expect(parseGradientValue('conic-gradient(from 0deg, #fff 0%, #000 100%)')).toBeUndefined()
   })
 
   it('returns undefined for a single-stop or unparseable gradient', () => {

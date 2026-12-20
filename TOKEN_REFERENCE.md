@@ -6,7 +6,7 @@ contract authority; `tokens/` and `contract.manifest.json` remain the source
 of truth (see `TOKEN_CONTRACT.md`).
 
 Every leaf token path across all 31 public namespaces
-(3441 total), with its resolved source value and a usage note.
+(3499 total), with its resolved source value and a usage note.
 Values shown here are pre-CSS-resolution source values — `{path.to.token}`
 references are shown as-written, not resolved (see `src/css.ts` for
 resolved CSS output).
@@ -1094,15 +1094,15 @@ resolved CSS output).
 | Path | Value | Usage |
 | ---- | ----- | ----- |
 | `forms.default.bg` | `{colors.white}` | forms token. |
-| `forms.default.border` | `{colors.neutral.300}` | forms token. |
+| `forms.default.border` | `{colors.neutral.500}` | Pairs with `forms.default.bg` for contrast. |
 | `forms.default.text` | `{colors.neutral.900}` | Pairs with `forms.default.bg` for contrast. |
-| `forms.default.placeholder` | `{colors.neutral.500}` | Pairs with `forms.default.bg` for contrast. |
-| `forms.hover.border` | `{colors.info.500}` | forms token. |
-| `forms.focus.border` | `{colors.info.500}` | forms token. |
-| `forms.focus.ring` | `{colors.info.500}` | forms token. |
-| `forms.focusVisible.border` | `{colors.info.500}` | forms token. |
-| `forms.focusVisible.ring` | `{colors.info.500}` | forms token. |
-| `forms.valid.border` | `{colors.success.500}` | forms token. |
+| `forms.default.placeholder` | `{colors.neutral.600}` | Pairs with `forms.default.bg` for contrast. |
+| `forms.hover.border` | `{colors.info.600}` | Pairs with `forms.default.bg` for contrast. |
+| `forms.focus.border` | `{colors.info.600}` | Pairs with `forms.default.bg` for contrast. |
+| `forms.focus.ring` | `{colors.info.600}` | Pairs with `forms.default.bg` for contrast. |
+| `forms.focusVisible.border` | `{colors.info.600}` | Pairs with `forms.default.bg` for contrast. |
+| `forms.focusVisible.ring` | `{colors.info.600}` | Pairs with `forms.default.bg` for contrast. |
+| `forms.valid.border` | `{colors.success.600}` | forms token. |
 | `forms.valid.bg` | `{colors.success.50}` | Pairs with `forms.valid.text` for contrast. |
 | `forms.valid.text` | `{colors.success.700}` | forms token. |
 | `forms.invalid.border` | `{colors.error.500}` | forms token. |
@@ -1202,7 +1202,7 @@ resolved CSS output).
 | `component.choiceCard.disabledText` | `{colors.neutral.400}` | component token. |
 | `component.choiceCard.focusRing` | `{buttons.primary.focusRing}` | component token. |
 | `component.input.text` | `{colors.neutral.900}` | Pairs with `forms.default.bg` for contrast. |
-| `component.input.placeholder` | `{colors.neutral.500}` | Pairs with `forms.default.bg` for contrast. |
+| `component.input.placeholder` | `{colors.neutral.600}` | Pairs with `forms.default.bg` for contrast. |
 | `component.button.textDefault` | `{colors.neutral.900}` | component token. |
 | `component.button.textOnPrimary` | `{colors.white}` | component token. |
 | `component.badge.neutralBg` | `{colors.neutral.100}` | Pairs with `component.badge.neutralText` for contrast. |
@@ -1241,8 +1241,10 @@ resolved CSS output).
 | `component.iconBox.border` | `{colors.neutral.200}` | component token. |
 | `component.iconBox.iconDefault` | `{colors.info.600}` | Pairs with `component.iconBox.bg` for contrast. |
 | `component.iconBox.iconSuccess` | `{colors.success.600}` | component token. |
-| `component.iconBox.iconWarning` | `{colors.warning.600}` | component token. |
+| `component.iconBox.iconWarning` | `{colors.warning.700}` | Pairs with `component.iconBox.bg` for contrast. |
 | `component.iconBox.iconDanger` | `{colors.error.600}` | component token. |
+| `component.iconBox.bgBrand` | `{colors.brand.50}` | Pairs with `component.iconBox.iconBrand` for contrast. |
+| `component.iconBox.iconBrand` | `{colors.brand.600}` | Pairs with `component.iconBox.bgBrand` for contrast. |
 | `component.testimonial.bg` | `{colors.white}` | Pairs with `component.testimonial.text` for contrast. |
 | `component.testimonial.bgHover` | `{colors.neutral.50}` | Pairs with `component.testimonial.text` for contrast. |
 | `component.testimonial.border` | `{colors.neutral.200}` | component token. |
@@ -1555,22 +1557,22 @@ resolved CSS output).
 | `component.range.thumbDisabledBorder` | `{colors.neutral.300}` | component token. |
 | `component.range.focusRing` | `{buttons.primary.focusRing}` | component token. |
 | `component.fileInput.bg` | `{colors.white}` | Pairs with `component.fileInput.text` for contrast. |
-| `component.fileInput.border` | `{colors.neutral.300}` | component token. |
+| `component.fileInput.border` | `{colors.neutral.500}` | Pairs with `component.fileInput.bg` for contrast. |
 | `component.fileInput.text` | `{colors.neutral.900}` | Pairs with `component.fileInput.bg` for contrast. |
 | `component.fileInput.actionBg` | `{colors.neutral.100}` | Pairs with `component.fileInput.actionText` for contrast. |
 | `component.fileInput.actionText` | `{colors.neutral.700}` | Pairs with `component.fileInput.actionBg` for contrast. |
 | `component.fileInput.disabledBg` | `{colors.neutral.50}` | component token. |
 | `component.fileInput.disabledBorder` | `{colors.neutral.200}` | component token. |
 | `component.fileInput.disabledText` | `{colors.neutral.400}` | component token. |
-| `component.fileInput.focusBorder` | `{colors.info.500}` | component token. |
-| `component.fileInput.borderInvalid` | `{colors.error.500}` | component token. |
+| `component.fileInput.focusBorder` | `{colors.info.600}` | Pairs with `component.fileInput.bg` for contrast. |
+| `component.fileInput.borderInvalid` | `{colors.error.500}` | Pairs with `component.fileInput.bgInvalid` for contrast. |
 | `component.fileInput.bgInvalid` | `{colors.error.50}` | Pairs with `component.fileInput.text` for contrast. |
-| `component.fileInput.borderSuccess` | `{colors.success.500}` | component token. |
+| `component.fileInput.borderSuccess` | `{colors.success.600}` | Pairs with `component.fileInput.bgSuccess` for contrast. |
 | `component.fileInput.bgSuccess` | `{colors.success.50}` | Pairs with `component.fileInput.text` for contrast. |
 | `component.inputGroup.addonBg` | `{colors.neutral.100}` | Pairs with `component.inputGroup.addonText` for contrast. |
 | `component.inputGroup.addonText` | `{colors.neutral.600}` | Pairs with `component.inputGroup.addonBg` for contrast. |
-| `component.inputGroup.addonBorder` | `{colors.neutral.300}` | component token. |
-| `component.inputGroup.focusBorder` | `{colors.info.500}` | component token. |
+| `component.inputGroup.addonBorder` | `{colors.neutral.500}` | component token. |
+| `component.inputGroup.focusBorder` | `{colors.info.600}` | component token. |
 | `component.inputGroup.disabledBg` | `{colors.neutral.50}` | component token. |
 | `component.inputGroup.disabledText` | `{colors.neutral.400}` | component token. |
 | `component.datepicker.panel.bg` | `{colors.white}` | component token. |
@@ -1615,46 +1617,46 @@ resolved CSS output).
 | `component.externalAuthButton.disabledText` | `{colors.neutral.400}` | component token. |
 | `component.externalAuthButton.focusRing` | `{buttons.primary.focusRing}` | component token. |
 | `component.checkbox.bg` | `{colors.white}` | component token. |
-| `component.checkbox.border` | `{colors.neutral.300}` | component token. |
+| `component.checkbox.border` | `{colors.neutral.500}` | Pairs with `component.checkbox.bg` for contrast. |
 | `component.checkbox.checkedBg` | `{colors.info.600}` | Pairs with `component.checkbox.text` for contrast. |
 | `component.checkbox.checkedBorder` | `{colors.info.600}` | component token. |
 | `component.checkbox.text` | `{colors.white}` | Pairs with `component.checkbox.checkedBg` for contrast. |
 | `component.checkbox.disabledBg` | `{colors.neutral.50}` | component token. |
 | `component.checkbox.disabledBorder` | `{colors.neutral.200}` | component token. |
 | `component.radio.bg` | `{colors.white}` | component token. |
-| `component.radio.border` | `{colors.neutral.300}` | component token. |
+| `component.radio.border` | `{colors.neutral.500}` | Pairs with `component.radio.bg` for contrast. |
 | `component.radio.checkedBg` | `{colors.info.600}` | Pairs with `component.radio.text` for contrast. |
 | `component.radio.checkedBorder` | `{colors.info.600}` | component token. |
 | `component.radio.text` | `{colors.white}` | Pairs with `component.radio.checkedBg` for contrast. |
 | `component.radio.disabledBg` | `{colors.neutral.50}` | component token. |
 | `component.radio.disabledBorder` | `{colors.neutral.200}` | component token. |
 | `component.select.bg` | `{colors.white}` | Pairs with `component.select.text` for contrast. |
-| `component.select.border` | `{colors.neutral.300}` | component token. |
+| `component.select.border` | `{colors.neutral.500}` | Pairs with `component.select.bg` for contrast. |
 | `component.select.text` | `{colors.neutral.900}` | Pairs with `component.select.bg` for contrast. |
-| `component.select.placeholderText` | `{colors.neutral.500}` | Pairs with `component.select.bg` for contrast. |
+| `component.select.placeholderText` | `{colors.neutral.600}` | Pairs with `component.select.bg` for contrast. |
 | `component.select.disabledBg` | `{colors.neutral.50}` | component token. |
 | `component.select.disabledBorder` | `{colors.neutral.200}` | component token. |
-| `component.select.focusBorder` | `{colors.info.500}` | component token. |
-| `component.select.borderInvalid` | `{colors.error.500}` | component token. |
-| `component.select.bgInvalid` | `{colors.error.50}` | Pairs with `component.select.text` for contrast. |
-| `component.select.borderSuccess` | `{colors.success.500}` | component token. |
-| `component.select.bgSuccess` | `{colors.success.50}` | Pairs with `component.select.text` for contrast. |
+| `component.select.focusBorder` | `{colors.info.600}` | Pairs with `component.select.bg` for contrast. |
+| `component.select.borderInvalid` | `{colors.error.500}` | Pairs with `component.select.bgInvalid` for contrast. |
+| `component.select.bgInvalid` | `{colors.error.50}` | Pairs with `component.select.placeholderText` for contrast. |
+| `component.select.borderSuccess` | `{colors.success.600}` | Pairs with `component.select.bgSuccess` for contrast. |
+| `component.select.bgSuccess` | `{colors.success.50}` | Pairs with `component.select.placeholderText` for contrast. |
 | `component.select.option.hoverBg` | `{colors.neutral.100}` | component token. |
 | `component.select.option.selectedBg` | `{colors.info.50}` | Pairs with `component.select.option.selectedText` for contrast. |
 | `component.select.option.selectedText` | `{colors.info.800}` | Pairs with `component.select.option.selectedBg` for contrast. |
 | `component.select.option.disabledText` | `{colors.neutral.400}` | component token. |
 | `component.select.optgroup.labelText` | `{colors.neutral.600}` | Pairs with `component.select.bg` for contrast. |
 | `component.textarea.bg` | `{colors.white}` | Pairs with `component.textarea.text` for contrast. |
-| `component.textarea.border` | `{colors.neutral.300}` | component token. |
+| `component.textarea.border` | `{colors.neutral.500}` | Pairs with `component.textarea.bg` for contrast. |
 | `component.textarea.text` | `{colors.neutral.900}` | Pairs with `component.textarea.bg` for contrast. |
-| `component.textarea.placeholder` | `{colors.neutral.500}` | Pairs with `component.textarea.bg` for contrast. |
+| `component.textarea.placeholder` | `{colors.neutral.600}` | Pairs with `component.textarea.bg` for contrast. |
 | `component.textarea.disabledBg` | `{colors.neutral.50}` | component token. |
 | `component.textarea.disabledBorder` | `{colors.neutral.200}` | component token. |
-| `component.textarea.focusBorder` | `{colors.info.500}` | component token. |
-| `component.textarea.borderInvalid` | `{colors.error.500}` | component token. |
-| `component.textarea.bgInvalid` | `{colors.error.50}` | Pairs with `component.textarea.text` for contrast. |
-| `component.textarea.borderSuccess` | `{colors.success.500}` | component token. |
-| `component.textarea.bgSuccess` | `{colors.success.50}` | Pairs with `component.textarea.text` for contrast. |
+| `component.textarea.focusBorder` | `{colors.info.600}` | Pairs with `component.textarea.bg` for contrast. |
+| `component.textarea.borderInvalid` | `{colors.error.500}` | Pairs with `component.textarea.bgInvalid` for contrast. |
+| `component.textarea.bgInvalid` | `{colors.error.50}` | Pairs with `component.textarea.placeholder` for contrast. |
+| `component.textarea.borderSuccess` | `{colors.success.600}` | Pairs with `component.textarea.bgSuccess` for contrast. |
+| `component.textarea.bgSuccess` | `{colors.success.50}` | Pairs with `component.textarea.placeholder` for contrast. |
 | `component.fieldset.border` | `{colors.neutral.200}` | component token. |
 | `component.fieldset.legendText` | `{colors.neutral.900}` | component token. |
 | `component.label.text` | `{colors.neutral.900}` | component token. |
@@ -1754,7 +1756,7 @@ resolved CSS output).
 | `modes.default.text.onSurface.accent` | `{colors.accent.600}` | Pairs with `modes.default.surface.card` for contrast. |
 | `modes.default.forms.default.bg` | `{colors.white}` | modes token. |
 | `modes.default.forms.default.text` | `{colors.neutral.900}` | Pairs with `modes.default.forms.default.bg` for contrast. |
-| `modes.default.forms.default.placeholder` | `{colors.neutral.500}` | Pairs with `modes.default.forms.default.bg` for contrast. |
+| `modes.default.forms.default.placeholder` | `{colors.neutral.600}` | Pairs with `modes.default.forms.default.bg` for contrast. |
 | `modes.default.component.card.text` | `{colors.neutral.900}` | Pairs with `modes.default.surface.card` for contrast. |
 | `modes.default.component.card.textMuted` | `{colors.neutral.600}` | Pairs with `modes.default.surface.card` for contrast. |
 | `modes.default.component.card.accent.neutral` | `{colors.neutral.600}` | modes token. |
@@ -1775,7 +1777,7 @@ resolved CSS output).
 | `modes.default.component.choiceCard.disabledText` | `{colors.neutral.400}` | modes token. |
 | `modes.default.component.choiceCard.focusRing` | `{buttons.primary.focusRing}` | modes token. |
 | `modes.default.component.input.text` | `{colors.neutral.900}` | Pairs with `modes.default.surface.input` for contrast. |
-| `modes.default.component.input.placeholder` | `{colors.neutral.500}` | Pairs with `modes.default.surface.input` for contrast. |
+| `modes.default.component.input.placeholder` | `{colors.neutral.600}` | Pairs with `modes.default.surface.input` for contrast. |
 | `modes.default.component.button.textDefault` | `{colors.neutral.900}` | modes token. |
 | `modes.default.component.button.textOnPrimary` | `{colors.white}` | modes token. |
 | `modes.default.component.badge.neutralBg` | `{colors.neutral.100}` | Pairs with `modes.default.component.badge.neutralText` for contrast. |
@@ -1805,8 +1807,10 @@ resolved CSS output).
 | `modes.default.component.iconBox.border` | `{colors.neutral.200}` | modes token. |
 | `modes.default.component.iconBox.iconDefault` | `{colors.info.600}` | Pairs with `modes.default.component.iconBox.bg` for contrast. |
 | `modes.default.component.iconBox.iconSuccess` | `{colors.success.600}` | modes token. |
-| `modes.default.component.iconBox.iconWarning` | `{colors.warning.600}` | modes token. |
+| `modes.default.component.iconBox.iconWarning` | `{colors.warning.700}` | Pairs with `modes.default.component.iconBox.bg` for contrast. |
 | `modes.default.component.iconBox.iconDanger` | `{colors.error.600}` | Pairs with `modes.default.component.iconBox.bg` for contrast. |
+| `modes.default.component.iconBox.bgBrand` | `{colors.brand.50}` | Pairs with `modes.default.component.iconBox.iconBrand` for contrast. |
+| `modes.default.component.iconBox.iconBrand` | `{colors.brand.600}` | Pairs with `modes.default.component.iconBox.bgBrand` for contrast. |
 | `modes.default.component.testimonial.bg` | `{colors.white}` | Pairs with `modes.default.component.testimonial.text` for contrast. |
 | `modes.default.component.testimonial.bgHover` | `{colors.neutral.50}` | Pairs with `modes.default.component.testimonial.text` for contrast. |
 | `modes.default.component.testimonial.border` | `{colors.neutral.200}` | modes token. |
@@ -2111,18 +2115,18 @@ resolved CSS output).
 | `modes.default.component.range.thumbDisabledBorder` | `{colors.neutral.300}` | modes token. |
 | `modes.default.component.range.focusRing` | `{buttons.primary.focusRing}` | modes token. |
 | `modes.default.component.fileInput.bg` | `{colors.white}` | Pairs with `modes.default.component.fileInput.text` for contrast. |
-| `modes.default.component.fileInput.border` | `{colors.neutral.300}` | modes token. |
+| `modes.default.component.fileInput.border` | `{colors.neutral.500}` | Pairs with `modes.default.component.fileInput.bg` for contrast. |
 | `modes.default.component.fileInput.text` | `{colors.neutral.900}` | Pairs with `modes.default.component.fileInput.bg` for contrast. |
 | `modes.default.component.fileInput.actionBg` | `{colors.neutral.100}` | Pairs with `modes.default.component.fileInput.actionText` for contrast. |
 | `modes.default.component.fileInput.actionText` | `{colors.neutral.700}` | Pairs with `modes.default.component.fileInput.actionBg` for contrast. |
 | `modes.default.component.fileInput.disabledBg` | `{colors.neutral.50}` | modes token. |
 | `modes.default.component.fileInput.disabledBorder` | `{colors.neutral.200}` | modes token. |
 | `modes.default.component.fileInput.disabledText` | `{colors.neutral.400}` | modes token. |
-| `modes.default.component.fileInput.focusBorder` | `{colors.info.500}` | modes token. |
+| `modes.default.component.fileInput.focusBorder` | `{colors.info.600}` | Pairs with `modes.default.component.fileInput.bg` for contrast. |
 | `modes.default.component.inputGroup.addonBg` | `{colors.neutral.100}` | Pairs with `modes.default.component.inputGroup.addonText` for contrast. |
 | `modes.default.component.inputGroup.addonText` | `{colors.neutral.600}` | Pairs with `modes.default.component.inputGroup.addonBg` for contrast. |
-| `modes.default.component.inputGroup.addonBorder` | `{colors.neutral.300}` | modes token. |
-| `modes.default.component.inputGroup.focusBorder` | `{colors.info.500}` | modes token. |
+| `modes.default.component.inputGroup.addonBorder` | `{colors.neutral.500}` | modes token. |
+| `modes.default.component.inputGroup.focusBorder` | `{colors.info.600}` | modes token. |
 | `modes.default.component.inputGroup.disabledBg` | `{colors.neutral.50}` | modes token. |
 | `modes.default.component.inputGroup.disabledText` | `{colors.neutral.400}` | modes token. |
 | `modes.default.component.datepicker.panel.bg` | `{colors.white}` | modes token. |
@@ -2167,38 +2171,38 @@ resolved CSS output).
 | `modes.default.component.externalAuthButton.disabledText` | `{colors.neutral.400}` | modes token. |
 | `modes.default.component.externalAuthButton.focusRing` | `{buttons.primary.focusRing}` | modes token. |
 | `modes.default.component.checkbox.bg` | `{colors.white}` | modes token. |
-| `modes.default.component.checkbox.border` | `{colors.neutral.300}` | modes token. |
+| `modes.default.component.checkbox.border` | `{colors.neutral.500}` | Pairs with `modes.default.component.checkbox.bg` for contrast. |
 | `modes.default.component.checkbox.checkedBg` | `{colors.info.600}` | Pairs with `modes.default.component.checkbox.text` for contrast. |
 | `modes.default.component.checkbox.checkedBorder` | `{colors.info.600}` | modes token. |
 | `modes.default.component.checkbox.text` | `{colors.white}` | Pairs with `modes.default.component.checkbox.checkedBg` for contrast. |
 | `modes.default.component.checkbox.disabledBg` | `{colors.neutral.50}` | modes token. |
 | `modes.default.component.checkbox.disabledBorder` | `{colors.neutral.200}` | modes token. |
 | `modes.default.component.radio.bg` | `{colors.white}` | modes token. |
-| `modes.default.component.radio.border` | `{colors.neutral.300}` | modes token. |
+| `modes.default.component.radio.border` | `{colors.neutral.500}` | Pairs with `modes.default.component.radio.bg` for contrast. |
 | `modes.default.component.radio.checkedBg` | `{colors.info.600}` | Pairs with `modes.default.component.radio.text` for contrast. |
 | `modes.default.component.radio.checkedBorder` | `{colors.info.600}` | modes token. |
 | `modes.default.component.radio.text` | `{colors.white}` | Pairs with `modes.default.component.radio.checkedBg` for contrast. |
 | `modes.default.component.radio.disabledBg` | `{colors.neutral.50}` | modes token. |
 | `modes.default.component.radio.disabledBorder` | `{colors.neutral.200}` | modes token. |
 | `modes.default.component.select.bg` | `{colors.white}` | Pairs with `modes.default.component.select.text` for contrast. |
-| `modes.default.component.select.border` | `{colors.neutral.300}` | modes token. |
+| `modes.default.component.select.border` | `{colors.neutral.500}` | Pairs with `modes.default.component.select.bg` for contrast. |
 | `modes.default.component.select.text` | `{colors.neutral.900}` | Pairs with `modes.default.component.select.bg` for contrast. |
-| `modes.default.component.select.placeholderText` | `{colors.neutral.500}` | Pairs with `modes.default.component.select.bg` for contrast. |
+| `modes.default.component.select.placeholderText` | `{colors.neutral.600}` | Pairs with `modes.default.component.select.bg` for contrast. |
 | `modes.default.component.select.disabledBg` | `{colors.neutral.50}` | modes token. |
 | `modes.default.component.select.disabledBorder` | `{colors.neutral.200}` | modes token. |
-| `modes.default.component.select.focusBorder` | `{colors.info.500}` | modes token. |
+| `modes.default.component.select.focusBorder` | `{colors.info.600}` | Pairs with `modes.default.component.select.bg` for contrast. |
 | `modes.default.component.select.option.hoverBg` | `{colors.neutral.100}` | modes token. |
 | `modes.default.component.select.option.selectedBg` | `{colors.info.50}` | Pairs with `modes.default.component.select.option.selectedText` for contrast. |
 | `modes.default.component.select.option.selectedText` | `{colors.info.800}` | Pairs with `modes.default.component.select.option.selectedBg` for contrast. |
 | `modes.default.component.select.option.disabledText` | `{colors.neutral.400}` | modes token. |
 | `modes.default.component.select.optgroup.labelText` | `{colors.neutral.600}` | Pairs with `modes.default.component.select.bg` for contrast. |
 | `modes.default.component.textarea.bg` | `{colors.white}` | Pairs with `modes.default.component.textarea.text` for contrast. |
-| `modes.default.component.textarea.border` | `{colors.neutral.300}` | modes token. |
+| `modes.default.component.textarea.border` | `{colors.neutral.500}` | Pairs with `modes.default.component.textarea.bg` for contrast. |
 | `modes.default.component.textarea.text` | `{colors.neutral.900}` | Pairs with `modes.default.component.textarea.bg` for contrast. |
-| `modes.default.component.textarea.placeholder` | `{colors.neutral.500}` | Pairs with `modes.default.component.textarea.bg` for contrast. |
+| `modes.default.component.textarea.placeholder` | `{colors.neutral.600}` | Pairs with `modes.default.component.textarea.bg` for contrast. |
 | `modes.default.component.textarea.disabledBg` | `{colors.neutral.50}` | modes token. |
 | `modes.default.component.textarea.disabledBorder` | `{colors.neutral.200}` | modes token. |
-| `modes.default.component.textarea.focusBorder` | `{colors.info.500}` | modes token. |
+| `modes.default.component.textarea.focusBorder` | `{colors.info.600}` | Pairs with `modes.default.component.textarea.bg` for contrast. |
 | `modes.default.component.fieldset.border` | `{colors.neutral.200}` | modes token. |
 | `modes.default.component.fieldset.legendText` | `{colors.neutral.900}` | modes token. |
 | `modes.default.component.label.text` | `{colors.neutral.900}` | modes token. |
@@ -2269,6 +2273,7 @@ resolved CSS output).
 | `modes.default.component.proofing.spelling` | `{colors.error.600}` | Pairs with `modes.default.surface.page` for contrast. |
 | `modes.default.component.proofing.grammar` | `{colors.info.600}` | Pairs with `modes.default.surface.page` for contrast. |
 | `modes.dark.decorative.gradient.action` | `linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)` | action gradient lifted two steps to read on the dark page |
+| `modes.dark.decorative.gradient.wash` | `radial-gradient(ellipse 80% 100% at 50% 0%, {colors.brand.900} 0%, {colors.neutral.900} 100%)` | soft action-tinted glow that fades to the dark page |
 | `modes.dark.action.onPage` | `{colors.brand.400}` | action-coloured text on the dark page |
 | `modes.dark.action.onSurface` | `{colors.brand.400}` | action-coloured text on dark surface containers |
 | `modes.dark.action.rail` | `{colors.brand.400}` | action-coloured accent rail on the dark page |
@@ -2297,6 +2302,21 @@ resolved CSS output).
 | `modes.dark.forms.default.bg` | `{colors.neutral.700}` | modes token. |
 | `modes.dark.forms.default.text` | `{colors.neutral.100}` | Pairs with `modes.dark.forms.default.bg` for contrast. |
 | `modes.dark.forms.default.placeholder` | `{colors.neutral.300}` | Pairs with `modes.dark.forms.default.bg` for contrast. |
+| `modes.dark.forms.default.border` | `{colors.neutral.300}` | Pairs with `modes.dark.forms.default.bg` for contrast. |
+| `modes.dark.forms.valid.border` | `{colors.success.400}` | Pairs with `modes.dark.forms.valid.bg` for contrast. |
+| `modes.dark.forms.valid.bg` | `{colors.success.900}` | Pairs with `modes.dark.forms.valid.text` for contrast. |
+| `modes.dark.forms.valid.text` | `{colors.success.200}` | modes token. |
+| `modes.dark.forms.invalid.border` | `{colors.error.400}` | Pairs with `modes.dark.forms.invalid.bg` for contrast. |
+| `modes.dark.forms.invalid.bg` | `{colors.error.900}` | Pairs with `modes.dark.forms.invalid.text` for contrast. |
+| `modes.dark.forms.invalid.text` | `{colors.error.200}` | modes token. |
+| `modes.dark.forms.disabled.bg` | `{colors.neutral.800}` | modes token. |
+| `modes.dark.forms.disabled.border` | `{colors.neutral.700}` | modes token. |
+| `modes.dark.forms.disabled.text` | `{colors.neutral.400}` | Pairs with `modes.dark.forms.disabled.bg` for contrast. |
+| `modes.dark.forms.hover.border` | `{colors.info.500}` | Pairs with `modes.dark.forms.default.bg` for contrast. |
+| `modes.dark.forms.focus.border` | `{colors.info.500}` | Pairs with `modes.dark.forms.default.bg` for contrast. |
+| `modes.dark.forms.focus.ring` | `{colors.info.500}` | Pairs with `modes.dark.forms.default.bg` for contrast. |
+| `modes.dark.forms.focusVisible.border` | `{colors.info.500}` | Pairs with `modes.dark.forms.default.bg` for contrast. |
+| `modes.dark.forms.focusVisible.ring` | `{colors.info.500}` | Pairs with `modes.dark.forms.default.bg` for contrast. |
 | `modes.dark.component.card.text` | `{colors.neutral.100}` | Pairs with `modes.dark.surface.card` for contrast. |
 | `modes.dark.component.card.textMuted` | `{colors.neutral.300}` | Pairs with `modes.dark.surface.card` for contrast. |
 | `modes.dark.component.card.accent.neutral` | `{colors.neutral.400}` | modes token. |
@@ -2352,6 +2372,8 @@ resolved CSS output).
 | `modes.dark.component.iconBox.iconSuccess` | `{colors.success.400}` | Pairs with `modes.dark.component.iconBox.bg` for contrast. |
 | `modes.dark.component.iconBox.iconWarning` | `{colors.warning.400}` | Pairs with `modes.dark.component.iconBox.bg` for contrast. |
 | `modes.dark.component.iconBox.iconDanger` | `{colors.error.400}` | Pairs with `modes.dark.component.iconBox.bg` for contrast. |
+| `modes.dark.component.iconBox.bgBrand` | `{colors.brand.900}` | Pairs with `modes.dark.component.iconBox.iconBrand` for contrast. |
+| `modes.dark.component.iconBox.iconBrand` | `{colors.brand.300}` | Pairs with `modes.dark.component.iconBox.bgBrand` for contrast. |
 | `modes.dark.component.testimonial.bg` | `{colors.neutral.800}` | Pairs with `modes.dark.component.testimonial.text` for contrast. |
 | `modes.dark.component.testimonial.bgHover` | `{colors.neutral.700}` | Pairs with `modes.dark.component.testimonial.text` for contrast. |
 | `modes.dark.component.testimonial.border` | `{colors.neutral.700}` | modes token. |
@@ -2656,7 +2678,7 @@ resolved CSS output).
 | `modes.dark.component.range.thumbDisabledBorder` | `{colors.neutral.700}` | modes token. |
 | `modes.dark.component.range.focusRing` | `{buttons.primary.focusRing}` | modes token. |
 | `modes.dark.component.fileInput.bg` | `{colors.neutral.800}` | Pairs with `modes.dark.component.fileInput.text` for contrast. |
-| `modes.dark.component.fileInput.border` | `{colors.neutral.600}` | modes token. |
+| `modes.dark.component.fileInput.border` | `{colors.neutral.400}` | Pairs with `modes.dark.component.fileInput.bg` for contrast. |
 | `modes.dark.component.fileInput.text` | `{colors.neutral.50}` | Pairs with `modes.dark.component.fileInput.bg` for contrast. |
 | `modes.dark.component.fileInput.actionBg` | `{colors.neutral.700}` | Pairs with `modes.dark.component.fileInput.actionText` for contrast. |
 | `modes.dark.component.fileInput.actionText` | `{colors.neutral.100}` | Pairs with `modes.dark.component.fileInput.actionBg` for contrast. |
@@ -2664,9 +2686,13 @@ resolved CSS output).
 | `modes.dark.component.fileInput.disabledBorder` | `{colors.neutral.700}` | modes token. |
 | `modes.dark.component.fileInput.disabledText` | `{colors.neutral.600}` | modes token. |
 | `modes.dark.component.fileInput.focusBorder` | `{colors.info.400}` | modes token. |
+| `modes.dark.component.fileInput.borderInvalid` | `{colors.error.400}` | Pairs with `modes.dark.component.fileInput.bgInvalid` for contrast. |
+| `modes.dark.component.fileInput.bgInvalid` | `{colors.error.900}` | Pairs with `modes.dark.component.fileInput.text` for contrast. |
+| `modes.dark.component.fileInput.borderSuccess` | `{colors.success.400}` | Pairs with `modes.dark.component.fileInput.bgSuccess` for contrast. |
+| `modes.dark.component.fileInput.bgSuccess` | `{colors.success.900}` | Pairs with `modes.dark.component.fileInput.text` for contrast. |
 | `modes.dark.component.inputGroup.addonBg` | `{colors.neutral.700}` | Pairs with `modes.dark.component.inputGroup.addonText` for contrast. |
 | `modes.dark.component.inputGroup.addonText` | `{colors.neutral.300}` | Pairs with `modes.dark.component.inputGroup.addonBg` for contrast. |
-| `modes.dark.component.inputGroup.addonBorder` | `{colors.neutral.600}` | modes token. |
+| `modes.dark.component.inputGroup.addonBorder` | `{colors.neutral.400}` | modes token. |
 | `modes.dark.component.inputGroup.focusBorder` | `{colors.info.400}` | modes token. |
 | `modes.dark.component.inputGroup.disabledBg` | `{colors.neutral.900}` | modes token. |
 | `modes.dark.component.inputGroup.disabledText` | `{colors.neutral.600}` | modes token. |
@@ -2712,23 +2738,23 @@ resolved CSS output).
 | `modes.dark.component.externalAuthButton.disabledText` | `{colors.neutral.600}` | modes token. |
 | `modes.dark.component.externalAuthButton.focusRing` | `{buttons.primary.focusRing}` | modes token. |
 | `modes.dark.component.checkbox.bg` | `{colors.neutral.800}` | modes token. |
-| `modes.dark.component.checkbox.border` | `{colors.neutral.600}` | modes token. |
+| `modes.dark.component.checkbox.border` | `{colors.neutral.400}` | Pairs with `modes.dark.component.checkbox.bg` for contrast. |
 | `modes.dark.component.checkbox.checkedBg` | `{colors.info.600}` | Pairs with `modes.dark.component.checkbox.text` for contrast. |
 | `modes.dark.component.checkbox.checkedBorder` | `{colors.info.600}` | modes token. |
 | `modes.dark.component.checkbox.text` | `{colors.white}` | Pairs with `modes.dark.component.checkbox.checkedBg` for contrast. |
 | `modes.dark.component.checkbox.disabledBg` | `{colors.neutral.900}` | modes token. |
 | `modes.dark.component.checkbox.disabledBorder` | `{colors.neutral.700}` | modes token. |
 | `modes.dark.component.radio.bg` | `{colors.neutral.800}` | modes token. |
-| `modes.dark.component.radio.border` | `{colors.neutral.600}` | modes token. |
+| `modes.dark.component.radio.border` | `{colors.neutral.400}` | Pairs with `modes.dark.component.radio.bg` for contrast. |
 | `modes.dark.component.radio.checkedBg` | `{colors.info.600}` | Pairs with `modes.dark.component.radio.text` for contrast. |
 | `modes.dark.component.radio.checkedBorder` | `{colors.info.600}` | modes token. |
 | `modes.dark.component.radio.text` | `{colors.white}` | Pairs with `modes.dark.component.radio.checkedBg` for contrast. |
 | `modes.dark.component.radio.disabledBg` | `{colors.neutral.900}` | modes token. |
 | `modes.dark.component.radio.disabledBorder` | `{colors.neutral.700}` | modes token. |
 | `modes.dark.component.select.bg` | `{colors.neutral.800}` | Pairs with `modes.dark.component.select.text` for contrast. |
-| `modes.dark.component.select.border` | `{colors.neutral.600}` | modes token. |
+| `modes.dark.component.select.border` | `{colors.neutral.400}` | Pairs with `modes.dark.component.select.bg` for contrast. |
 | `modes.dark.component.select.text` | `{colors.neutral.50}` | Pairs with `modes.dark.component.select.bg` for contrast. |
-| `modes.dark.component.select.placeholderText` | `{colors.neutral.400}` | Pairs with `modes.dark.component.select.bg` for contrast. |
+| `modes.dark.component.select.placeholderText` | `{colors.neutral.300}` | Pairs with `modes.dark.component.select.bg` for contrast. |
 | `modes.dark.component.select.disabledBg` | `{colors.neutral.900}` | modes token. |
 | `modes.dark.component.select.disabledBorder` | `{colors.neutral.700}` | modes token. |
 | `modes.dark.component.select.focusBorder` | `{colors.info.400}` | modes token. |
@@ -2737,13 +2763,21 @@ resolved CSS output).
 | `modes.dark.component.select.option.selectedText` | `{colors.info.100}` | Pairs with `modes.dark.component.select.option.selectedBg` for contrast. |
 | `modes.dark.component.select.option.disabledText` | `{colors.neutral.500}` | modes token. |
 | `modes.dark.component.select.optgroup.labelText` | `{colors.neutral.300}` | Pairs with `modes.dark.component.select.bg` for contrast. |
+| `modes.dark.component.select.borderInvalid` | `{colors.error.400}` | Pairs with `modes.dark.component.select.bgInvalid` for contrast. |
+| `modes.dark.component.select.bgInvalid` | `{colors.error.900}` | Pairs with `modes.dark.component.select.placeholderText` for contrast. |
+| `modes.dark.component.select.borderSuccess` | `{colors.success.400}` | Pairs with `modes.dark.component.select.bgSuccess` for contrast. |
+| `modes.dark.component.select.bgSuccess` | `{colors.success.900}` | Pairs with `modes.dark.component.select.placeholderText` for contrast. |
 | `modes.dark.component.textarea.bg` | `{colors.neutral.800}` | Pairs with `modes.dark.component.textarea.text` for contrast. |
-| `modes.dark.component.textarea.border` | `{colors.neutral.600}` | modes token. |
+| `modes.dark.component.textarea.border` | `{colors.neutral.400}` | Pairs with `modes.dark.component.textarea.bg` for contrast. |
 | `modes.dark.component.textarea.text` | `{colors.neutral.50}` | Pairs with `modes.dark.component.textarea.bg` for contrast. |
-| `modes.dark.component.textarea.placeholder` | `{colors.neutral.400}` | Pairs with `modes.dark.component.textarea.bg` for contrast. |
+| `modes.dark.component.textarea.placeholder` | `{colors.neutral.300}` | Pairs with `modes.dark.component.textarea.bg` for contrast. |
 | `modes.dark.component.textarea.disabledBg` | `{colors.neutral.900}` | modes token. |
 | `modes.dark.component.textarea.disabledBorder` | `{colors.neutral.700}` | modes token. |
 | `modes.dark.component.textarea.focusBorder` | `{colors.info.400}` | modes token. |
+| `modes.dark.component.textarea.borderInvalid` | `{colors.error.400}` | Pairs with `modes.dark.component.textarea.bgInvalid` for contrast. |
+| `modes.dark.component.textarea.bgInvalid` | `{colors.error.900}` | Pairs with `modes.dark.component.textarea.placeholder` for contrast. |
+| `modes.dark.component.textarea.borderSuccess` | `{colors.success.400}` | Pairs with `modes.dark.component.textarea.bgSuccess` for contrast. |
+| `modes.dark.component.textarea.bgSuccess` | `{colors.success.900}` | Pairs with `modes.dark.component.textarea.placeholder` for contrast. |
 | `modes.dark.component.fieldset.border` | `{colors.neutral.700}` | modes token. |
 | `modes.dark.component.fieldset.legendText` | `{colors.neutral.50}` | modes token. |
 | `modes.dark.component.label.text` | `{colors.neutral.50}` | modes token. |
@@ -2831,6 +2865,7 @@ resolved CSS output).
 | `modes.dark.buttons.secondary.focusVisible` | `{colors.info.500} / 0.4` | modes token. |
 | `modes.highContrast.decorative.gradient.action` | `linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)` | action gradient dropped two steps for high-contrast mode |
 | `modes.highContrast.decorative.gradient.actionSurface` | `linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)` | action surface gradient dropped a step so text.onGradient.action holds 7:1 in high-contrast mode |
+| `modes.highContrast.decorative.gradient.wash` | `radial-gradient(ellipse 80% 100% at 50% 0%, {colors.white} 0%, {colors.white} 100%)` | flat page surface: high-contrast mode drops the tint so every text.onPage role keeps its contrast |
 | `modes.highContrast.action.bg` | `{colors.brand.800}` | action fill lifted one step so its text holds 7:1 |
 | `modes.highContrast.action.bgHover` | `{colors.brand.900}` | Pairs with `modes.highContrast.action.text` for contrast. |
 | `modes.highContrast.action.bgActive` | `{colors.brand.900}` | same as bgHover: 900 is the darkest step every action family shares |
@@ -2863,13 +2898,22 @@ resolved CSS output).
 | `modes.highContrast.text.onGradient.action` | `{colors.white}` | white text on the high-contrast action surface gradient; brand.800 is its lowest-contrast stop |
 | `modes.highContrast.forms.default.bg` | `{colors.white}` | modes token. |
 | `modes.highContrast.forms.default.text` | `{colors.neutral.900}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
-| `modes.highContrast.forms.default.placeholder` | `{colors.neutral.600}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
+| `modes.highContrast.forms.default.placeholder` | `{colors.neutral.700}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
+| `modes.highContrast.forms.default.border` | `{colors.neutral.700}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
 | `modes.highContrast.forms.valid.border` | `{colors.success.700}` | modes token. |
 | `modes.highContrast.forms.valid.bg` | `{colors.success.50}` | Pairs with `modes.highContrast.forms.valid.text` for contrast. |
 | `modes.highContrast.forms.valid.text` | `{colors.success.900}` | modes token. |
 | `modes.highContrast.forms.invalid.border` | `{colors.error.700}` | modes token. |
 | `modes.highContrast.forms.invalid.bg` | `{colors.error.50}` | Pairs with `modes.highContrast.forms.invalid.text` for contrast. |
 | `modes.highContrast.forms.invalid.text` | `{colors.error.800}` | modes token. |
+| `modes.highContrast.forms.disabled.bg` | `{colors.neutral.50}` | modes token. |
+| `modes.highContrast.forms.disabled.border` | `{colors.neutral.500}` | modes token. |
+| `modes.highContrast.forms.disabled.text` | `{colors.neutral.500}` | Pairs with `modes.highContrast.forms.disabled.bg` for contrast. |
+| `modes.highContrast.forms.hover.border` | `{colors.info.700}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
+| `modes.highContrast.forms.focus.border` | `{colors.info.700}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
+| `modes.highContrast.forms.focus.ring` | `{colors.info.700}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
+| `modes.highContrast.forms.focusVisible.border` | `{colors.info.700}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
+| `modes.highContrast.forms.focusVisible.ring` | `{colors.info.700}` | Pairs with `modes.highContrast.forms.default.bg` for contrast. |
 | `modes.highContrast.component.card.text` | `{colors.neutral.900}` | Pairs with `modes.highContrast.surface.card` for contrast. |
 | `modes.highContrast.component.card.textMuted` | `{colors.neutral.600}` | Pairs with `modes.highContrast.surface.card` for contrast. |
 | `modes.highContrast.component.card.accent.neutral` | `{colors.neutral.600}` | modes token. |
@@ -2890,7 +2934,7 @@ resolved CSS output).
 | `modes.highContrast.component.choiceCard.disabledText` | `{colors.neutral.400}` | modes token. |
 | `modes.highContrast.component.choiceCard.focusRing` | `{buttons.primary.focusRing}` | modes token. |
 | `modes.highContrast.component.input.text` | `{colors.neutral.900}` | Pairs with `modes.highContrast.surface.input` for contrast. |
-| `modes.highContrast.component.input.placeholder` | `{colors.neutral.600}` | Pairs with `modes.highContrast.surface.input` for contrast. |
+| `modes.highContrast.component.input.placeholder` | `{colors.neutral.700}` | Pairs with `modes.highContrast.surface.input` for contrast. |
 | `modes.highContrast.component.button.textDefault` | `{colors.neutral.900}` | modes token. |
 | `modes.highContrast.component.button.textOnPrimary` | `{colors.white}` | modes token. |
 | `modes.highContrast.component.badge.neutralBg` | `{colors.neutral.100}` | Pairs with `modes.highContrast.component.badge.neutralText` for contrast. |
@@ -2920,8 +2964,10 @@ resolved CSS output).
 | `modes.highContrast.component.iconBox.border` | `{colors.neutral.700}` | modes token. |
 | `modes.highContrast.component.iconBox.iconDefault` | `{colors.info.700}` | Pairs with `modes.highContrast.component.iconBox.bg` for contrast. |
 | `modes.highContrast.component.iconBox.iconSuccess` | `{colors.success.600}` | modes token. |
-| `modes.highContrast.component.iconBox.iconWarning` | `{colors.warning.600}` | modes token. |
+| `modes.highContrast.component.iconBox.iconWarning` | `{colors.warning.700}` | Pairs with `modes.highContrast.component.iconBox.bg` for contrast. |
 | `modes.highContrast.component.iconBox.iconDanger` | `{colors.error.800}` | Pairs with `modes.highContrast.component.iconBox.bg` for contrast. |
+| `modes.highContrast.component.iconBox.bgBrand` | `{colors.brand.50}` | Pairs with `modes.highContrast.component.iconBox.iconBrand` for contrast. |
+| `modes.highContrast.component.iconBox.iconBrand` | `{colors.brand.800}` | Pairs with `modes.highContrast.component.iconBox.bgBrand` for contrast. |
 | `modes.highContrast.component.testimonial.bg` | `{colors.white}` | Pairs with `modes.highContrast.component.testimonial.text` for contrast. |
 | `modes.highContrast.component.testimonial.bgHover` | `{colors.neutral.50}` | Pairs with `modes.highContrast.component.testimonial.text` for contrast. |
 | `modes.highContrast.component.testimonial.border` | `{colors.neutral.700}` | modes token. |
@@ -3234,6 +3280,10 @@ resolved CSS output).
 | `modes.highContrast.component.fileInput.disabledBorder` | `{colors.neutral.700}` | modes token. |
 | `modes.highContrast.component.fileInput.disabledText` | `{colors.neutral.400}` | modes token. |
 | `modes.highContrast.component.fileInput.focusBorder` | `{colors.info.600}` | modes token. |
+| `modes.highContrast.component.fileInput.borderInvalid` | `{colors.error.700}` | Pairs with `modes.highContrast.component.fileInput.bgInvalid` for contrast. |
+| `modes.highContrast.component.fileInput.bgInvalid` | `{colors.error.50}` | Pairs with `modes.highContrast.component.fileInput.text` for contrast. |
+| `modes.highContrast.component.fileInput.borderSuccess` | `{colors.success.700}` | Pairs with `modes.highContrast.component.fileInput.bgSuccess` for contrast. |
+| `modes.highContrast.component.fileInput.bgSuccess` | `{colors.success.50}` | Pairs with `modes.highContrast.component.fileInput.text` for contrast. |
 | `modes.highContrast.component.inputGroup.addonBg` | `{colors.neutral.100}` | Pairs with `modes.highContrast.component.inputGroup.addonText` for contrast. |
 | `modes.highContrast.component.inputGroup.addonText` | `{colors.neutral.700}` | Pairs with `modes.highContrast.component.inputGroup.addonBg` for contrast. |
 | `modes.highContrast.component.inputGroup.addonBorder` | `{colors.neutral.700}` | modes token. |
@@ -3298,7 +3348,7 @@ resolved CSS output).
 | `modes.highContrast.component.select.bg` | `{colors.white}` | Pairs with `modes.highContrast.component.select.text` for contrast. |
 | `modes.highContrast.component.select.border` | `{colors.neutral.700}` | modes token. |
 | `modes.highContrast.component.select.text` | `{colors.neutral.900}` | Pairs with `modes.highContrast.component.select.bg` for contrast. |
-| `modes.highContrast.component.select.placeholderText` | `{colors.neutral.600}` | Pairs with `modes.highContrast.component.select.bg` for contrast. |
+| `modes.highContrast.component.select.placeholderText` | `{colors.neutral.700}` | Pairs with `modes.highContrast.component.select.bg` for contrast. |
 | `modes.highContrast.component.select.disabledBg` | `{colors.neutral.50}` | modes token. |
 | `modes.highContrast.component.select.disabledBorder` | `{colors.neutral.700}` | modes token. |
 | `modes.highContrast.component.select.focusBorder` | `{colors.info.600}` | modes token. |
@@ -3307,13 +3357,21 @@ resolved CSS output).
 | `modes.highContrast.component.select.option.selectedText` | `{colors.info.900}` | Pairs with `modes.highContrast.component.select.option.selectedBg` for contrast. |
 | `modes.highContrast.component.select.option.disabledText` | `{colors.neutral.500}` | modes token. |
 | `modes.highContrast.component.select.optgroup.labelText` | `{colors.neutral.700}` | Pairs with `modes.highContrast.component.select.bg` for contrast. |
+| `modes.highContrast.component.select.borderInvalid` | `{colors.error.700}` | Pairs with `modes.highContrast.component.select.bgInvalid` for contrast. |
+| `modes.highContrast.component.select.bgInvalid` | `{colors.error.50}` | Pairs with `modes.highContrast.component.select.placeholderText` for contrast. |
+| `modes.highContrast.component.select.borderSuccess` | `{colors.success.700}` | Pairs with `modes.highContrast.component.select.bgSuccess` for contrast. |
+| `modes.highContrast.component.select.bgSuccess` | `{colors.success.50}` | Pairs with `modes.highContrast.component.select.placeholderText` for contrast. |
 | `modes.highContrast.component.textarea.bg` | `{colors.white}` | Pairs with `modes.highContrast.component.textarea.text` for contrast. |
 | `modes.highContrast.component.textarea.border` | `{colors.neutral.700}` | modes token. |
 | `modes.highContrast.component.textarea.text` | `{colors.neutral.900}` | Pairs with `modes.highContrast.component.textarea.bg` for contrast. |
-| `modes.highContrast.component.textarea.placeholder` | `{colors.neutral.600}` | Pairs with `modes.highContrast.component.textarea.bg` for contrast. |
+| `modes.highContrast.component.textarea.placeholder` | `{colors.neutral.700}` | Pairs with `modes.highContrast.component.textarea.bg` for contrast. |
 | `modes.highContrast.component.textarea.disabledBg` | `{colors.neutral.50}` | modes token. |
 | `modes.highContrast.component.textarea.disabledBorder` | `{colors.neutral.700}` | modes token. |
 | `modes.highContrast.component.textarea.focusBorder` | `{colors.info.600}` | modes token. |
+| `modes.highContrast.component.textarea.borderInvalid` | `{colors.error.700}` | Pairs with `modes.highContrast.component.textarea.bgInvalid` for contrast. |
+| `modes.highContrast.component.textarea.bgInvalid` | `{colors.error.50}` | Pairs with `modes.highContrast.component.textarea.placeholder` for contrast. |
+| `modes.highContrast.component.textarea.borderSuccess` | `{colors.success.700}` | Pairs with `modes.highContrast.component.textarea.bgSuccess` for contrast. |
+| `modes.highContrast.component.textarea.bgSuccess` | `{colors.success.50}` | Pairs with `modes.highContrast.component.textarea.placeholder` for contrast. |
 | `modes.highContrast.component.fieldset.border` | `{colors.neutral.700}` | modes token. |
 | `modes.highContrast.component.fieldset.legendText` | `{colors.neutral.900}` | modes token. |
 | `modes.highContrast.component.label.text` | `{colors.neutral.900}` | modes token. |

@@ -82,7 +82,7 @@ export interface DtcgGradientStop {
 // place in the DTCG value and is intentionally dropped; see
 // TOKEN_CONTRACT.md's DTCG section for why that's a spec limitation, not an
 // oversight here.
-const LINEAR_GRADIENT_PATTERN = /^linear-gradient\(\s*[^,]+,\s*(.+)\)$/
+const GRADIENT_PATTERN = /^(?:linear|radial)-gradient\(\s*[^,]+,\s*(.+)\)$/
 
 function parseGradientStop(stop: string): DtcgGradientStop | undefined {
   const match = stop.trim().match(/^(.+?)\s+(-?[\d.]+)%$/)
@@ -92,7 +92,7 @@ function parseGradientStop(stop: string): DtcgGradientStop | undefined {
 }
 
 export function parseGradientValue(value: string): DtcgGradientStop[] | undefined {
-  const match = value.match(LINEAR_GRADIENT_PATTERN)
+  const match = value.match(GRADIENT_PATTERN)
   if (!match) return undefined
 
   const stops = match[1]!.split(/,(?![^(]*\))/).map((stop) => parseGradientStop(stop))

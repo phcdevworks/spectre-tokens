@@ -43,6 +43,7 @@ this file does not restate delivered work.
 | — | Font choice, decorative layer, and personal palette, requested by two downstream web integrations — `typography.families.heading`/`body` role families that a site sets with `--sp-font-family-heading`/`--sp-font-family-body` on `:root`; `transitions.duration.ambient` (7000ms) for decorative loops; a new `decorative` namespace (pattern cell, dot, line, and opacity steps, fade and shimmer stops, and a mode-aware `gradient.action` that follows `data-spectre-action`) for the `spectre-ui` pattern layer; and `colors.palette.bradpotts-teal` and `bradpotts-ink`, both selectable with `data-spectre-action` | 4.17.0 |
 | — | Text-safe action gradient — `decorative.gradient.actionSurface` (700→900, 800→900 in high-contrast mode) paired with `text.onGradient.action`, contrast-checked at every stop for every `data-spectre-action` family; whole-project `check:types` step in `npm run check` | 4.18.0 |
 | — | Small headings and tight stack gaps, requested by `spectre-base` — `heading.h4`–`h6` weight raised from 600 to 700; `layout.stack.gap.xxs` (2px) and `xs` (4px), the only layout steps below the 8px grid, pinned by `check:structure` | 4.19.0 |
+| — | Dark form states, brand icon box, and wash, requested by `spectre-ui` and `spectre-base` — `modes.dark.forms.{valid,invalid}` so typed text reads on success and error inputs; `modes.dark.forms.disabled` high-contrast field borders, focus rings, and disabled states; a contrast pass on every form control (borders, focus, placeholders, valid and invalid states) and the warning icon; `component.iconBox.bgBrand`/`iconBrand`; and `decorative.gradient.wash`, a mode-aware hero and section-band glow that follows `data-spectre-action`, contrast-checked at every stop | Unreleased |
 
 ---
 
@@ -57,21 +58,14 @@ styleable pseudo-element in the canonical list is mapped, and
 Every Spectre package and site depends on `^4.19.0` and has adopted the
 4.17.0–4.19.0 additions; `coastos` is the one consumer still on `^4.15.0`.
 
-There is no active numbered phase. The next release is the open queue in
-[TODO.md](TODO.md), three downstream requests filed 2026-12-10 and
-2026-12-11:
-
-- Mode-aware `form.valid.bg` and `form.invalid.bg` — a dark-mode contrast
-  defect (about 1:1 typed text on success and error inputs), so it comes
-  first.
-- Brand icon box roles for `spectre-base` child themes.
-- A soft background wash for heroes and section bands, which first needs a
-  decision on whether it belongs to the system or to each child theme.
-
-`[Unreleased]` currently holds tooling and docs only (companywide repo
-standard, Antigravity, smaller package, generated all-tokens example) with no
-token changes. Do not use `Unreleased` for work already included in a
-versioned changelog entry and release tag.
+There is no active numbered phase, and the downstream request queue is clear.
+`[Unreleased]` holds the next release: dark-mode valid, invalid, and disabled
+form states, field borders at 3:1 in every mode, brand icon box roles, and
+`--sp-gradient-wash`, plus tooling and docs.
+Once it is on npm, `spectre-ui` can add `sp-iconbox--brand` and
+`sp-bg-gradient-wash`, and `spectre-components` can expose both. Do not use
+`Unreleased` for work already included in a versioned changelog entry and
+release tag.
 
 Contract expansion stays proactive. Downstream repos pick up new families through
 `npm run audit:parity`, and `npm run audit:downstream` stays available as one

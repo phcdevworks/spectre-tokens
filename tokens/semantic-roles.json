@@ -448,6 +448,10 @@
       "actionSurface": {
         "value": "linear-gradient(135deg, {colors.brand.700} 0%, {colors.brand.900} 100%)",
         "description": "action gradient for backgrounds that carry text; dark enough that text.onGradient.action reads at every stop for every data-spectre-action family"
+      },
+      "wash": {
+        "value": "radial-gradient(ellipse 80% 100% at 50% 0%, {colors.brand.100} 0%, {colors.brand.50} 50%, {colors.neutral.50} 100%)",
+        "description": "soft action-tinted glow that fades to surface.page, for hero and section-band backgrounds; carries text.onPage.default and text.onPage.muted"
       }
     }
   }

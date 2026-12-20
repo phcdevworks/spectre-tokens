@@ -137,7 +137,7 @@
             }
           },
           "placeholder": {
-            "value": "{colors.neutral.500}",
+            "value": "{colors.neutral.600}",
             "metadata": {
               "pair": "modes.default.forms.default.bg"
             }
@@ -243,7 +243,7 @@
             }
           },
           "placeholder": {
-            "value": "{colors.neutral.500}",
+            "value": "{colors.neutral.600}",
             "metadata": {
               "pair": "modes.default.surface.input"
             }
@@ -399,13 +399,28 @@
             "metadata": {}
           },
           "iconWarning": {
-            "value": "{colors.warning.600}",
-            "metadata": {}
+            "value": "{colors.warning.700}",
+            "metadata": {
+              "pair": "modes.default.component.iconBox.bg",
+              "minContrast": 3
+            }
           },
           "iconDanger": {
             "value": "{colors.error.600}",
             "metadata": {
               "pair": "modes.default.component.iconBox.bg"
+            }
+          },
+          "bgBrand": {
+            "value": "{colors.brand.50}",
+            "metadata": {
+              "pair": "modes.default.component.iconBox.iconBrand"
+            }
+          },
+          "iconBrand": {
+            "value": "{colors.brand.600}",
+            "metadata": {
+              "pair": "modes.default.component.iconBox.bgBrand"
             }
           }
         },
@@ -2026,8 +2041,11 @@
             }
           },
           "border": {
-            "value": "{colors.neutral.300}",
-            "metadata": {}
+            "value": "{colors.neutral.500}",
+            "metadata": {
+              "pair": "modes.default.component.fileInput.bg",
+              "minContrast": 3
+            }
           },
           "text": {
             "value": "{colors.neutral.900}",
@@ -2060,8 +2078,11 @@
             "metadata": {}
           },
           "focusBorder": {
-            "value": "{colors.info.500}",
-            "metadata": {}
+            "value": "{colors.info.600}",
+            "metadata": {
+              "pair": "modes.default.component.fileInput.bg",
+              "minContrast": 3
+            }
           }
         },
         "inputGroup": {
@@ -2078,11 +2099,11 @@
             }
           },
           "addonBorder": {
-            "value": "{colors.neutral.300}",
+            "value": "{colors.neutral.500}",
             "metadata": {}
           },
           "focusBorder": {
-            "value": "{colors.info.500}",
+            "value": "{colors.info.600}",
             "metadata": {}
           },
           "disabledBg": {
@@ -2352,8 +2373,11 @@
             "metadata": {}
           },
           "border": {
-            "value": "{colors.neutral.300}",
-            "metadata": {}
+            "value": "{colors.neutral.500}",
+            "metadata": {
+              "pair": "modes.default.component.checkbox.bg",
+              "minContrast": 3
+            }
           },
           "checkedBg": {
             "value": "{colors.info.600}",
@@ -2386,8 +2410,11 @@
             "metadata": {}
           },
           "border": {
-            "value": "{colors.neutral.300}",
-            "metadata": {}
+            "value": "{colors.neutral.500}",
+            "metadata": {
+              "pair": "modes.default.component.radio.bg",
+              "minContrast": 3
+            }
           },
           "checkedBg": {
             "value": "{colors.info.600}",
@@ -2422,8 +2449,11 @@
             }
           },
           "border": {
-            "value": "{colors.neutral.300}",
-            "metadata": {}
+            "value": "{colors.neutral.500}",
+            "metadata": {
+              "pair": "modes.default.component.select.bg",
+              "minContrast": 3
+            }
           },
           "text": {
             "value": "{colors.neutral.900}",
@@ -2432,7 +2462,7 @@
             }
           },
           "placeholderText": {
-            "value": "{colors.neutral.500}",
+            "value": "{colors.neutral.600}",
             "metadata": {
               "pair": "modes.default.component.select.bg"
             }
@@ -2446,8 +2476,11 @@
             "metadata": {}
           },
           "focusBorder": {
-            "value": "{colors.info.500}",
-            "metadata": {}
+            "value": "{colors.info.600}",
+            "metadata": {
+              "pair": "modes.default.component.select.bg",
+              "minContrast": 3
+            }
           },
           "option": {
             "hoverBg": {
@@ -2488,8 +2521,11 @@
             }
           },
           "border": {
-            "value": "{colors.neutral.300}",
-            "metadata": {}
+            "value": "{colors.neutral.500}",
+            "metadata": {
+              "pair": "modes.default.component.textarea.bg",
+              "minContrast": 3
+            }
           },
           "text": {
             "value": "{colors.neutral.900}",
@@ -2498,7 +2534,7 @@
             }
           },
           "placeholder": {
-            "value": "{colors.neutral.500}",
+            "value": "{colors.neutral.600}",
             "metadata": {
               "pair": "modes.default.component.textarea.bg"
             }
@@ -2512,8 +2548,11 @@
             "metadata": {}
           },
           "focusBorder": {
-            "value": "{colors.info.500}",
-            "metadata": {}
+            "value": "{colors.info.600}",
+            "metadata": {
+              "pair": "modes.default.component.textarea.bg",
+              "minContrast": 3
+            }
           }
         },
         "fieldset": {
@@ -2914,6 +2953,10 @@
           "action": {
             "value": "linear-gradient(135deg, {colors.brand.300} 0%, {colors.brand.500} 100%)",
             "description": "action gradient lifted two steps to read on the dark page"
+          },
+          "wash": {
+            "value": "radial-gradient(ellipse 80% 100% at 50% 0%, {colors.brand.900} 0%, {colors.neutral.900} 100%)",
+            "description": "soft action-tinted glow that fades to the dark page"
           }
         }
       },
@@ -3080,6 +3123,105 @@
             "value": "{colors.neutral.300}",
             "metadata": {
               "pair": "modes.dark.forms.default.bg"
+            }
+          },
+          "border": {
+            "value": "{colors.neutral.300}",
+            "metadata": {
+              "pair": "modes.dark.forms.default.bg",
+              "minContrast": 3
+            }
+          }
+        },
+        "valid": {
+          "border": {
+            "value": "{colors.success.400}",
+            "metadata": {
+              "pair": "modes.dark.forms.valid.bg",
+              "minContrast": 3
+            }
+          },
+          "bg": {
+            "value": "{colors.success.900}",
+            "metadata": {
+              "pair": "modes.dark.forms.valid.text"
+            }
+          },
+          "text": {
+            "value": "{colors.success.200}"
+          }
+        },
+        "invalid": {
+          "border": {
+            "value": "{colors.error.400}",
+            "metadata": {
+              "pair": "modes.dark.forms.invalid.bg",
+              "minContrast": 3
+            }
+          },
+          "bg": {
+            "value": "{colors.error.900}",
+            "metadata": {
+              "pair": "modes.dark.forms.invalid.text"
+            }
+          },
+          "text": {
+            "value": "{colors.error.200}"
+          }
+        },
+        "disabled": {
+          "bg": {
+            "value": "{colors.neutral.800}"
+          },
+          "border": {
+            "value": "{colors.neutral.700}"
+          },
+          "text": {
+            "value": "{colors.neutral.400}",
+            "metadata": {
+              "pair": "modes.dark.forms.disabled.bg",
+              "minContrast": 3
+            }
+          }
+        },
+        "hover": {
+          "border": {
+            "value": "{colors.info.500}",
+            "metadata": {
+              "pair": "modes.dark.forms.default.bg",
+              "minContrast": 3
+            }
+          }
+        },
+        "focus": {
+          "border": {
+            "value": "{colors.info.500}",
+            "metadata": {
+              "pair": "modes.dark.forms.default.bg",
+              "minContrast": 3
+            }
+          },
+          "ring": {
+            "value": "{colors.info.500}",
+            "metadata": {
+              "pair": "modes.dark.forms.default.bg",
+              "minContrast": 3
+            }
+          }
+        },
+        "focusVisible": {
+          "border": {
+            "value": "{colors.info.500}",
+            "metadata": {
+              "pair": "modes.dark.forms.default.bg",
+              "minContrast": 3
+            }
+          },
+          "ring": {
+            "value": "{colors.info.500}",
+            "metadata": {
+              "pair": "modes.dark.forms.default.bg",
+              "minContrast": 3
             }
           }
         }
@@ -3368,6 +3510,18 @@
             "value": "{colors.error.400}",
             "metadata": {
               "pair": "modes.dark.component.iconBox.bg"
+            }
+          },
+          "bgBrand": {
+            "value": "{colors.brand.900}",
+            "metadata": {
+              "pair": "modes.dark.component.iconBox.iconBrand"
+            }
+          },
+          "iconBrand": {
+            "value": "{colors.brand.300}",
+            "metadata": {
+              "pair": "modes.dark.component.iconBox.bgBrand"
             }
           }
         },
@@ -4988,8 +5142,11 @@
             }
           },
           "border": {
-            "value": "{colors.neutral.600}",
-            "metadata": {}
+            "value": "{colors.neutral.400}",
+            "metadata": {
+              "pair": "modes.dark.component.fileInput.bg",
+              "minContrast": 3
+            }
           },
           "text": {
             "value": "{colors.neutral.50}",
@@ -5024,6 +5181,32 @@
           "focusBorder": {
             "value": "{colors.info.400}",
             "metadata": {}
+          },
+          "borderInvalid": {
+            "value": "{colors.error.400}",
+            "metadata": {
+              "pair": "modes.dark.component.fileInput.bgInvalid",
+              "minContrast": 3
+            }
+          },
+          "bgInvalid": {
+            "value": "{colors.error.900}",
+            "metadata": {
+              "pair": "modes.dark.component.fileInput.text"
+            }
+          },
+          "borderSuccess": {
+            "value": "{colors.success.400}",
+            "metadata": {
+              "pair": "modes.dark.component.fileInput.bgSuccess",
+              "minContrast": 3
+            }
+          },
+          "bgSuccess": {
+            "value": "{colors.success.900}",
+            "metadata": {
+              "pair": "modes.dark.component.fileInput.text"
+            }
           }
         },
         "inputGroup": {
@@ -5040,7 +5223,7 @@
             }
           },
           "addonBorder": {
-            "value": "{colors.neutral.600}",
+            "value": "{colors.neutral.400}",
             "metadata": {}
           },
           "focusBorder": {
@@ -5314,8 +5497,11 @@
             "metadata": {}
           },
           "border": {
-            "value": "{colors.neutral.600}",
-            "metadata": {}
+            "value": "{colors.neutral.400}",
+            "metadata": {
+              "pair": "modes.dark.component.checkbox.bg",
+              "minContrast": 3
+            }
           },
           "checkedBg": {
             "value": "{colors.info.600}",
@@ -5348,8 +5534,11 @@
             "metadata": {}
           },
           "border": {
-            "value": "{colors.neutral.600}",
-            "metadata": {}
+            "value": "{colors.neutral.400}",
+            "metadata": {
+              "pair": "modes.dark.component.radio.bg",
+              "minContrast": 3
+            }
           },
           "checkedBg": {
             "value": "{colors.info.600}",
@@ -5384,8 +5573,11 @@
             }
           },
           "border": {
-            "value": "{colors.neutral.600}",
-            "metadata": {}
+            "value": "{colors.neutral.400}",
+            "metadata": {
+              "pair": "modes.dark.component.select.bg",
+              "minContrast": 3
+            }
           },
           "text": {
             "value": "{colors.neutral.50}",
@@ -5394,7 +5586,7 @@
             }
           },
           "placeholderText": {
-            "value": "{colors.neutral.400}",
+            "value": "{colors.neutral.300}",
             "metadata": {
               "pair": "modes.dark.component.select.bg"
             }
@@ -5440,6 +5632,32 @@
                 "pair": "modes.dark.component.select.bg"
               }
             }
+          },
+          "borderInvalid": {
+            "value": "{colors.error.400}",
+            "metadata": {
+              "pair": "modes.dark.component.select.bgInvalid",
+              "minContrast": 3
+            }
+          },
+          "bgInvalid": {
+            "value": "{colors.error.900}",
+            "metadata": {
+              "pair": "modes.dark.component.select.placeholderText"
+            }
+          },
+          "borderSuccess": {
+            "value": "{colors.success.400}",
+            "metadata": {
+              "pair": "modes.dark.component.select.bgSuccess",
+              "minContrast": 3
+            }
+          },
+          "bgSuccess": {
+            "value": "{colors.success.900}",
+            "metadata": {
+              "pair": "modes.dark.component.select.placeholderText"
+            }
           }
         },
         "textarea": {
@@ -5450,8 +5668,11 @@
             }
           },
           "border": {
-            "value": "{colors.neutral.600}",
-            "metadata": {}
+            "value": "{colors.neutral.400}",
+            "metadata": {
+              "pair": "modes.dark.component.textarea.bg",
+              "minContrast": 3
+            }
           },
           "text": {
             "value": "{colors.neutral.50}",
@@ -5460,7 +5681,7 @@
             }
           },
           "placeholder": {
-            "value": "{colors.neutral.400}",
+            "value": "{colors.neutral.300}",
             "metadata": {
               "pair": "modes.dark.component.textarea.bg"
             }
@@ -5476,6 +5697,32 @@
           "focusBorder": {
             "value": "{colors.info.400}",
             "metadata": {}
+          },
+          "borderInvalid": {
+            "value": "{colors.error.400}",
+            "metadata": {
+              "pair": "modes.dark.component.textarea.bgInvalid",
+              "minContrast": 3
+            }
+          },
+          "bgInvalid": {
+            "value": "{colors.error.900}",
+            "metadata": {
+              "pair": "modes.dark.component.textarea.placeholder"
+            }
+          },
+          "borderSuccess": {
+            "value": "{colors.success.400}",
+            "metadata": {
+              "pair": "modes.dark.component.textarea.bgSuccess",
+              "minContrast": 3
+            }
+          },
+          "bgSuccess": {
+            "value": "{colors.success.900}",
+            "metadata": {
+              "pair": "modes.dark.component.textarea.placeholder"
+            }
           }
         },
         "fieldset": {
@@ -5962,6 +6209,10 @@
           "actionSurface": {
             "value": "linear-gradient(135deg, {colors.brand.800} 0%, {colors.brand.900} 100%)",
             "description": "action surface gradient dropped a step so text.onGradient.action holds 7:1 in high-contrast mode"
+          },
+          "wash": {
+            "value": "radial-gradient(ellipse 80% 100% at 50% 0%, {colors.white} 0%, {colors.white} 100%)",
+            "description": "flat page surface: high-contrast mode drops the tint so every text.onPage role keeps its contrast"
           }
         }
       },
@@ -6157,9 +6408,16 @@
             }
           },
           "placeholder": {
-            "value": "{colors.neutral.600}",
+            "value": "{colors.neutral.700}",
             "metadata": {
               "pair": "modes.highContrast.forms.default.bg"
+            }
+          },
+          "border": {
+            "value": "{colors.neutral.700}",
+            "metadata": {
+              "pair": "modes.highContrast.forms.default.bg",
+              "minContrast": 3
             }
           }
         },
@@ -6189,6 +6447,62 @@
           },
           "text": {
             "value": "{colors.error.800}"
+          }
+        },
+        "disabled": {
+          "bg": {
+            "value": "{colors.neutral.50}"
+          },
+          "border": {
+            "value": "{colors.neutral.500}"
+          },
+          "text": {
+            "value": "{colors.neutral.500}",
+            "metadata": {
+              "pair": "modes.highContrast.forms.disabled.bg",
+              "minContrast": 3
+            }
+          }
+        },
+        "hover": {
+          "border": {
+            "value": "{colors.info.700}",
+            "metadata": {
+              "pair": "modes.highContrast.forms.default.bg",
+              "minContrast": 3
+            }
+          }
+        },
+        "focus": {
+          "border": {
+            "value": "{colors.info.700}",
+            "metadata": {
+              "pair": "modes.highContrast.forms.default.bg",
+              "minContrast": 3
+            }
+          },
+          "ring": {
+            "value": "{colors.info.700}",
+            "metadata": {
+              "pair": "modes.highContrast.forms.default.bg",
+              "minContrast": 3
+            }
+          }
+        },
+        "focusVisible": {
+          "border": {
+            "value": "{colors.info.700}",
+            "metadata": {
+              "pair": "modes.highContrast.forms.default.bg",
+              "minContrast": 3
+            }
+          },
+          "ring": {
+            "value": "{colors.info.700}",
+            "metadata": {
+              "pair": "modes.highContrast.forms.default.bg",
+              "minContrast": 3
+            }
           }
         }
       },
@@ -6291,7 +6605,7 @@
             }
           },
           "placeholder": {
-            "value": "{colors.neutral.600}",
+            "value": "{colors.neutral.700}",
             "metadata": {
               "pair": "modes.highContrast.surface.input"
             }
@@ -6447,13 +6761,28 @@
             "metadata": {}
           },
           "iconWarning": {
-            "value": "{colors.warning.600}",
-            "metadata": {}
+            "value": "{colors.warning.700}",
+            "metadata": {
+              "pair": "modes.highContrast.component.iconBox.bg",
+              "minContrast": 3
+            }
           },
           "iconDanger": {
             "value": "{colors.error.800}",
             "metadata": {
               "pair": "modes.highContrast.component.iconBox.bg"
+            }
+          },
+          "bgBrand": {
+            "value": "{colors.brand.50}",
+            "metadata": {
+              "pair": "modes.highContrast.component.iconBox.iconBrand"
+            }
+          },
+          "iconBrand": {
+            "value": "{colors.brand.800}",
+            "metadata": {
+              "pair": "modes.highContrast.component.iconBox.bgBrand"
             }
           }
         },
@@ -8110,6 +8439,32 @@
           "focusBorder": {
             "value": "{colors.info.600}",
             "metadata": {}
+          },
+          "borderInvalid": {
+            "value": "{colors.error.700}",
+            "metadata": {
+              "pair": "modes.highContrast.component.fileInput.bgInvalid",
+              "minContrast": 3
+            }
+          },
+          "bgInvalid": {
+            "value": "{colors.error.50}",
+            "metadata": {
+              "pair": "modes.highContrast.component.fileInput.text"
+            }
+          },
+          "borderSuccess": {
+            "value": "{colors.success.700}",
+            "metadata": {
+              "pair": "modes.highContrast.component.fileInput.bgSuccess",
+              "minContrast": 3
+            }
+          },
+          "bgSuccess": {
+            "value": "{colors.success.50}",
+            "metadata": {
+              "pair": "modes.highContrast.component.fileInput.text"
+            }
           }
         },
         "inputGroup": {
@@ -8480,7 +8835,7 @@
             }
           },
           "placeholderText": {
-            "value": "{colors.neutral.600}",
+            "value": "{colors.neutral.700}",
             "metadata": {
               "pair": "modes.highContrast.component.select.bg"
             }
@@ -8526,6 +8881,32 @@
                 "pair": "modes.highContrast.component.select.bg"
               }
             }
+          },
+          "borderInvalid": {
+            "value": "{colors.error.700}",
+            "metadata": {
+              "pair": "modes.highContrast.component.select.bgInvalid",
+              "minContrast": 3
+            }
+          },
+          "bgInvalid": {
+            "value": "{colors.error.50}",
+            "metadata": {
+              "pair": "modes.highContrast.component.select.placeholderText"
+            }
+          },
+          "borderSuccess": {
+            "value": "{colors.success.700}",
+            "metadata": {
+              "pair": "modes.highContrast.component.select.bgSuccess",
+              "minContrast": 3
+            }
+          },
+          "bgSuccess": {
+            "value": "{colors.success.50}",
+            "metadata": {
+              "pair": "modes.highContrast.component.select.placeholderText"
+            }
           }
         },
         "textarea": {
@@ -8546,7 +8927,7 @@
             }
           },
           "placeholder": {
-            "value": "{colors.neutral.600}",
+            "value": "{colors.neutral.700}",
             "metadata": {
               "pair": "modes.highContrast.component.textarea.bg"
             }
@@ -8562,6 +8943,32 @@
           "focusBorder": {
             "value": "{colors.info.600}",
             "metadata": {}
+          },
+          "borderInvalid": {
+            "value": "{colors.error.700}",
+            "metadata": {
+              "pair": "modes.highContrast.component.textarea.bgInvalid",
+              "minContrast": 3
+            }
+          },
+          "bgInvalid": {
+            "value": "{colors.error.50}",
+            "metadata": {
+              "pair": "modes.highContrast.component.textarea.placeholder"
+            }
+          },
+          "borderSuccess": {
+            "value": "{colors.success.700}",
+            "metadata": {
+              "pair": "modes.highContrast.component.textarea.bgSuccess",
+              "minContrast": 3
+            }
+          },
+          "bgSuccess": {
+            "value": "{colors.success.50}",
+            "metadata": {
+              "pair": "modes.highContrast.component.textarea.placeholder"
+            }
           }
         },
         "fieldset": {
